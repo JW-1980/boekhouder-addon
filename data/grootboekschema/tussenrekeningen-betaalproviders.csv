@@ -1,0 +1,6 @@
+﻿partij;tussenrekening_naam;kostenrekening_naam;nummer;rgs_code;status;toelichting
+mollie;Onderweg - mollie;Nog te ontvangen kostenfactuur - mollie;;ONBEKEND;te-valideren;De app maakt de rekening aan in 1900-1999 en 2900-2999 zonder RGS-code
+stripe;Onderweg - stripe;Nog te ontvangen kostenfactuur - stripe;;ONBEKEND;te-valideren;De app maakt de rekening aan in 1900-1999 en 2900-2999 zonder RGS-code
+paypal;Onderweg - paypal;Nog te ontvangen kostenfactuur - paypal;;ONBEKEND;te-valideren;De app maakt de rekening aan in 1900-1999 en 2900-2999 zonder RGS-code
+bol;Onderweg - bol;Nog te ontvangen kostenfactuur - bol;;ONBEKEND;te-valideren;De app maakt de rekening aan in 1900-1999 en 2900-2999 zonder RGS-code
+amazon;Onderweg - amazon;Nog te ontvangen kostenfactuur - amazon;;ONBEKEND;te-valideren;De app maakt de rekening aan in 1900-1999 en 2900-2999 zonder RGS-code

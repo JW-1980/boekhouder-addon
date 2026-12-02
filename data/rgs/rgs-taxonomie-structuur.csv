@@ -1,0 +1,339 @@
+﻿code;naam;hoofdgroep;niveau;omschrijving;voorbeeld;opname_jaarrekening;herkomst;status
+B;BALANS;balans;1;BALANS;BIva;ja;RGS 3.8 (definitief);geverifieerd
+BIva;Immateriële vaste activa;balans;2;Immateriële vaste activa;BIvaKou;ja;RGS 3.8 (definitief);geverifieerd
+BIvaKoo;Kosten van ontwikkeling;balans;3;Kosten van ontwikkeling;BIvaKooVvp;ja;RGS 3.8 (definitief);geverifieerd
+BIvaKooVvp;Verkrijgings- of vervaardigingsprijs;balans;4;Verkrijgings- of vervaardigingsprijs kosten van ontwikkeling;BIvaKooVvpBeg;ja;RGS 3.8 (definitief);geverifieerd
+BIvaKooCae;Cumulatieve afschrijvingen en waardeverminderingen;balans;4;Cumulatieve afschrijvingen en waardeverminderingen kosten van ontwikkeling;BIvaKooCaeBeg;ja;RGS 3.8 (definitief);geverifieerd
+BIvaCev;Concessies, vergunningen en intellectuele eigendom;balans;3;Concessies, vergunningen en intellectuele eigendom;BIvaCevVvp;ja;RGS 3.8 (definitief);geverifieerd
+BIvaCevVvp;Verkrijgings- of vervaardigingsprijs;balans;4;Verkrijgings- of vervaardigingsprijs concessies, vergunningen en intellectuele eigendom;BIvaCevVvpBeg;ja;RGS 3.8 (definitief);geverifieerd
+BIvaCevCae;Cumulatieve afschrijvingen en waardeverminderingen;balans;4;Cumulatieve afschrijvingen en waardeverminderingen concessies, vergunningen en intellectuele eigendom;BIvaCevCaeBeg;ja;RGS 3.8 (definitief);geverifieerd
+BIvaGoo;Goodwill;balans;3;Goodwill;BIvaGooVvp;ja;RGS 3.8 (definitief);geverifieerd
+BIvaGooVvp;Verkrijgings- of vervaardigingsprijs;balans;4;Verkrijgings- of vervaardigingsprijs goodwill;BIvaGooVvpBeg;ja;RGS 3.8 (definitief);geverifieerd
+BMva;Materiële vaste activa;balans;2;Materiële vaste activa;BMvaTer;ja;RGS 3.8 (definitief);geverifieerd
+BMvaBeg;Bedrijfsgebouwen;balans;3;Bedrijfsgebouwen;BMvaBegVvp;ja;RGS 3.8 (definitief);geverifieerd
+BMvaBegVvp;Verkrijgings- of vervaardigingsprijs;balans;4;Verkrijgings- of vervaardigingsprijs bedrijfsgebouwen;BMvaBegVvpBeg;ja;RGS 3.8 (definitief);geverifieerd
+BMvaBegCae;Cumulatieve afschrijvingen en waardeverminderingen;balans;4;Cumulatieve afschrijvingen en waardeverminderingen bedrijfsgebouwen;BMvaBegCaeBeg;ja;RGS 3.8 (definitief);geverifieerd
+BMvaMei;Machines en installaties;balans;3;Machines en installaties;BMvaMeiVvp;ja;RGS 3.8 (definitief);geverifieerd
+BMvaMeiVvp;Verkrijgings- of vervaardigingsprijs;balans;4;Verkrijgings- of vervaardigingsprijs machines en installaties;BMvaMeiVvpBeg;ja;RGS 3.8 (definitief);geverifieerd
+BMvaMeiCae;Cumulatieve afschrijvingen en waardeverminderingen;balans;4;Cumulatieve afschrijvingen en waardeverminderingen machines en installaties;BMvaMeiCaeBeg;ja;RGS 3.8 (definitief);geverifieerd
+BMvaObe;Andere vaste bedrijfsmiddelen;balans;3;Andere vaste bedrijfsmiddelen;BMvaObeVvp;ja;RGS 3.8 (definitief);geverifieerd
+BMvaObeVvp;Verkrijgings- of vervaardigingsprijs;balans;4;Verkrijgings- of vervaardigingsprijs andere vaste bedrijfsmiddelen;BMvaObeVvpBeg;ja;RGS 3.8 (definitief);geverifieerd
+BMvaObeCae;Cumulatieve afschrijvingen en waardeverminderingen;balans;4;Cumulatieve afschrijvingen en waardeverminderingen andere vaste bedrijfsmiddelen;BMvaObeCaeBeg;ja;RGS 3.8 (definitief);geverifieerd
+BMvaBei;Inventaris;balans;3;Inventaris;BMvaBeiVvp;ja;RGS 3.8 (definitief);geverifieerd
+BMvaBeiVvp;Verkrijgings- of vervaardigingsprijs;balans;4;Verkrijgings- of vervaardigingsprijs inventaris;BMvaBeiVvpBeg;ja;RGS 3.8 (definitief);geverifieerd
+BMvaBeiCae;Cumulatieve afschrijvingen en waardeverminderingen;balans;4;Cumulatieve afschrijvingen en waardeverminderingen inventaris;BMvaBeiCaeBeg;ja;RGS 3.8 (definitief);geverifieerd
+BMvaTev;Automobielen en overige transportmiddelen;balans;3;Automobielen en overige transportmiddelen;BMvaTevVvp;ja;RGS 3.8 (definitief);geverifieerd
+BMvaTevVvp;Verkrijgings- of vervaardigingsprijs;balans;4;Verkrijgings- of vervaardigingsprijs automobielen en overige transportmiddelen;BMvaTevVvpBeg;ja;RGS 3.8 (definitief);geverifieerd
+BMvaTevCae;Cumulatieve afschrijvingen en waardeverminderingen;balans;4;Cumulatieve afschrijvingen en waardeverminderingen automobielen en overige transportmiddelen;BMvaTevCaeBeg;ja;RGS 3.8 (definitief);geverifieerd
+BVas;Vastgoedbeleggingen;balans;2;Vastgoedbeleggingen;BVasVio;ja;RGS 3.8 (definitief);geverifieerd
+BVasSvi;Vastgoedbeleggingen in exploitatie;balans;3;Vastgoedbeleggingen in exploitatie;BVasSviVvp;ja;RGS 3.8 (definitief);geverifieerd
+BVasSviVvp;Kostprijs;balans;4;Kostprijs vastgoedbeleggingen in exploitatie;BVasSviVvpBeg;ja;RGS 3.8 (definitief);geverifieerd
+BFva;Financiële vaste activa;balans;2;Financiële vaste activa;BFvaDig;ja;RGS 3.8 (definitief);geverifieerd
+BFvaDig;Deelnemingen in groepsmaatschappijen;balans;3;Deelnemingen in groepsmaatschappijen;BFvaDigNev;ja;RGS 3.8 (definitief);geverifieerd
+BFvaDigNev;Verkrijgingsprijs;balans;4;Verkrijgingsprijs deelnemingen in groepsmaatschappijen;BFvaDigNevBeg;ja;RGS 3.8 (definitief);geverifieerd
+BFvaOve;Overige effecten;balans;3;Overige effecten (langlopend);BFvaOveWaa;ja;RGS 3.8 (definitief);geverifieerd
+BFvaOveWaa;Verkrijgingsprijs;balans;4;Verkrijgingsprijs overige effecten (langlopend);BFvaOveWaaBeg;ja;RGS 3.8 (definitief);geverifieerd
+BFvaLbv;Latente belastingvorderingen;balans;3;Latente belastingvorderingen;BFvaLbvBll;ja;RGS 3.8 (definitief);geverifieerd
+BFvaLbvVtv;Verrekenbare tijdelijke verschillen;balans;4;Verrekenbare tijdelijke verschillen;BFvaLbvVtvBeg;ja;RGS 3.8 (definitief);geverifieerd
+BFvaLen;Leningen u/g (langlopend);balans;3;Leningen u/g (langlopend);BFvaLenLen;ja;RGS 3.8 (definitief);geverifieerd
+BFvaLenLen;Leningen u/g (langlopend);balans;4;Leningen u/g (langlopend);BFvaLenLenLn1;ja;RGS 3.8 (definitief);geverifieerd
+BVrd;Voorraden;balans;2;Voorraden;BVrdGeh;ja;RGS 3.8 (definitief);geverifieerd
+BVrdGeh;Voorraad grond- en hulpstoffen;balans;3;Voorraad grond- en hulpstoffen;BVrdGehVoo;ja;RGS 3.8 (definitief);geverifieerd
+BVrdGehVoo;Voorraad grond- en hulpstoffen, bruto;balans;4;Voorraad grond- en hulpstoffen, bruto voorraad grond- en hulpstoffen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BVrdHal;Halffabrikaten;balans;3;Halffabrikaten;BVrdHalVoo;ja;RGS 3.8 (definitief);geverifieerd
+BVrdHalVoo;Halffabrikaten, bruto;balans;4;Halffabrikaten, bruto halffabrikaten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BVrdGep;Gereed product;balans;3;Gereed product;BVrdGepVoo;ja;RGS 3.8 (definitief);geverifieerd
+BVrdGepVoo;Gereed product, bruto;balans;4;Gereed product, bruto gereed product;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BVrdHan;Handelsgoederen;balans;3;Handelsgoederen;BVrdHanVoo;ja;RGS 3.8 (definitief);geverifieerd
+BVrdHanVoo;Handelsgoederen, bruto;balans;4;Handelsgoederen, bruto handelsgoederen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BPro;Onderhanden projecten (activa);balans;2;Onderhanden projecten (activa);BProOnp;ja;RGS 3.8 (definitief);geverifieerd
+BProOnp;Onderhanden projecten in opdracht van derden;balans;3;Onderhanden projecten in opdracht van derden;BProOnpGkn;ja;RGS 3.8 (definitief);geverifieerd
+BProOnpGkn;Geactiveerde uitgaven voor nog niet verrichte prestaties van onderhanden projecten;balans;4;Geactiveerde uitgaven voor nog niet verrichte prestaties van onderhanden projecten;BProOnpGknBeg;ja;RGS 3.8 (definitief);geverifieerd
+BVor;Vorderingen;balans;2;Vorderingen;BVorDeb;ja;RGS 3.8 (definitief);geverifieerd
+BVorDeb;Vorderingen op handelsdebiteuren;balans;3;Vorderingen op handelsdebiteuren;BVorDebHad;ja;RGS 3.8 (definitief);geverifieerd
+BVorDebHad;Handelsdebiteuren nominaal;balans;4;Handelsdebiteuren nominaal;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BVorVog;Vorderingen op groepsmaatschappijen (kortlopend);balans;3;Vorderingen op groepsmaatschappijen (kortlopend);BVorVogVr1;ja;RGS 3.8 (definitief);geverifieerd
+BVorVbk;Vorderingen uit hoofde van belastingen;balans;3;Vorderingen uit hoofde van belastingen;BVorVbkVbk;ja;RGS 3.8 (definitief);geverifieerd
+BVorVbkTvo;Terug te vorderen Omzetbelasting;balans;4;Terug te vorderen Omzetbelasting vorderingen uit hoofde van belastingen;BVorVbkTvoToi;ja;RGS 3.8 (definitief);geverifieerd
+BVorOvr;Overige vorderingen;balans;3;Overige vorderingen;BVorOvrLvb;ja;RGS 3.8 (definitief);geverifieerd
+BVorOvrRcb;Rekening-courant bestuurders;balans;4;Rekening-courant bestuurders overige vorderingen (kortlopend);BVorOvrRcbRb1;ja;RGS 3.8 (definitief);geverifieerd
+BVorOvrRca;Rekening-courant aandeelhouders;balans;4;Rekening-courant aandeelhouders (kortlopend);BVorOvrRcaRa1;ja;RGS 3.8 (definitief);geverifieerd
+BVorOvrWbs;Waarborgsommen;balans;4;Waarborgsommen overige vorderingen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BVorOvrOvk;Overige vorderingen;balans;4;Overige vorderingen overige vorderingen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BEff;Effecten;balans;2;Effecten (kortlopend);BEffAan;ja;RGS 3.8 (definitief);geverifieerd
+BLim;Liquide middelen;balans;2;Liquide middelen;BLimKas;ja;RGS 3.8 (definitief);geverifieerd
+BLimKas;Kasmiddelen;balans;3;Kasmiddelen;BLimKasKas;ja;RGS 3.8 (definitief);geverifieerd
+BLimKasKas;Kas;balans;4;Kas kasmiddelen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BLimBan;Tegoeden bij banken;balans;3;Tegoeden bij banken;BLimBanRba;ja;RGS 3.8 (definitief);geverifieerd
+BLimBanRba;Rekening-courant bank;balans;4;Rekening-courant bank tegoeden bij banken;BLimBanRbaBg1;ja;RGS 3.8 (definitief);geverifieerd
+BLimBanRbb;Rekening-courant bank- Naam A;balans;4;Rekening-courant bank - Naam A - tegoeden bij banken;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BLimBanSpa;(Bedrijfs)spaarrekening;balans;4;(Bedrijfs)spaarrekening;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BEiv;Groepsvermogen - Eigen vermogen - Kapitaal;balans;2;Groepsvermogen - Eigen vermogen - Kapitaal;BEivGok;ja;RGS 3.8 (definitief);geverifieerd
+BEivGok;Aandelenkapitaal;balans;3;Aandelenkapitaal;BEivGokGea;ja;RGS 3.8 (definitief);geverifieerd
+BEivSev;Kapitaal;balans;3;Kapitaal;BEivSevSti;ja;RGS 3.8 (definitief);geverifieerd
+BEivSevSti;Stichtingskapitaal;balans;4;Stichtingskapitaal eigen vermogen;BEivSevStiBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivSevVnk;Verenigingskapitaal;balans;4;Verenigingskapitaal eigen vermogen;BEivSevVnkBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivCok;Commanditair kapitaal;balans;3;Commanditair kapitaal;BEivCokCok;ja;RGS 3.8 (definitief);geverifieerd
+BEivAgi;Agio;balans;3;Agio;BEivAgiAgi;ja;RGS 3.8 (definitief);geverifieerd
+BEivAgiAgi;Agioreserve;balans;4;Agioreserve agio;BEivAgiAgiBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivHer;Herwaarderingsreserves;balans;3;Herwaarderingsreserves;BEivHerHew;ja;RGS 3.8 (definitief);geverifieerd
+BEivHerHew;Herwaarderingsreserve;balans;4;Herwaardering herwaarderingsreserves;BEivHerHewBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivWer;Wettelijke reserves;balans;3;Wettelijke reserves;BEivWerNba;ja;RGS 3.8 (definitief);geverifieerd
+BEivStr;Statutaire reserves;balans;3;Statutaire reserves;BEivStrStr;ja;RGS 3.8 (definitief);geverifieerd
+BEivBef;Bestemmingsfondsen;balans;3;Bestemmingsfondsen;BEivBefBef;ja;RGS 3.8 (definitief);geverifieerd
+BEivBefBef;Bestemmingsfondsen;balans;4;Bestemmingsfondsen bestemmingsfondsen;BEivBefBefBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivBer;Bestemmingsreserves;balans;3;Bestemmingsreserves;BEivBerBer;ja;RGS 3.8 (definitief);geverifieerd
+BEivBerBer;Bestemmingsreserve;balans;4;Bestemmingsreserve bestemmingsreserves;BEivBerBerBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivFij;Financiële instrumenten op basis van juridische vorm geclassificeerd als eigen vermogen;balans;3;Financiële instrumenten op basis van juridische vorm geclassificeerd als eigen vermogen;BEivFijFij;ja;RGS 3.8 (definitief);geverifieerd
+BEivOvr;Overige reserves;balans;3;Overige reserves;BEivOvrAlr;ja;RGS 3.8 (definitief);geverifieerd
+BEivOvrAlr;Algemene reserve;balans;4;Algemene reserve;BEivOvrAlrBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivOvrOrs;Overige reserves;balans;4;Overige reserves;BEivOvrOrsBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivOvrCor;Continuïteitsreserve;balans;4;Continuïteitsreserve;BEivOvrCorBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivOre;Onverdeelde winst;balans;3;Onverdeelde winst;BEivOreOvw;ja;RGS 3.8 (definitief);geverifieerd
+BEivOreOvw;Niet verdeelde winst;balans;4;Niet verdeelde winst onverdeelde winst;BEivOreOvwBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivOreOvwDiv;Dividenduitkeringen;balans;5;Dividenduitkeringen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BEivOreRvh;Resultaat van het boekjaar;balans;4;Resultaat van het boekjaar;BEivOreRvhBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivKap;Eigen vermogen onderneming natuurlijke personen;balans;3;Eigen vermogen onderneming natuurlijke personen;BEivKapOnd;ja;RGS 3.8 (definitief);geverifieerd
+BEivKapOnd;Ondernemingsvermogen exclusief fiscale reserves fiscaal;balans;4;Ondernemingsvermogen exclusief fiscale reserves fiscaal eigen vermogen onderneming natuurlijke personen;BEivKapOndBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivKapPrs;Privé-stortingen;balans;4;Privé-stortingen;BEivKapPrsPsk;ja;RGS 3.8 (definitief);geverifieerd
+BEivKapPro;Privé-opnamen;balans;4;Privé-opnamen;BEivKapProPok;ja;RGS 3.8 (definitief);geverifieerd
+BEivKapProPmv;Privé-gebruik materiële vaste activa;balans;5;Privé-gebruik materiële vaste activa eigen vermogen onderneming natuurlijke personen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BEivKapProPiz;Privé-aandeel in zakelijke lasten;balans;5;Privé-aandeel in zakelijke lasten eigen vermogen onderneming natuurlijke personen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BEivKapProPpr;Privé-premies;balans;5;Privé-premies eigen vermogen onderneming natuurlijke personen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BEivKapProPri;Privé-belastingen;balans;5;Privé-belastingen eigen vermogen onderneming natuurlijke personen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BEivKapProOvp;Overige privé-opnamen;balans;5;Overige privé-opnamen eigen vermogen onderneming natuurlijke personen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa2;Eigen vermogen firmant 2;balans;3;Eigen vermogen firmant 2;BEivKa2Ond;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa2Ond;Ondernemingsvermogen exclusief fiscale reserves fiscaal;balans;4;Ondernemingsvermogen exclusief fiscale reserves fiscaal eigen vermogen onderneming natuurlijke personen;BEivKa2OndBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa2Prs;Privé-stortingen firmant 2;balans;4;Privé-stortingen firmant 2;BEivKa2PrsPsk;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa2Pro;Privé-opnamen firmant 2;balans;4;Privé-opnamen firmant 2;BEivKa2ProPok;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa3;Eigen vermogen firmant 3;balans;3;Eigen vermogen firmant 3;BEivKa3Ond;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa3Ond;Ondernemingsvermogen exclusief fiscale reserves fiscaal;balans;4;Ondernemingsvermogen exclusief fiscale reserves fiscaal eigen vermogen onderneming natuurlijke personen;BEivKa3OndBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa3Prs;Privé-stortingen firmant 3;balans;4;Privé-stortingen firmant 3;BEivKa3PrsPsk;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa3Pro;Privé-opnamen firmant 3;balans;4;Privé-opnamen firmant 3;BEivKa3ProPok;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa4;Eigen vermogen firmant 4;balans;3;Eigen vermogen firmant 4;BEivKa4Ond;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa4Ond;Ondernemingsvermogen exclusief fiscale reserves fiscaal;balans;4;Ondernemingsvermogen exclusief fiscale reserves fiscaal eigen vermogen onderneming natuurlijke personen;BEivKa4OndBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa4Prs;Privé-stortingen firmant 4;balans;4;Privé-stortingen firmant 4;BEivKa4PrsPsk;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa4Pro;Privé-opnamen firmant 4;balans;4;Privé-opnamen firmant 4;BEivKa4ProPok;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa5;Eigen vermogen firmant 5;balans;3;Eigen vermogen firmant 5;BEivKa5Ond;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa5Ond;Ondernemingsvermogen exclusief fiscale reserves fiscaal;balans;4;Ondernemingsvermogen exclusief fiscale reserves fiscaal eigen vermogen onderneming natuurlijke personen;BEivKa5OndBeg;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa5Prs;Privé-stortingen firmant 5;balans;4;Privé-stortingen firmant 5;BEivKa5PrsPsk;ja;RGS 3.8 (definitief);geverifieerd
+BEivKa5Pro;Privé-opnamen firmant 5;balans;4;Privé-opnamen firmant 5;BEivKa5ProPok;ja;RGS 3.8 (definitief);geverifieerd
+BEivOkc;Overige kapitaalcomponenten;balans;3;Overige kapitaalcomponenten;BEivOkcInk;ja;RGS 3.8 (definitief);geverifieerd
+BEivFir;Fiscale reserves;balans;3;Fiscale reserves;BEivFirHer;ja;RGS 3.8 (definitief);geverifieerd
+BEivAvd;Aandeel van derden;balans;3;Aandeel van derden;BEivAvdAvd;ja;RGS 3.8 (definitief);geverifieerd
+BEga;Egalisatierekening;balans;2;Egalisatierekening;BEgaEga;ja;RGS 3.8 (definitief);geverifieerd
+BVrz;Voorzieningen;balans;2;Voorzieningen;BVrzVvp;ja;RGS 3.8 (definitief);geverifieerd
+BVrzVvp;Voorziening voor pensioenen;balans;3;Voorziening voor pensioenen;BVrzVvpVpd;ja;RGS 3.8 (definitief);geverifieerd
+BVrzVvb;Voorziening voor belastingen;balans;3;Voorziening voor belastingen;BVrzVvbVlb;ja;RGS 3.8 (definitief);geverifieerd
+BVrzVvbVlb;Voorziening voor latente belastingverplichtingen;balans;4;Voorziening voor latente belastingverplichtingen voorziening voor belastingen;BVrzVvbVlbBeg;ja;RGS 3.8 (definitief);geverifieerd
+BVrzOvz;Overige voorzieningen;balans;3;Overige voorzieningen;BVrzOvzVhe;ja;RGS 3.8 (definitief);geverifieerd
+BVrzOvzVuc;Voorziening uit hoofde van claims, geschillen en rechtsgedingen;balans;4;Voorziening uit hoofde van claims, geschillen en rechtsgedingen;BVrzOvzVucBeg;ja;RGS 3.8 (definitief);geverifieerd
+BVrzOvzVir;Voorziening in verband met reorganisaties;balans;4;Voorziening in verband met reorganisaties;BVrzOvzVirBeg;ja;RGS 3.8 (definitief);geverifieerd
+BVrzOvzOvz;Overige voorzieningen;balans;4;Overige voorzieningen;BVrzOvzOvzBeg;ja;RGS 3.8 (definitief);geverifieerd
+BVrzOvzUhp;Voorziening uit hoofde van personeelsbeloningen;balans;4;Voorziening uit hoofde van personeelsbeloningen;BVrzOvzUhpBeg;ja;RGS 3.8 (definitief);geverifieerd
+BVrzOvzVza;Voorziening voor verplichtingen uit hoofde van ziekte of arbeidsongeschiktheid;balans;4;Voorziening voor verplichtingen uit hoofde van ziekte of arbeidsongeschiktheid;BVrzOvzVzaBeg;ja;RGS 3.8 (definitief);geverifieerd
+BLas;Langlopende schulden;balans;2;Langlopende schulden;BLasAcl;ja;RGS 3.8 (definitief);geverifieerd
+BLasFlv;Financiële lease verplichtingen;balans;3;Financiële lease verplichtingen (langlopend);BLasFlvFlv;ja;RGS 3.8 (definitief);geverifieerd
+BLasFlvFlv;Hoofdsom financiële lease verplichtingen;balans;4;Hoofdsom financiële lease verplichtingen (langlopend);BLasFlvFlvBeg;ja;RGS 3.8 (definitief);geverifieerd
+BLasOls;Overige schulden;balans;3;Overige schulden (Langlopend);BLasOlsOsl;ja;RGS 3.8 (definitief);geverifieerd
+BLasOlsOsl;Hoofdsom overige schulden;balans;4;Hoofdsom overige schulden (langlopend);BLasOlsOslBeg;ja;RGS 3.8 (definitief);geverifieerd
+BLasOlsAfl;Cumulatieve aflossingen overige schulden;balans;4;Cumulatieve aflossingen overige schulden (langlopend);BLasOlsAflBeg;ja;RGS 3.8 (definitief);geverifieerd
+BSch;Kortlopende schulden;balans;2;Kortlopende schulden;BSchKol;ja;RGS 3.8 (definitief);geverifieerd
+BSchCre;Schulden aan leveranciers en handelskredieten;balans;3;Schulden aan leveranciers en handelskredieten;BSchCreHac;ja;RGS 3.8 (definitief);geverifieerd
+BSchCreHac;Handelscrediteuren nominaal;balans;4;Handelscrediteuren nominaal schulden aan leveranciers en handelskredieten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchSag;Schulden aan groepsmaatschappijen;balans;3;Schulden aan groepsmaatschappijen;BSchSagSg1;ja;RGS 3.8 (definitief);geverifieerd
+BSchFlk;Kortlopende financiële lease verplichtingen;balans;3;Kortlopende financiële lease verplichtingen;BSchFlkFlk;ja;RGS 3.8 (definitief);geverifieerd
+BSchFlkFlk;Financiële lease verplichtingen;balans;4;Financiële lease verplichtingen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchBep;Belastingen en premies sociale verzekeringen;balans;3;Belastingen en premies sociale verzekeringen;BSchBepBtw;ja;RGS 3.8 (definitief);geverifieerd
+BSchBepBtw;Te betalen Omzetbelasting;balans;4;Te betalen Omzetbelasting;BSchBepBtwBeg;ja;RGS 3.8 (definitief);geverifieerd
+BSchBepLhe;Te betalen Loonheffing;balans;4;Te betalen Loonheffing belastingen en premies sociale verzekeringen;BSchBepLheBeg;ja;RGS 3.8 (definitief);geverifieerd
+BSchBepVpb;Te betalen vennootschapsbelasting;balans;4;Te betalen vennootschapsbelasting;BSchBepVpbBeg;ja;RGS 3.8 (definitief);geverifieerd
+BSchBepOvb;Overige belastingen;balans;4;Overige belastingen;BSchBepOvbBib;ja;RGS 3.8 (definitief);geverifieerd
+BSchBepTdb;Te betalen Dividendbelasting;balans;4;Te betalen Dividendbelasting;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchSal;Salarisverwerking;balans;3;Salarisverwerking;BSchSalNet;ja;RGS 3.8 (definitief);geverifieerd
+BSchSalNet;Netto lonen;balans;4;Netto lonen overige schulden;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchSalTvg;Te betalen vakantiegeld;balans;4;Te betalen vakantiegeld overige schulden;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchSalTbv;Reservering vakantiedagen;balans;4;Reservering vakantiedagen overige schulden;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchSalOna;Overige netto-afdrachten;balans;4;Overige netto-afdrachten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchSalReu;Reservering eindejaarsuitkering;balans;4;Reservering eindejaarsuitkering;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchOvs;Overige schulden;balans;3;Overige schulden;BSchOvsRcb;ja;RGS 3.8 (definitief);geverifieerd
+BSchOvsRcb;Rekening-courant bestuurders (Kortlopend);balans;4;Rekening-courant bestuurders (Kortlopend);BSchOvsRcbRb1;ja;RGS 3.8 (definitief);geverifieerd
+BSchOvsSaa;Schulden aan aandeelhouders;balans;4;Schulden aan aandeelhouders;BSchOvsSaaRa1;ja;RGS 3.8 (definitief);geverifieerd
+BSchOvsTbd;Te betalen dividenduitkeringen;balans;4;Te betalen dividenduitkeringen overige schulden;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchOvsStp;Te betalen pensioenpremies;balans;4;Te betalen pensioenpremies schulden ter zake van pensioenen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchOvsWaa;Waarborgsommen;balans;4;Waarborgsommen overige schulden;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchOpa;Overlopende passiva;balans;3;Overlopende passiva;BSchOpaNto;ja;RGS 3.8 (definitief);geverifieerd
+BSchOpaOop;Overige overlopende passiva;balans;4;Overige overlopende passiva overlopende passiva;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+BSchOpaVgo;Vooruitgefactureerde omzet;balans;4;Vooruitgefactureerde omzet;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+W;WINST- EN VERLIESREKENING;winstverlies;1;WINST- EN VERLIESREKENING;WOmz;ja;RGS 3.8 (definitief);geverifieerd
+WOmz;Netto-omzet;winstverlies;2;Netto-omzet;WOmzNop;ja;RGS 3.8 (definitief);geverifieerd
+WOmzNod;Opbrengsten uit het verlenen van diensten;winstverlies;3;Opbrengsten uit het verlenen van diensten;WOmzNodOdh;ja;RGS 3.8 (definitief);geverifieerd
+WOmzNodOdh;1a. Netto-omzet uit verleende diensten belast met hoog tarief;winstverlies;4;1a. Netto-omzet uit verleende diensten belast met hoog tarief;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOmzNodOdi;3b. Netto-omzet uit verleende diensten naar landen binnen de EU;winstverlies;4;3b. Netto-omzet uit verleende diensten naar landen binnen de EU;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOmzNodNod;Netto-omzet van onbelaste diensten;winstverlies;4;Netto-omzet van onbelaste diensten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOmzNoo;Overige netto-omzet;winstverlies;3;Overige netto-omzet;WOmzNooNdl;ja;RGS 3.8 (definitief);geverifieerd
+WOmzNooNdy;Opbrengsten uit royalty's;winstverlies;4;Opbrengsten uit royalty's overige netto-omzet;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOmzOit;Netto-omzet intercompany transacties;winstverlies;3;Netto-omzet intercompany transacties;WOmzOitOit;ja;RGS 3.8 (definitief);geverifieerd
+WOmzOitOvg;Omzet verkopen aan groepsmaatschappijen;winstverlies;4;Omzet verkopen aan groepsmaatschappijen netto-omzet intercompany transacties;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WRev;Netto resultaat exploitatie van vastgoedportefeuille;winstverlies;2;Netto resultaat exploitatie van vastgoedportefeuille;WRevHuo;ja;RGS 3.8 (definitief);geverifieerd
+WRvi;Netto resultaat verkocht vastgoed in ontwikkeling;winstverlies;2;Netto resultaat verkocht vastgoed in ontwikkeling;WRviOvo;ja;RGS 3.8 (definitief);geverifieerd
+WRgr;Netto gerealiseerd resultaat verkoop vastgoedportefeuille;winstverlies;2;Netto gerealiseerd resultaat verkoop vastgoedportefeuille;WRgrOvp;ja;RGS 3.8 (definitief);geverifieerd
+WWvv;Waardeveranderingen vastgoedportefeuille;winstverlies;2;Waardeveranderingen vastgoedportefeuille;WWvvOwv;ja;RGS 3.8 (definitief);geverifieerd
+WNoa;Netto resultaat overige activiteiten;winstverlies;2;Netto resultaat overige activiteiten;WNoaOoa;ja;RGS 3.8 (definitief);geverifieerd
+WOok;Overige organisatiekosten;winstverlies;2;Overige organisatiekosten;WOokOok;ja;RGS 3.8 (definitief);geverifieerd
+WKol;Kosten omtrent leefbaarheid;winstverlies;2;Kosten omtrent leefbaarheid;WKolKol;ja;RGS 3.8 (definitief);geverifieerd
+WVkf;Verkoopkosten;winstverlies;2;Verkoopkosten;WVkfVkf;ja;RGS 3.8 (definitief);geverifieerd
+WAkf;Algemene beheerskosten;winstverlies;2;Algemene beheerskosten;WAkfAkf;ja;RGS 3.8 (definitief);geverifieerd
+WWiv;Wijziging voorraden;winstverlies;2;Wijziging voorraden;WWivWgp;ja;RGS 3.8 (definitief);geverifieerd
+WKpr;Kostprijs van de omzet;winstverlies;2;Kostprijs van de omzet;WKprKvg;ja;RGS 3.8 (definitief);geverifieerd
+WKprKvg;Kosten van grond- en hulpstoffen / halffabrikaten;winstverlies;3;Kosten van grond- en hulpstoffen / halffabrikaten;WKprKvgKvg;ja;RGS 3.8 (definitief);geverifieerd
+WKprKvgKvg;Kosten van grond- en hulpstoffen, ingekocht in Nederland;winstverlies;4;Kosten van grond- en hulpstoffen, ingekocht in Nederland kosten van grond- en hulpstoffen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WKprKuw;Kosten uitbesteed werk en andere externe kosten;winstverlies;3;Kosten uitbesteed werk en andere externe kosten;WKprKuwKuw;ja;RGS 3.8 (definitief);geverifieerd
+WKprKuwKuw;Kosten van uitbesteed werk;winstverlies;4;Kosten van uitbesteed werk;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WKprKuwAek;Andere externe kosten;winstverlies;4;Andere externe kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WKprKra;Kosten van rente, afschrijvingen en overig;winstverlies;3;Kosten van rente, afschrijvingen en overig;WKprKraKra;ja;RGS 3.8 (definitief);geverifieerd
+WKprKraOdk;Overige directe kosten;winstverlies;4;Overige directe kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WKprInh;Inkoopwaarde handelsgoederen;winstverlies;3;Inkoopwaarde handelsgoederen;WKprInhInh;ja;RGS 3.8 (definitief);geverifieerd
+WKprInhInh;Inkoopwaarde handelsgoederen;winstverlies;4;Inkoopwaarde handelsgoederen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WKprInhVrv;Voorraadverschillen handelsgoederen;winstverlies;4;Voorraadverschillen handelsgoederen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WKprLeb;Inkoopkortingen en bonussen;winstverlies;3;Inkoopkortingen en bonussen;WKprLebLeb;ja;RGS 3.8 (definitief);geverifieerd
+WKprLebLeb;Inkoopkortingen en bonussen;winstverlies;4;Inkoopkortingen en bonussen inkoopwaarde handels- en productiegoederen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WKprKit;Kostprijs intercompany transacties;winstverlies;3;Kostprijs intercompany transacties;WKprKitKit;ja;RGS 3.8 (definitief);geverifieerd
+WKprKitKit;Kostprijs intercompany transacties;winstverlies;4;Kostprijs intercompany transacties inkoopwaarde handels- en productiegoederen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WKprTvl;Totaal van lasten;winstverlies;3;Totaal van lasten;WKprTvlIgp;ja;RGS 3.8 (definitief);geverifieerd
+WKprTvlVsg;Verstrekte subsidies of giften;winstverlies;4;Verstrekte subsidies of giften;WKprTvlVsgVsg;ja;RGS 3.8 (definitief);geverifieerd
+WOvb;Overige bedrijfsopbrengsten;winstverlies;2;Overige bedrijfsopbrengsten;WOvbLpd;ja;RGS 3.8 (definitief);geverifieerd
+WOvbOrs;Subsidiebaten;winstverlies;3;Subsidiebaten;WOvbOrsOel;ja;RGS 3.8 (definitief);geverifieerd
+WOvbOrsOel;Overheidssubsidies exclusief loonkostensubsidies;winstverlies;4;Overheidssubsidies exclusief loonkostensubsidies subsidiebaten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOvbOrsOsu;Overige ontvangen subsidies;winstverlies;4;Overige ontvangen subsidies subsidiebaten;WOvbOrsOsuSro;ja;RGS 3.8 (definitief);geverifieerd
+WOvbBue;Baten en giften uit fondsenwerving;winstverlies;3;Baten en giften uit fondsenwerving;WOvbBueCol;ja;RGS 3.8 (definitief);geverifieerd
+WOvbBueCol;Collecten;winstverlies;4;Collecten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOvbBueDeg;Donaties en giften;winstverlies;4;Donaties en giften;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOvbBueCtb;Contributies;winstverlies;4;Contributies;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOvbBueSpo;Sponsoring;winstverlies;4;Sponsoring;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOvbBueNal;Nalatenschappen;winstverlies;4;Nalatenschappen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOvbOvo;Overige opbrengsten;winstverlies;3;Overige opbrengsten;WOvbOvoOvo;ja;RGS 3.8 (definitief);geverifieerd
+WOvbOvoOvo;Overige opbrengsten niet elders genoemd;winstverlies;4;Overige opbrengsten niet elders genoemd baten uit overige activiteiten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WPer;Lasten uit hoofde van personeelsbeloningen;winstverlies;2;Lasten uit hoofde van personeelsbeloningen;WPerLes;ja;RGS 3.8 (definitief);geverifieerd
+WPerLes;Lonen en salarissen;winstverlies;3;Lonen en salarissen;WPerLesSld;ja;RGS 3.8 (definitief);geverifieerd
+WPerLesLon;Lonen;winstverlies;4;Lonen en salarissen;WPerLesLonLon;ja;RGS 3.8 (definitief);geverifieerd
+WPerLesVag;Vakantiebijslag;winstverlies;4;Vakantiebijslag lonen en salarissen;WPerLesVagVag;ja;RGS 3.8 (definitief);geverifieerd
+WPerLesVad;Vakantiedagen;winstverlies;4;Vakantiedagen lonen en salarissen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WPerLesOlr;Overige lonen en salarissen;winstverlies;4;Overige lonen en salarissen lonen en salarissen;WPerLesOlrOlr;ja;RGS 3.8 (definitief);geverifieerd
+WPerLesEuk;Eindejaarsuitkering;winstverlies;4;Eindejaarsuitkering;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WPerSol;Sociale lasten;winstverlies;3;Sociale lasten;WPerSolPsv;ja;RGS 3.8 (definitief);geverifieerd
+WPerSolPsv;Premies sociale verzekeringen;winstverlies;4;Premies sociale verzekeringen sociale lasten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WPerSolBiz;Bijdrage ziektekostenverzekering;winstverlies;4;Bijdrage ziektekostenverzekering sociale lasten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WPerSolOpr;Overige premies;winstverlies;4;Overige premies sociale lasten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WPerPen;Pensioenlasten;winstverlies;3;Pensioenlasten;WPerPenPen;ja;RGS 3.8 (definitief);geverifieerd
+WPerPenPen;Pensioenpremies;winstverlies;4;Pensioenpremies pensioenlasten;WPerPenPenPen;ja;RGS 3.8 (definitief);geverifieerd
+WAfs;Afschrijvingen op immateriële en materiële vaste activa;winstverlies;2;Afschrijvingen op immateriële en materiële vaste activa;WAfsAiv;ja;RGS 3.8 (definitief);geverifieerd
+WAfsAiv;Afschrijvingen op immateriële vaste activa;winstverlies;3;Afschrijvingen op immateriële vaste activa;WAfsAivOek;ja;RGS 3.8 (definitief);geverifieerd
+WAfsAmv;Afschrijvingen op materiële vaste activa;winstverlies;3;Afschrijvingen op materiële vaste activa;WAfsAmvAft;ja;RGS 3.8 (definitief);geverifieerd
+WAfsRvm;Boekresultaat op materiële vaste activa;winstverlies;3;Winsten of verliezen die ontstaan als gevolg van de buitengebruikstelling of afstoting van een materieel vast actief;WAfsRvmBrt;ja;RGS 3.8 (definitief);geverifieerd
+WWvi;Waardeveranderingen van immateriële en materiële vaste activa en vastgoedbeleggingen;winstverlies;2;Waardeveranderingen van immateriële en materiële vaste activa en vastgoedbeleggingen;WWviWvi;ja;RGS 3.8 (definitief);geverifieerd
+WBwv;Overige waardeveranderingen;winstverlies;2;Overige waardeveranderingen;WBwvObw;ja;RGS 3.8 (definitief);geverifieerd
+WBed;Overige bedrijfskosten;winstverlies;2;Overige bedrijfskosten;WBedBno;ja;RGS 3.8 (definitief);geverifieerd
+WBedWkr;Werkkostenregeling - detail;winstverlies;3;Werkkostenregeling - detail;WBedWkrWkf;ja;RGS 3.8 (definitief);geverifieerd
+WBedWkrWko;Werkkosten overig;winstverlies;4;Werkkosten overig overige personeelsgerelateerde kosten;WBedWkrWkoWee;ja;RGS 3.8 (definitief);geverifieerd
+WBedWkrWkoWee;Werkkosten eindheffing;winstverlies;5;Werkkosten eindheffing overige personeelsgerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedOvp;Overige personeelsgerelateerde kosten;winstverlies;3;Overige personeelsgerelateerde kosten;WBedOvpUik;ja;RGS 3.8 (definitief);geverifieerd
+WBedOvpUik;Uitzendkrachten;winstverlies;4;Uitzendkrachten overige personeelskosten;WBedOvpUikUik;ja;RGS 3.8 (definitief);geverifieerd
+WBedOvpUit;Uitzendbedrijven;winstverlies;4;Uitzendbedrijven overige personeelskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedOvpWer;Wervingskosten;winstverlies;4;Wervingskosten overige personeelskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedOvpMlv;Maaltijden en consumpties personeel;winstverlies;4;Maaltijden en consumpties personeel;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedOvpRkv;Reiskostenvergoeding;winstverlies;4;Reiskostenvergoeding;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedOvpOvp;Overige personeelskosten niet elders genoemd;winstverlies;4;Overige personeelskosten niet elders genoemd overige personeelskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedOvpLbo;Loopbaanontwikkeling;winstverlies;4;Loopbaanontwikkeling;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedOvpOpk;Opleidingskosten;winstverlies;4;Opleidingskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedHui;Huisvestingskosten;winstverlies;3;Huisvestingskosten;WBedHuiErf;ja;RGS 3.8 (definitief);geverifieerd
+WBedHuiBeh;Betaalde huur;winstverlies;4;Betaalde huur huisvestingskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedHuiOng;Onderhoud gebouwen;winstverlies;4;Onderhoud gebouwen huisvestingskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedHuiSch;Schoonmaakkosten;winstverlies;4;Schoonmaakkosten huisvestingskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedHuiSer;Servicekosten;winstverlies;4;Servicekosten huisvestingskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedHuiBev;Beveiligingskosten;winstverlies;4;Beveiligingskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedHuiGwe;Gas,water en elektra (algemeen);winstverlies;4;Gas,water en elektra (algemeen);WBedHuiGweGas;ja;RGS 3.8 (definitief);geverifieerd
+WBedHuiAoz;Assurantiepremies onroerende zaak;winstverlies;4;Assurantiepremies onroerende zaak huisvestingskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedHuiOnz;Onroerende zaakbelasting;winstverlies;4;Onroerende zaakbelasting huisvestingskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedHuiMez;Milieuheffingen en zuiveringsleges;winstverlies;4;Milieuheffingen en zuiveringsleges huisvestingskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedEem;Exploitatie- en machinekosten;winstverlies;3;Exploitatie- en machinekosten;WBedEemRoi;ja;RGS 3.8 (definitief);geverifieerd
+WBedEemGsk;Gereedschapskosten;winstverlies;4;Gereedschapskosten exploitatie- en machinekosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedEemOme;Onderhoud machines;winstverlies;4;Onderhoud machines exploitatie- en machinekosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedEemOkm;Overige kosten machines;winstverlies;4;Overige kosten machines exploitatie- en machinekosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedEemVpm;Verpakkingsmaterialen;winstverlies;4;Verpakkingsmaterialen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkk;Verkoop gerelateerde kosten;winstverlies;3;Verkoop gerelateerde kosten;WBedVkkRea;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkRea;Reclame- en advertentiekosten;winstverlies;4;Reclame- en advertentiekosten verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkKos;Kosten sponsoring;winstverlies;4;Kosten sponsoring verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkRep;Representatiekosten;winstverlies;4;Representatiekosten verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkRev;Reis- en verblijfkosten;winstverlies;4;Reis- en verblijfkosten verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkVrk;Vrachtkosten;winstverlies;4;Vrachtkosten verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkInc;Incassokosten a.g.v. verkoopactiviteiten;winstverlies;4;Incassokosten a.g.v. verkoopactiviteiten verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkKmz;Kilometervergoeding zakelijke reizen;winstverlies;4;Kilometervergoeding zakelijke reizen verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkCom;Commissies;winstverlies;4;Commissies verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkDvd;Dotatie voorziening dubieuze debiteuren;winstverlies;4;Dotatie voorziening dubieuze debiteuren verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkAdd;Afboeking dubieuze debiteuren;winstverlies;4;Afboeking dubieuze debiteuren verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedVkkOvr;Overige verkoopkosten;winstverlies;4;Overige verkoopkosten verkoop gerelateerde kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAut;Autokosten en andere vervoermiddelen;winstverlies;3;Autokosten en andere vervoermiddelen;WBedAutBra;ja;RGS 3.8 (definitief);geverifieerd
+WBedAutBra;Brandstofkosten auto's en andere vervoermiddelen;winstverlies;4;Brandstofkosten auto's autokosten en andere vervoermiddelen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAutRoa;Reparatie en onderhoud auto's en andere vervoermiddelen;winstverlies;4;Reparatie en onderhoud auto's autokosten en andere vervoermiddelen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAutOpa;Operational leasing auto's en andere vervoermiddelen;winstverlies;4;Operational leasing auto's autokosten en andere vervoermiddelen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAutPar;Parkeerkosten auto's en andere vervoermiddelen;winstverlies;4;Parkeerkosten auto's autokosten en andere vervoermiddelen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAutOak;Overige autokosten en andere vervoermiddelen;winstverlies;4;Overige autokosten autokosten en andere vervoermiddelen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedTra;Transportkosten;winstverlies;3;Transportkosten;WBedTraBrr;ja;RGS 3.8 (definitief);geverifieerd
+WBedTraAki;Afhandelingskosten import;winstverlies;4;Afhandelingskosten import;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedTraOtr;Overige transportkosten;winstverlies;4;Overige transportkosten transportkosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedKan;Kantoorkosten;winstverlies;3;Kantoorkosten;WBedKanKan;ja;RGS 3.8 (definitief);geverifieerd
+WBedKanKan;Kantoorbenodigdheden;winstverlies;4;Kantoorbenodigdheden kantoorkosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedKanPor;Porti;winstverlies;4;Porti kantoorkosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedKanTef;Telefoonkosten;winstverlies;4;Telefoonkosten kantoorkosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedKanDru;Drukwerk;winstverlies;4;Drukwerk kantoorkosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedKanCea;Contributies en abonnementen;winstverlies;4;Contributies en abonnementen kantoorkosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedKanBoe;Boekhouding;winstverlies;4;Boekhouding kantoorkosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedKanKoa;Kosten automatisering;winstverlies;4;Kosten automatisering kantoorkosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedKanSof;Kosten software abonnementen;winstverlies;4;Kosten software abonnementen;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedOrg;Organisatiekosten;winstverlies;3;Organisatiekosten;WBedOrgHol;ja;RGS 3.8 (definitief);geverifieerd
+WBedOrgWrc;Bedrijfsrestaurant en verstrekkingen comsumpties werkvloer;winstverlies;4;Bedrijfsrestaurant en verstrekkingen comsumpties werkvloer;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAss;Assurantiekosten;winstverlies;3;Assurantiekosten;WBedAssBea;ja;RGS 3.8 (definitief);geverifieerd
+WBedAssOva;Overige assurantiepremies;winstverlies;4;Overige assurantiepremies assurantiekosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAea;Accountants- en advieskosten;winstverlies;3;Accountants- en advieskosten;WBedAeaAea;ja;RGS 3.8 (definitief);geverifieerd
+WBedAeaAdv;Overige advieskosten;winstverlies;4;Overige advieskosten accountants- en advieskosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAdl;Administratieve lasten;winstverlies;3;Administratieve lasten;WBedAdlHef;ja;RGS 3.8 (definitief);geverifieerd
+WBedAdlOvb;Overige belastingen;winstverlies;4;Overige belastingen administratieve lasten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAdlBan;Bankkosten;winstverlies;4;Bankkosten administratieve lasten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAdlVal;Valutaomrekeningsverschillen;winstverlies;4;Valutaomrekeningsverschillen administratieve lasten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAdlBev;Boetes en verhogingen belastingen en premies sociale verzekeringen;winstverlies;4;Boetes en verhogingen belastingen en premies sociale verzekeringen administratieve lasten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAdlNbo;Niet-verrekenbare BTW op kosten;winstverlies;4;Niet-verrekenbare BTW op kosten administratieve lasten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedDvv;Dotaties en vrijval voorzieningen;winstverlies;3;Dotaties en vrijval voorzieningen;WBedDvvDvu;ja;RGS 3.8 (definitief);geverifieerd
+WBedDvvDvc;Dotatie voorziening voor verlieslatende contracten;winstverlies;4;Dotatie voorziening voor verlieslatende contracten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAlk;Andere kosten;winstverlies;3;Andere kosten;WBedAlkOal;ja;RGS 3.8 (definitief);geverifieerd
+WBedAlkOal;Algemene kosten;winstverlies;4;Algemene kosten andere kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAlkKzo;Kosten zelfstandig ondernemer;winstverlies;4;Kosten zelfstandig ondernemer;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBedAlkDak;Doorberekende kosten;winstverlies;4;Doorberekende kosten andere kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WOvt;Opbrengst van vorderingen die tot de vaste activa behoren en van effecten;winstverlies;2;Opbrengst van vorderingen die tot de vaste activa behoren en van effecten;WOvtRof;ja;RGS 3.8 (definitief);geverifieerd
+WVhe;Vrijval herwaarderingsreserve;winstverlies;2;Vrijval herwaarderingsreserve;WVheVuh;ja;RGS 3.8 (definitief);geverifieerd
+WWfa;Waardeveranderingen van financiële vaste activa en van effecten;winstverlies;2;Waardeveranderingen van financiële vaste activa en van effecten;WWfaBwv;ja;RGS 3.8 (definitief);geverifieerd
+WWfaBwv;Waardeveranderingen van financiële vaste activa en van effecten;winstverlies;3;Waardeveranderingen van financiële vaste activa en van effecten;WWfaBwvFva;ja;RGS 3.8 (definitief);geverifieerd
+WFbe;Financiële baten en lasten;winstverlies;2;Financiële baten en lasten;WFbeRlm;ja;RGS 3.8 (definitief);geverifieerd
+WFbeRlm;Rentebaten en soortgelijke opbrengsten;winstverlies;3;Rentebaten en soortgelijke opbrengsten;WFbeRlmRgi;ja;RGS 3.8 (definitief);geverifieerd
+WFbeRls;Rentelasten en soortgelijke kosten;winstverlies;3;Rentelasten en soortgelijke kosten;WFbeRlsRal;ja;RGS 3.8 (definitief);geverifieerd
+WFbeRlsRdi;Rentelasten schulden op deelnemingen binnenland;winstverlies;4;Rentelasten schulden op deelnemingen binnenland rentelasten en soortgelijke kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WFbeOrl;Overige rentelasten;winstverlies;3;Overige rentelasten;WFbeOrlRpe;ja;RGS 3.8 (definitief);geverifieerd
+WFbeOrlRkb;Rente en kosten bank;winstverlies;4;Rente en kosten bank;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WFbeWis;Wisselkoersverschillen;winstverlies;3;Wisselkoersverschillen;WFbeWisWis;ja;RGS 3.8 (definitief);geverifieerd
+WFbeWisWis;Valutakoersverschillen;winstverlies;4;Valutakoersverschillen rentelasten en soortgelijke kosten;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WFbeAad;(Amortisatie van) agio en disagio;winstverlies;3;(Amortisatie van) agio en disagio;WFbeAadAad;ja;RGS 3.8 (definitief);geverifieerd
+WFbeAadAad;(Amortisatie van) agio en disagio;winstverlies;4;(Amortisatie van) agio en disagio;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBel;Belastingen;winstverlies;2;Belastingen;WBelBgr;ja;RGS 3.8 (definitief);geverifieerd
+WBelBgr;Belastingen over de winst of het verlies;winstverlies;3;Belastingen over de winst of het verlies;WBelBgrLab;ja;RGS 3.8 (definitief);geverifieerd
+WBelBgrBgr;Belastingen uit huidig boekjaar;winstverlies;4;Belastingen uit huidig boekjaar belastingen over de winst of het verlies;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WBelBgrBuv;Belastingen uit voorgaande boekjaren;winstverlies;4;Belastingen uit voorgaande boekjaren belastingen over de winst of het verlies;n.v.t.;ja;RGS 3.8 (definitief);geverifieerd
+WRed;Aandeel in resultaat van ondernemingen waarin wordt deelgenomen;winstverlies;2;Aandeel in resultaat van ondernemingen waarin wordt deelgenomen;WRedAir;ja;RGS 3.8 (definitief);geverifieerd
+WRedAir;Aandeel in resultaat van ondernemingen waarin wordt deelgenomen;winstverlies;3;Aandeel in resultaat van ondernemingen waarin wordt deelgenomen;WRedAirAwd;ja;RGS 3.8 (definitief);geverifieerd
+WLbe;Ledenbetalingen (inclusief reeds betaalde voorschotten);winstverlies;2;Ledenbetalingen (inclusief reeds betaalde voorschotten);WLbeLbv;ja;RGS 3.8 (definitief);geverifieerd
+WAad;Aandeel derden;winstverlies;2;Aandeel derden;WAadRav;ja;RGS 3.8 (definitief);geverifieerd
+WNer;Nettoresultaat;winstverlies;2;Nettoresultaat;WNerNew;ja;RGS 3.8 (definitief);geverifieerd
+WMfo;Mutatie fiscale oudedagsreserve;winstverlies;2;Mutatie fiscale oudedagsreserve;WMfoBel;ja;RGS 3.8 (definitief);geverifieerd
+NL;Niet in de jaarrekening (geheugen);geheugen;1;Posten die buiten de balans en de winst- en verliesrekening vallen;n.v.t.;nee;intern (geen RGS-code);intern
+NLmu;Niet in de jaarrekening - Memo/mutatie;geheugen;2;Mutaties voor analyses en kasstroomonderbouwing;n.v.t.;nee;intern (geen RGS-code);intern
+NLck;Niet in de jaarrekening - Controle;geheugen;2;Interne consistentiecontroles van de administratie;n.v.t.;nee;intern (geen RGS-code);intern
+NLItn;Niet in de jaarrekening - Interne saldi;geheugen;2;Tijdelijke resultaat- en tussenrekeningen;n.v.t.;nee;intern (geen RGS-code);intern

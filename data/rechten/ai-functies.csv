@@ -1,0 +1,137 @@
+﻿code;module;handeling
+A01;Verkoop — Facturen;lezen
+A02;Inkoop — Facturen;lezen
+A03;Bank — Mutaties;lezen
+A04;Bank — Mutaties;lezen
+A05;Instellingen — BTW;lezen
+A06;Debiteurenbeheer;lezen
+A07;Jaarrekening;lezen
+A08;Rapportage;lezen
+A09;AI — Assistent;lezen
+A10;AI — Assistent;lezen
+A100;Kassa;lezen
+A101;Bank — Mutaties;lezen
+A102;Boekhouding — Boeken;lezen
+A103;Praktijkwerkruimte;lezen
+A104;Relatiebeheer;lezen
+A105;Praktijkwerkruimte;lezen
+A106;Relatiebeheer;lezen
+A107;Praktijkwerkruimte;lezen
+A108;Verkoop — Offertes;lezen
+A109;Praktijkwerkruimte;lezen
+A11;Import & Migratie;lezen
+A110;Praktijkwerkruimte;lezen
+A111;AI — Assistent;lezen
+A112;Praktijkwerkruimte;lezen
+A113;Boekhouding — Boeken;lezen
+A114;Boekhouding — Boeken;lezen
+A115;BTW — Aangifte opstellen;lezen
+A116;BTW — Aangifte opstellen;lezen
+A117;Jaarrekening;lezen
+A118;Jaarrekening;lezen
+A119;Debiteurenbeheer;lezen
+A12;Instellingen — Bedrijf;lezen
+A121;Rapportage;lezen
+A122;Rapportage;lezen
+A123;Rapportage;lezen
+A124;AI — Assistent;lezen
+A125;Rapportage;lezen
+A126;Boekhouding — Boeken;lezen
+A128;BTW — Aangifte opstellen;lezen
+A13;Inkoop — Kosten/bonnen;lezen
+A130;Inkoop — Facturen;lezen
+A131;Boekhouding — Perioden afsluiten;lezen
+A132;Inkoop — Facturen;lezen
+A135;Inkoop — Facturen;lezen
+A136;Boekhouding — Boeken;lezen
+A14;Crediteurenbeheer;lezen
+A15;Inkoop — Kosten/bonnen;lezen
+A16;Verkoop — Offertes;lezen
+A17;Jaarrekening;lezen
+A18;Boekhouding — Boeken;lezen
+A19;BTW — Aangifte opstellen;lezen
+A20;Meldingscentrum;lezen
+A21;Crediteurenbeheer;lezen
+A22;Urenregistratie;lezen
+A23;Salaris — Rapporten;lezen
+A232;Huishoudboekje;lezen
+A233;Inkoop — Facturen;lezen
+A24;Praktijkwerkruimte;lezen
+A240;BTW — Aangifte opstellen;lezen
+A241;BTW — Aangifte opstellen;lezen
+A242;Import & Migratie;lezen
+A25;Praktijkwerkruimte;lezen
+A26;Verkoop — Facturen;lezen
+A27;AI — Assistent;lezen
+A28;Relatiebeheer;lezen
+A29;AI — Assistent;lezen
+A30;Verkoop — Facturen;lezen
+A31;Praktijkwerkruimte;lezen
+A32;Praktijkwerkruimte;lezen
+A33;Praktijkwerkruimte;lezen
+A34;Praktijkwerkruimte;lezen
+A35;Praktijkwerkruimte;lezen
+A36;Praktijkwerkruimte;lezen
+A37;Praktijkwerkruimte;lezen
+A38;Praktijkwerkruimte;lezen
+A39;Praktijkwerkruimte;lezen
+A40;Praktijkwerkruimte;lezen
+A41;Praktijkwerkruimte;lezen
+A42;Praktijkwerkruimte;lezen
+A43;Praktijkwerkruimte;lezen
+A44;Praktijkwerkruimte;lezen
+A45;Praktijkwerkruimte;lezen
+A46;Praktijkwerkruimte;lezen
+A47;Praktijkwerkruimte;lezen
+A48;Praktijkwerkruimte;lezen
+A49;Praktijkwerkruimte;lezen
+A50;Praktijkwerkruimte;lezen
+A51;Praktijkwerkruimte;lezen
+A52;Praktijkwerkruimte;lezen
+A53;Praktijkwerkruimte;lezen
+A54;Praktijkwerkruimte;lezen
+A55;Praktijkwerkruimte;lezen
+A56;Relatiebeheer;lezen
+A57;Verkoop — Facturen;lezen
+A58;BTW — Aangifte opstellen;lezen
+A62;Jaarrekening;lezen
+A63;Praktijkwerkruimte;lezen
+A64;Praktijkwerkruimte;lezen
+A65;Praktijkwerkruimte;lezen
+A66;Praktijkwerkruimte;lezen
+A67;Praktijkwerkruimte;lezen
+A68;Jaarrekening;lezen
+A69;Boekhouding — Boeken;lezen
+A70;Jaarrekening;lezen
+A71;Praktijkwerkruimte;lezen
+A72;Praktijkwerkruimte;lezen
+A73;BTW — Overzicht;lezen
+A74;BTW — Aangifte opstellen;lezen
+A75;BTW — Overzicht;lezen
+A76;BTW — Overzicht;lezen
+A77;Inkoop — Facturen;lezen
+A78;BTW — Aangifte opstellen;lezen
+A79;Jaarrekening;lezen
+A80;BTW — Aangifte opstellen;lezen
+A81;Instellingen — BTW;lezen
+A82;BTW — Overzicht;lezen
+A83;Jaarrekening;lezen
+A84;Jaarrekening;lezen
+A85;Jaarrekening;lezen
+A86;Jaarrekening;lezen
+A87;Jaarrekening;lezen
+A88;Jaarrekening;lezen
+A89;Jaarrekening;lezen
+A90;Jaarrekening;lezen
+A91;Jaarrekening;lezen
+A92;Jaarrekening;lezen
+A93;Boekhouding — Boeken;lezen
+A94;Boekhouding — Boeken;lezen
+A95;Boekhouding — Boeken;lezen
+A96;Debiteurenbeheer;lezen
+A97;Crediteurenbeheer;lezen
+A98;Voorraad;lezen
+A99;Boekhouding — Vaste activa;lezen
+A243;Salaris — Loonaangifte;lezen
+A244;Jaarrekening;lezen
+A245;IB — Aangifte opstellen;lezen

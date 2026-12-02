@@ -1,0 +1,187 @@
+﻿nummer;naam;type;rgs_code;standaard_btw_inkoop;standaard_btw_verkoop;toelichting;status_btw_koppeling;btw_klasse;status_rgs;toelichting_rgs
+0001;Omslagboek investeringen - lineair;kosten;WAfsAmv;;;Afschrijving investeringen maandelijks;te-valideren;A;te-valideren;omslag van afschrijvingen - groep afschrijvingen materiele vaste activa
+0002;Omslagboek investeringen - degressief;kosten;WAfsAmv;;;Afschrijving investeringen degressief;te-valideren;A;te-valideren;omslag van afschrijvingen - groep afschrijvingen materiele vaste activa
+0010;Omslagboek vaste kosten;kosten;WBedAlkOal;;;Vaste kosten per maand;te-valideren;C;te-valideren;omslagrekening zonder eigen RGS-plaats - algemene kosten
+0100;Resultaten vorig boekjaar;passief;;;;Niet als doelrekening voor de jaarafsluiting (RA-32);te-valideren;A;te-valideren;passiefrekening zonder eigen-vermogens-RGS (F-05) - RGS kent resultaat vorig boekjaar alleen in het eigen vermogen - geen eenduidige code (ONBEKEND)
+1000;Kas;actief;BLimKasKas;;;Geldautomaat / kas;te-valideren;A;geverifieerd;
+1100;Bank - betaalrekening;actief;BLimBanRba;;;Hoofdrekening ING/ABN/Rabo;te-valideren;A;geverifieerd;
+1110;Bank - spaarrekening;actief;BLimBanSpa;;;Spaarrekening;te-valideren;A;geverifieerd;
+1120;Bank - gezamenlijke rekening;actief;BLimBanRbb;;;Gezamenlijke rekening partners;te-valideren;A;te-valideren;tweede bankrekening - RGS kent geen aparte code voor een gezamenlijke rekening
+1130;Bank - vreemd vermogen;actief;BLimBan;;;Derdenrekening;te-valideren;A;te-valideren;betekenis van bank vreemd vermogen onduidelijk - groep tegoeden bij banken
+1200;Debiteuren;actief;BVorDebHad;;;Debiteuren algemeen;te-valideren;A;geverifieerd;
+1201;Debiteuren - btw;actief;BVorDebHad;;;Debiteuren met intracommunautaire facturatie;te-valideren;A;te-valideren;aparte debiteurenrekening btw heeft geen eigen RGS-code
+1205;Herwaardering vreemde valuta debiteuren;actief;BVorDebHad;;;Koersherwaardering van openstaande debiteurenposten in vreemde valuta (OPEN-18);te-valideren;A;te-valideren;RGS-code van de onderliggende post Handelsdebiteuren nominaal (OPEN-18) - indeling niet tegen een RGS-bron geverifieerd
+1210;Debiteuren - waarborgen;actief;BVorOvrWbs;;;Waarborgen van klanten;te-valideren;A;geverifieerd;
+1250;Vordering op Kvk/overheid;actief;BVorOvrOvk;;;Overheidsvordering (bv. subsidie);te-valideren;A;te-valideren;vordering op de overheid - RGS-code Overheid is alleen voor woningcorporaties
+1300;Te ontvangen BTW;actief;BVorVbkTvo;;;BTW-voorbetalingen en -verschuivingen;te-valideren;A;geverifieerd;
+1301;Te ontvangen BTW - verlegging;actief;BVorVbkTvo;;;Teruggave verleggings-BTW;te-valideren;A;te-valideren;verlegde btw heeft geen aparte vorderingscode
+1302;Te vorderen BTW;actief;BVorVbkTvo;;;BTW-vordering (teruggaaf);te-valideren;A;te-valideren;RGS zet de voorbelasting ook onder BSchBepBoo (5b) - keuze bij de RGS-review
+1350;Vorderingen op eisen;actief;BVorOvrOvk;;;Schadeloosstelling / dwangsom;te-valideren;A;te-valideren;betekenis van de rekening onduidelijk - overige vorderingen
+1400;Voorraad goederen;actief;BVrdHanVoo;;;Voorraad handelsgoederen, gemiddelde kostprijs;te-valideren;A;te-valideren;voorraad goederen - handelsgoederen aangenomen
+1410;Voorraad gereed product;actief;BVrdGepVoo;;;Eigen productie;te-valideren;A;geverifieerd;
+1420;Voorraad grondstoffen;actief;BVrdGehVoo;;;Grondstoffen/productie;te-valideren;A;geverifieerd;
+1490;Voorraadkosten;actief;BVrd;;;Waardering verschil voorraad;te-valideren;A;te-valideren;voorraadkosten hebben geen eigen code - groep voorraden
+1500;Gebouwen en terreinen;actief;BMvaBegVvp;;;Aankoopwaarde (incl. BTW);te-valideren;A;te-valideren;terreinen hebben een eigen code (BMvaTerVvp)
+1510;Aankoopwaarde gebouwen - cum. afschrijving;actief;BMvaBegCae;;;Tegenrekening afschrijving;te-valideren;A;geverifieerd;
+1590;Kosten van verwerving gebouwen;actief;BMvaBegVvp;;;Aankoopkosten ten laste van waarde;te-valideren;A;te-valideren;kosten van verwerving horen bij de verkrijgingsprijs van het gebouw
+1600;Inventaris machines en installaties;actief;BMvaMeiVvp;;;Machines en installaties;te-valideren;A;geverifieerd;
+1610;Cumulatieve afschrijving machines;actief;BMvaMeiCae;;;Tegenrekening;te-valideren;A;geverifieerd;
+1620;Inventaris inventaris/goederen eigen bedrijf;actief;BMvaBeiVvp;;;Werkplaatsinventaris;te-valideren;A;geverifieerd;
+1630;Cumulatieve afschrijving inventaris;actief;BMvaBeiCae;;;Tegenrekening;te-valideren;A;geverifieerd;
+1650;Vervoermiddelen;actief;BMvaTevVvp;;;Auto's, bestelwagens;te-valideren;A;geverifieerd;
+1660;Cumulatieve afschrijving vervoermiddelen;actief;BMvaTevCae;;;Tegenrekening;te-valideren;A;geverifieerd;
+1670;Computers en IT-hardware;actief;BMvaObeVvp;;;Laptops, servers;te-valideren;A;te-valideren;computers kunnen ook onder inventaris (BMvaBeiVvp)
+1680;Cumulatieve afschrijving IT-hardware;actief;BMvaObeCae;;;Tegenrekening;te-valideren;A;te-valideren;computers kunnen ook onder inventaris (BMvaBeiCae)
+1700;Immateriele vaste activa - goodwill;actief;BIvaGooVvp;;;Goodwill (bij overdracht bedrijf);te-valideren;A;geverifieerd;
+1701;Immateriele vaste activa - softwarelicenties;actief;BIvaCevVvp;;;Gekochte software;te-valideren;A;te-valideren;softwarelicentie als intellectuele eigendom - RGS 3.8 kent ook overige immateriele vaste activa
+1702;Cumulatieve afschrijving softwarelicenties;actief;BIvaCevCae;;;Tegenrekening;te-valideren;A;te-valideren;softwarelicentie als intellectuele eigendom - RGS 3.8 kent ook overige immateriele vaste activa
+1703;Immateriele vaste activa - vergunningen/huisrechten;actief;BIvaCevVvp;;;;te-valideren;A;geverifieerd;
+1800;Aankoopwaarde leasemiddelen;actief;BMvaObeVvp;;;Leasecontracten > 1 jaar;te-valideren;A;te-valideren;leasemiddelen (financiele lease) - andere vaste bedrijfsmiddelen aangenomen
+1810;Cumulatieve afschrijving leasemiddelen;actief;BMvaObeCae;;;;te-valideren;A;te-valideren;leasemiddelen (financiele lease) - andere vaste bedrijfsmiddelen aangenomen
+1900;Vastgoedbelegging;actief;BVasSviVvp;;;Belegging in onroerende zaken;te-valideren;A;te-valideren;vastgoedbelegging in exploitatie aangenomen
+2000;Crediteuren;passief;BSchCreHac;;;Leveranciers algemeen;te-valideren;A;geverifieerd;
+2001;Crediteuren - btw;passief;BSchCreHac;;;Crediteuren intracommunautair;te-valideren;A;te-valideren;aparte crediteurenrekening btw heeft geen eigen RGS-code
+2005;Herwaardering vreemde valuta crediteuren;passief;BSchCreHac;;;Koersherwaardering van openstaande crediteurenposten in vreemde valuta (OPEN-18);te-valideren;A;te-valideren;RGS-code van de onderliggende post Handelscrediteuren nominaal (OPEN-18) - indeling niet tegen een RGS-bron geverifieerd
+2050;Crediteuren - waarborgen ontvangen;passief;BSchOvsWaa;;;Waarborgen van leveranciers;te-valideren;A;geverifieerd;
+2100;Te betalen BTW;passief;BSchBepBtw;;;BTW- verschuldiging;te-valideren;A;geverifieerd;
+2101;Te betalen BTW - verlegging;passief;BSchBepBtw;;;;te-valideren;A;te-valideren;verlegde btw kan ook op de rubriekcodes (BSchBepBlw of BSchBepBlu)
+2150;Vooruitontvangen bedragen;passief;BSchOpaOop;;;Vooruitfacturen;te-valideren;A;te-valideren;vooruitontvangen bedragen - overige overlopende passiva
+2170;Vooruitbedragen ontvangen (abonnementen);passief;BSchOpaVgo;;;Maandelijkse/abonnement facturen;te-valideren;A;te-valideren;vooruitontvangen abonnementen als vooruitgefactureerde omzet
+2200;Loonbelasting te betalen;passief;BSchBepLhe;;;Loonheffing;te-valideren;A;geverifieerd;
+2210;Premies werknemersverzekering;passief;BSchBepLhe;;;;te-valideren;A;te-valideren;premies werknemersverzekeringen zijn onderdeel van de loonheffingen
+2220;Omzetbelasting kolk/verzuim;passief;BSchBepBtw;;;;te-valideren;A;te-valideren;naam van de rekening onduidelijk - te betalen omzetbelasting aangenomen
+2230;Vennootschapsbelasting;passief;BSchBepVpb;;;Vpb;te-valideren;A;geverifieerd;
+2240;Inkomstenbelasting voorlopig;passief;BSchBepOvb;;;;te-valideren;A;te-valideren;inkomstenbelasting is een privéschuld van de ondernemer - overige belastingen aangenomen
+2250;Dividendbelasting;passief;BSchBepTdb;;;;te-valideren;A;geverifieerd;
+2400;Leningen bij particulieren/instanties;passief;BLasOlsOsl;;;Ondernemingslening;te-valideren;A;te-valideren;lening bij particulieren of instanties - overige langlopende schulden
+2401;Duurleningen - aflossing;passief;BLasOlsAfl;;;Aflossingsverplichting < 1 jaar;te-valideren;A;te-valideren;aflossing van een lening - overige langlopende schulden
+2410;Eigen vermogen - gestort kapitaal;passief;BEivGok;;;Gestort aandeelkapitaal BV/NV;te-valideren;A;geverifieerd;
+2411;Eigen vermogen - agio/opgaaf;passief;BEivAgi;;;;te-valideren;A;geverifieerd;
+2420;Eigen vermogen - winstreserve;passief;BEivOvrAlr;;;Winstbestemming;te-valideren;A;geverifieerd;
+2421;Eigen vermogen - ingebracht kapitaal;passief;BEivOkc;;;Inbreng in BV i.o. / RVV;te-valideren;A;geverifieerd;
+2490;Voorzieningen pensioenverplichtingen;passief;BVrzVvp;;;;te-valideren;A;geverifieerd;
+2491;Voorzieningen - latente belastingverplichtingen;passief;BVrzVvbVlb;;;;te-valideren;A;geverifieerd;
+2492;Voorzieningen - onzekerheid/claims;passief;BVrzOvzVuc;;;;te-valideren;A;te-valideren;voorziening voor claims aangenomen
+2493;Voorzieningen - herstructurering;passief;BVrzOvzVir;;;;te-valideren;A;geverifieerd;
+2499;Overige voorzieningen;passief;BVrzOvzOvz;;;;te-valideren;A;geverifieerd;
+3000;Eigen vermogen (particuliere ondernemer);passief;BEivKapOnd;;;Privé-inkomsten/uitgaven IB;te-valideren;A;geverifieerd;
+3010;Privé-opnamen;passief;BEivKapPro;;;Privé-opnamen eenmanszaak en vennoot 1 (vof) - RGS 3.8 niveau 4;te-valideren;A;geverifieerd;
+3011;Privé-gebruik auto en bedrijfsmiddelen;passief;BEivKapProPmv;;;Privé-opname eenmanszaak en vennoot 1 (vof) - privégebruik materiële vaste activa - RGS 3.8 niveau 5;te-valideren;A;te-valideren;nummer en naam ter keuring door de operator (V207 R2-REK-O4)
+3012;Privé-aandeel zakelijke lasten;passief;BEivKapProPiz;;;Privé-opname eenmanszaak en vennoot 1 (vof) - privé-aandeel in zakelijke lasten - RGS 3.8 niveau 5;te-valideren;A;te-valideren;nummer en naam ter keuring door de operator (V207 R2-REK-O4)
+3013;Privé-premies;passief;BEivKapProPpr;;;Privé-opname eenmanszaak en vennoot 1 (vof) - privé betaalde premies - RGS 3.8 niveau 5;te-valideren;A;te-valideren;nummer en naam ter keuring door de operator (V207 R2-REK-O4)
+3014;Privé-belastingen;passief;BEivKapProPri;;;Privé-opname eenmanszaak en vennoot 1 (vof) - privébelastingen - RGS 3.8 niveau 5;te-valideren;A;te-valideren;nummer en naam ter keuring door de operator (V207 R2-REK-O4)
+3015;Overige privé-opnamen;passief;BEivKapProOvp;;;Privé-opname eenmanszaak en vennoot 1 (vof) - overige - RGS 3.8 niveau 5;te-valideren;A;te-valideren;nummer en naam ter keuring door de operator (V207 R2-REK-O4)
+3020;Privé-stortingen;passief;BEivKapPrs;;;Privé-stortingen eenmanszaak en vennoot 1 (vof) - RGS 3.8 niveau 4;te-valideren;A;geverifieerd;
+4000;Omzet uit verkoop producten;opbrengst;WOmz;;HOOG-21;Binnenlandse verkoop 21%;te-valideren;B;te-valideren;producten zijn eigen productie (WOmzNop) of handelsgoederen (WOmzNoh) - groep netto-omzet
+4010;Omzet uit diensten;opbrengst;WOmzNodOdh;;HOOG-21;Diensten 21%;te-valideren;B;geverifieerd;
+4020;Omzet uit verkopen - laag tarief;opbrengst;WOmz;;LAAG-09;;te-valideren;B;te-valideren;goederen zijn eigen productie of handelsgoederen - groep netto-omzet
+4030;Omzet - intracommunautaire leveringen goederen;opbrengst;WOmz;;NUL-ICP-GOED;Rubriek 3b;te-valideren;B;te-valideren;goederen zijn eigen productie of handelsgoederen (rubriek 3b) - groep netto-omzet
+4040;Omzet - intracommunautaire diensten;opbrengst;WOmzNodOdi;;NUL-ICP-DIENST;Verlegging, rubriek 3b;te-valideren;B;geverifieerd;
+4050;Omzet - export buiten EU;opbrengst;WOmz;;NUL-EXPORT;;te-valideren;B;te-valideren;goederen zijn eigen productie of handelsgoederen (rubriek 3a) - groep netto-omzet
+4060;Omzet - KOR vrijgesteld;opbrengst;WOmz;;KOR-VRIJ;KOR-actief;te-valideren;B;te-valideren;KOR-omzet kan goederen of diensten zijn - groep netto-omzet
+4070;Omzet - vrijgesteld (zorg/onderwijs);opbrengst;WOmzNodNod;;;;te-valideren;C;geverifieerd;
+4100;Omzet - meerwerk/uitvoering projecten;opbrengst;WOmzNodOdh;;HOOG-21;Turnover;te-valideren;B;te-valideren;projecten kunnen ook goederen bevatten
+4200;Omzet - declarabele uren;opbrengst;WOmzNodOdh;;HOOG-21;Uurtarief-omzet;te-valideren;B;geverifieerd;
+4300;Omzet - verhuur;opbrengst;WOmzNod;;;;te-valideren;C;te-valideren;verhuur is belast of vrijgesteld - groep diensten
+4400;Omzet - cursus/training;opbrengst;WOmzNod;;;;te-valideren;C;te-valideren;tarief van cursussen hangt van de cursus af - groep diensten
+4500;Omzet - royalty/licenties;opbrengst;WOmzNoo;;;;te-valideren;C;te-valideren;royalty (WOmzNooNdy) of licenties (WOmzNooNdl) - groep overige netto-omzet
+4600;Omzet subsidies;opbrengst;WOvbOvoOvo;;;;te-valideren;C;te-valideren;RGS kent geen eigen code voor ontvangen subsidies
+4900;Omzet overige bedrijfsopbrengsten;opbrengst;WOvbOvoOvo;;;;te-valideren;C;geverifieerd;
+4901;Schadevergoeding ontvangen;opbrengst;WOvbOvoOvo;;;;te-valideren;A;te-valideren;een schadevergoeding van een verzekeraar hoort op WOvbVezOvu
+4902;Winst verkoop vaste activa;opbrengst;WAfsRvm;;;;te-valideren;A;te-valideren;boekresultaat per soort actief (WAfsRvm...) - groep materiele vaste activa
+4903;Koerswinst vreemde valuta;opbrengst;WFbeWis;;;;te-valideren;A;te-valideren;koersresultaat - groep wisselkoersverschillen
+5000;Lonen - brutosalaris;kosten;WPerLesLon;;;Personeelssom;te-valideren;A;geverifieerd;
+5001;Lonen - uurtarief eigen ondernemer (IB);kosten;WBedAlkKzo;;;Fictieve loonkosten IB-ondernemer;te-valideren;A;te-valideren;een eenmanszaak betaalt zichzelf geen loon - kosten zelfstandig ondernemer aangenomen
+5002;Lonen - ondernemerslening/participatie;kosten;WPer;;;;te-valideren;A;te-valideren;betekenis van de rekening onduidelijk - groep personeelsbeloningen
+5003;Lonen - interim-/uitzendkrachten;kosten;WBedOvpUik;INKOOP-21;;;te-valideren;B;geverifieerd;
+5010;Premies sociale verzekeringen werkgever;kosten;WPerSolPsv;;;;te-valideren;A;geverifieerd;
+5020;Overige personeelskosten;kosten;WBedOvpOvp;;;Opleidingen, reis- en verblijfkosten;te-valideren;C;geverifieerd;
+5030;Werving en selectie;kosten;WBedOvpWer;INKOOP-21;;;te-valideren;B;geverifieerd;
+5100;Eten/drinken/verzorging personeel;kosten;WBedOvpMlv;;;;te-valideren;C;geverifieerd;
+5110;Bedrijfskantine en representatie personeel;kosten;WBedOrgWrc;;;;te-valideren;C;te-valideren;representatie personeel kan ook personeelsuitjes zijn (WBedOvpPug)
+5200;Uitkeringen ziekteverzuim;kosten;WPerLesOlr;;;Doorbetaling bij ziekte;te-valideren;A;te-valideren;loondoorbetaling bij ziekte - overige lonen aangenomen
+5300;Vakantiegeld - opbouw;kosten;WPerLesVag;;;;te-valideren;A;geverifieerd;
+5310;Eindejaarsuitkeringen;kosten;WPerLesEuk;;;;te-valideren;A;geverifieerd;
+5900;Laden socialezekerheidspremies werknemers;kosten;WPerSolOpr;;;;te-valideren;A;te-valideren;naam van de rekening onduidelijk - overige premies aangenomen
+6100;Huur bedrijfspand;kosten;WBedHuiBeh;;;;te-valideren;C;geverifieerd;
+6101;Huur woning (IB - woning);kosten;WBedHuiBeh;;;Fictieve kosten IB-ondernemer;te-valideren;C;te-valideren;huur van een woning is zakelijk alleen voor het bedrijfsdeel
+6102;Huur kantoorwerkplek/coworking;kosten;WBedHuiBeh;;;;te-valideren;C;te-valideren;coworking kan ook een dienst zijn zonder huur
+6110;Servicekosten, exploitatie-energiekosten pand;kosten;WBedHuiSer;;;;te-valideren;C;te-valideren;energie heeft eigen codes (WBedHuiGwe)
+6120;Schoonmaak pand;kosten;WBedHuiSch;INKOOP-21;;;te-valideren;B;geverifieerd;
+6130;Onderhoud en kleine herstellingen gebouwen;kosten;WBedHuiOng;INKOOP-21;;;te-valideren;B;geverifieerd;
+6140;Premie onroerende zaken;kosten;WBedHuiAoz;;;;te-valideren;A;geverifieerd;
+6150;Vastgoedbelasting;kosten;WBedHuiOnz;;;;te-valideren;A;te-valideren;vastgoedbelasting als onroerendezaakbelasting aangenomen
+6160;Water, gas, elektriciteit;kosten;WBedHuiGwe;;;;te-valideren;C;geverifieerd;
+6170;Internet en telefonie kantoor;kosten;WBedKanTef;INKOOP-21;;;te-valideren;B;te-valideren;internet valt ook onder kosten automatisering
+6200;Kantoorbehoeften en schrijfgerei;kosten;WBedKanKan;INKOOP-21;;;te-valideren;B;geverifieerd;
+6210;Drukkosten en kopieerkosten;kosten;WBedKanDru;INKOOP-21;;;te-valideren;B;geverifieerd;
+6220;Portokosten;kosten;WBedKanPor;;;;te-valideren;C;geverifieerd;
+6230;Verpakmateriaal;kosten;WBedEemVpm;INKOOP-21;;;te-valideren;B;geverifieerd;
+6240;Kassa-/bonpapier;kosten;WBedKanKan;INKOOP-21;;;te-valideren;B;te-valideren;kassapapier als kantoorbenodigdheden aangenomen
+6300;Software en abonnementen;kosten;WBedKanSof;;;Boekhoudsoftware, cloud, tools;te-valideren;C;geverifieerd;
+6301;Hosting en domeinen;kosten;WBedKanKoa;;;;te-valideren;C;te-valideren;hosting als kosten automatisering aangenomen
+6302;Licenties en support;kosten;WBedKanSof;;;;te-valideren;C;te-valideren;licenties en support - softwareabonnementen aangenomen
+6303;AI- en databronnen (abonnement);kosten;WBedKanSof;;;API/subscription databronnen;te-valideren;C;te-valideren;databronnen kunnen ook contributies en abonnementen zijn
+6400;Verzekeringen zakelijk;kosten;WBedAssOva;;;Aansprakelijkheid, brand, WA, reis;te-valideren;A;geverifieerd;
+6401;Verzekering rechtsbijstand;kosten;WBedAssOva;;;;te-valideren;A;geverifieerd;
+6410;Verzekeringsadministratiekosten;kosten;WBedAss;;;;te-valideren;C;te-valideren;administratiekosten van een verzekeraar - groep assurantiekosten
+6500;Accountant, advocaat en notaris;kosten;WBedAea;INKOOP-21;;Fiscale en juridische advisering;te-valideren;B;te-valideren;accountant (WBedAeaAea), notaris (WBedAeaNot) of advocaat (WBedAeaAej) - groep
+6501;Boekhoud- en administratiekosten;kosten;WBedKanBoe;INKOOP-21;;Uitbestede administratie;te-valideren;B;geverifieerd;
+6502;Kosten belastingadvies;kosten;WBedAeaAdv;INKOOP-21;;;te-valideren;B;te-valideren;belastingadvies als overige advieskosten aangenomen
+6600;Reis- en verpleegkosten;kosten;WBedVkkRev;;;;te-valideren;C;te-valideren;reiskosten kunnen ook personeelskosten zijn (WBedOvpRkv)
+6610;Reiskosten buitenland;kosten;WBedVkkRev;;;;te-valideren;C;te-valideren;reiskosten kunnen ook personeelskosten zijn (WBedOvpRkv)
+6620;Kilometervergoeding eigen auto (IB);kosten;WBedVkkKmz;;;Fictieve kosten IB-ondernemer;te-valideren;A;te-valideren;kilometervergoeding zakelijke reizen aangenomen
+6630;Verblijfkosten/maaltijden zakelijk;kosten;WBedVkkRev;;;;te-valideren;C;te-valideren;verblijf en maaltijden bij zakelijke reizen aangenomen
+6640;Congressen en seminars;kosten;WBedOvpOpk;;;;te-valideren;C;te-valideren;congressen als opleidingskosten aangenomen
+6700;Autokosten - brandstof/laden;kosten;WBedAutBra;;;;te-valideren;C;geverifieerd;
+6710;Autokosten - onderhoud en reparatie;kosten;WBedAutRoa;INKOOP-21;;;te-valideren;B;geverifieerd;
+6720;Autokosten - verzekering en belastingen;kosten;WBedAut;;;;te-valideren;A;te-valideren;verzekering (WBedAutAsa) en belasting (WBedAutMot) hebben elk een code - groep autokosten
+6730;Autokosten - lease;kosten;WBedAutOpa;;;;te-valideren;C;geverifieerd;
+6740;Autokosten - parkeergeld en tol;kosten;WBedAutPar;;;;te-valideren;C;te-valideren;tol heeft geen eigen code - parkeerkosten aangenomen
+6750;Rittenregistratie en declaraties chauffeurs;kosten;WBedAutOak;;;;te-valideren;C;te-valideren;overige autokosten aangenomen
+6800;Machine- en installatiekosten;kosten;WBedEemOkm;INKOOP-21;;;te-valideren;B;geverifieerd;
+6810;Onderhoud machines;kosten;WBedEemOme;INKOOP-21;;;te-valideren;B;geverifieerd;
+6820;Gereedschap en werkleiding;kosten;WBedEemGsk;INKOOP-21;;;te-valideren;B;geverifieerd;
+6830;Kosten productie - grondstoffen;kosten;WKprKvgKvg;;;;te-valideren;C;te-valideren;grondstoffen ingekocht in Nederland aangenomen (buitenland WKprKvgKgi) - de bovenliggende RGS 3.8-code WKprKvg komt in de bron twee keer voor
+6840;Kosten productie - materiaalverbruik;kosten;WKprKvgKvg;;;;te-valideren;C;te-valideren;materiaalverbruik als grond- en hulpstoffen aangenomen - de bovenliggende RGS 3.8-code WKprKvg komt in de bron twee keer voor
+6850;Uitbesteed werk / loonwerk;kosten;WKprKuwKuw;;;;te-valideren;C;geverifieerd;
+6900;Verkoopkosten - commissie;kosten;WBedVkkCom;INKOOP-21;;;te-valideren;B;geverifieerd;
+6910;Verkoopkosten - advertenties en marketing;kosten;WBedVkkRea;INKOOP-21;;;te-valideren;B;geverifieerd;
+6920;Verkoopkosten - beurs en relatiegeschenken;kosten;WBedVkk;;;;te-valideren;C;te-valideren;beurs (WBedVkkBeu) en relatiegeschenken (WBedVkkRel) hebben elk een code - groep verkoopkosten
+6930;Verkoopkosten - verpakkingskosten;kosten;WBedEemVpm;INKOOP-21;;;te-valideren;B;te-valideren;verpakkingskosten bij verkoop als verpakkingsmaterialen aangenomen
+6940;Portokosten uitgaande verzending;kosten;WBedVkkVrk;;;;te-valideren;C;te-valideren;porto bij verzending als vrachtkosten aangenomen
+6950;Wijzigingskosten/retourkosten klanten;kosten;WBedVkkOvr;;;;te-valideren;C;te-valideren;retourkosten als overige verkoopkosten aangenomen
+7000;Verzend- en transportkosten goederen;kosten;WBedVkkVrk;INKOOP-21;;;te-valideren;B;geverifieerd;
+7100;Inkoop van goederen (grondstoffen/handel);kosten;WKprInhInh;;;Directe inkoop;te-valideren;C;te-valideren;grondstoffen horen op WKprKvgKvg - handelsgoederen aangenomen
+7101;Inkoop - retouren leveranciers;kosten;WKprInhInh;;;;te-valideren;C;te-valideren;retouren als correctie op de inkoopwaarde handelsgoederen
+7200;Transportkosten inkoop;kosten;WBedTraOtr;INKOOP-21;;;te-valideren;B;te-valideren;transport bij inkoop kan ook kostprijs zijn (WKprKuwAek)
+7300;Douanekosten en invoerbelasting;kosten;WBedTraAki;;;;te-valideren;C;te-valideren;douanekosten als afhandelingskosten import aangenomen - invoerrechten zijn een belasting
+7400;Afschrijvingen vaste activa;kosten;WAfsAmv;;;Uit omslagboek 0001/0002;te-valideren;A;te-valideren;afschrijving per soort actief (WAfsAmv...) - groep materiele vaste activa
+7401;Afschrijvingen softwarelicenties;kosten;WAfsAiv;;;;te-valideren;A;te-valideren;afschrijving per soort actief (WAfsAiv...) - groep immateriele vaste activa
+7500;Kosten van aankoop en verkoop;kosten;WBedAlkOal;;;;te-valideren;C;te-valideren;betekenis van de rekening onduidelijk - algemene kosten
+7600;Bank- en betaalkosten;kosten;WBedAdlBan;;;;te-valideren;A;geverifieerd;
+7601;Betaalkosten iDEAL/creditcard;kosten;WBedAdlBan;;;;te-valideren;A;geverifieerd;
+7602;Incassokosten;kosten;WBedVkkInc;INKOOP-21;;;te-valideren;B;te-valideren;incassokosten bij de verkoop aangenomen (kantoor: WBedKanInc)
+7603;Kosten betaalrekening;kosten;WBedAdlBan;;;;te-valideren;A;geverifieerd;
+7700;Boekverlies en afschrijving debiteuren;kosten;WBedVkkAdd;;;;te-valideren;A;geverifieerd;
+7800;Divers bedrijfskosten;kosten;WBedAlkOal;;;;te-valideren;C;geverifieerd;
+7810;Giften en representatie;kosten;WBedVkkRep;;;;te-valideren;C;te-valideren;giften hebben een eigen code (WBedOrgKgd)
+7820;Donaties en sponsoring;kosten;WBedVkkKos;;;;te-valideren;C;te-valideren;donaties hebben een eigen code (WBedOrgKgd)
+7830;Ledenmaatschappen en brancheorganisaties;kosten;WBedKanCea;;;;te-valideren;C;geverifieerd;
+7840;Beveiliging en toezicht;kosten;WBedHuiBev;INKOOP-21;;;te-valideren;B;geverifieerd;
+7850;Reiniging bedrijfspand;kosten;WBedHuiSch;INKOOP-21;;;te-valideren;B;geverifieerd;
+7860;Afvalverwerking;kosten;WBedHuiMez;;;;te-valideren;C;te-valideren;afvalverwerking door een bedrijf is geen heffing
+7870;Milieu-, afval- en heffingen;kosten;WBedHuiMez;;;;te-valideren;A;geverifieerd;
+7900;Onkosten wederom in rekening brengen (intern);kosten;WBedAlkDak;;;;te-valideren;C;te-valideren;doorberekende kosten aangenomen
+7950;Kosten voor eigen rekening (niet aftrekbaar);kosten;WBedAlkOal;;;Gemengde kosten, pro rata;te-valideren;A;te-valideren;kosten voor eigen rekening hebben geen eigen RGS-code
+7990;Boekverlies op vorderingen;kosten;WBedVkkAdd;;;;te-valideren;A;te-valideren;boekverlies op vorderingen als afboeking dubieuze debiteuren aangenomen
+8100;Rentekosten leningen;kosten;WFbeRls;;;;te-valideren;A;te-valideren;soort lening onbekend - groep rentelasten
+8110;Rentekosten rekening-courant;kosten;WFbeOrlRkb;;;;te-valideren;A;te-valideren;rente rekening-courant bank aangenomen
+8120;Disagio;kosten;WFbeAadAad;;;;te-valideren;A;geverifieerd;
+8200;Renteopbrengsten (contra);opbrengst;WFbeRlm;;;;te-valideren;A;te-valideren;soort rentebaten onbekend - groep rentebaten
+8300;Koersverlies vreemde valuta;kosten;WFbeWisWis;;;;te-valideren;A;geverifieerd;
+8400;Verlies op verkoop vaste activa;kosten;WAfsRvm;;;;te-valideren;A;te-valideren;boekresultaat per soort actief (WAfsRvm...) - groep materiele vaste activa
+8500;Belastingkosten (niet aftrekbare BTW);kosten;WBedAdlNbo;;;;te-valideren;A;geverifieerd;
+8600;Resultaat overige;kosten;WBedAlkOal;;;Saldo overige resultaten;te-valideren;A;te-valideren;betekenis van de rekening onduidelijk - algemene kosten
+9000;Mutatie liquiditeit begin/eind (kasstroom);memo;NLmu;;;Alleen voor kasstroomoverzicht;te-valideren;A;te-valideren;geheugenrekening - geen RGS-code (interne code)
+9100;Checkrekening - controle saldo grootboek;memo;NLck;;;Interne consistentiecontrole;te-valideren;A;te-valideren;controlerekening - geen RGS-code (interne code)

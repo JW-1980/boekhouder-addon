@@ -1,0 +1,78 @@
+﻿module;eigenaar;boekhouder;verkoop;uren;accountant;lezer;auditor;boekhouder_extern;salarisadministratie
+Dashboard;L;L;L*;L*;L;L;L;L;L*
+Dashboard — Online widgets;L;L;-;-;L;-;-;L;-
+Verkoop — Offertes;L,S,V;L,S,V;L,S;-;L,S,V;-;-;L,S,V;-
+Verkoop — Orders;L,S,V;L,S,V;L,S;-;L,S,V;-;-;L,S,V;-
+Werkbonnen;L,S;L,S;L,S;L,S*;L,S;-;-;L,S;-
+Verkoop — Facturen;L,S,A,V;L,S,A,V;L;-;L,S,A,V;-;-;L,S,A,V;-
+Verkoop — Prijzen/korting;L,S;L,S;L,S*;-;L;-;-;L,S,V;-
+Debiteurenbeheer;L,S,A;L,S,A;L*;-;L,S,A;L;-;L,S,A,V;-
+Relatiebeheer;L,S,V;L,S,V;L,S;-;L,S,V;L;-;L,S,V;-
+Contracten;L,S,V;L,S,V;L,S;-;L,S,V;L;-;L,S,V;-
+Wtta — toelating vastleggen;L,S;L,S;L;-;L,S;L;L;L,S;-
+Inkoop — Facturen;L,S,V;L,S,V;-;-;L,S,V;-;-;L,S,V;-
+Inkoop — Kosten/bonnen;L,S,V;L,S,V;L;L;L,S,V;-;-;L,S,V;-
+Inkoop — Declaraties goedkeuren;S;S;-;-;S;-;-;S;-
+Inkoop — Betalingen;L,S,A;L,S,A;-;-;L,S;-;-;L,S;-
+Crediteurenbeheer;L,S;L,S;-;-;L,S;L;-;L,S,V;-
+Bank — Rekeningen;L,S;L,S;-;-;L,S;L;L;L,S,V;-
+Bank — Mutaties;L,S,V;L,S,V;-;-;L,S,V;L;L;L,S,V;-
+Bank — Betaalpakket;L,S,A;L,S,A;-;-;L,S;-;-;L,S;L,S,A
+Boekhouding — Boeken;L,S,V;L,S,V;-;-;L,S,V;L;L;L,S,V;-
+Boekhouding — Perioden afsluiten;L,S;L,S;-;-;L,S;-;-;L,S;-
+Boekhouding — Rekeningschema;L,S;L,S;-;-;L,S;L;L;L,S;-
+Boekhouding — Vaste activa;L,S,V;L,S,V;-;-;L,S,V;L;L;L,S,V;-
+Boekhouding — Beleggingen;L,S,V;L,S,V;-;-;L,S,V;L;L;L,S,V;-
+Boekhouding — Vennoten;L,S;L,S;-;-;L,S;L;L;L,S,A;-
+BTW — Overzicht;L;L;-;-;L;L;L;L;-
+BTW — Aangifte opstellen;L,S,A;L,S,A;-;-;L,S,A;-;-;L,S,A;-
+BTW — Aangifte indienen;A;A;-;-;A;-;-;A;-
+IB — Aangifte opstellen;L,S;L,S;-;-;L,S;-;L;-;-
+IB — Persoonsgegevens;L,S;L,S;-;-;L,S;-;-;-;-
+IB — Aangifte indienen;A;A;-;-;A;-;-;-;-
+Projecten;L,S,V;L,S,V;L;L,S*;L,S,V;L;L;L,S,V;-
+Projecten — Uren goedkeuren;S;S;-;-;S;-;-;S;-
+Urenregistratie;L,S;L,S;L;L,S;L,S;L;L;L,S,V;-
+Rittenregistratie;L,S,V;L,S;L;L,S;L,S;L;L;L,S,V;-
+Voorraad;L,S,V;L,S,V;L,S;-;L,S,V;L;-;L,S,V;-
+Vastgoed;L,S,V;L,S,V;-;-;L,S,V;L;L;L,S,V;-
+Kassa;L,S,A;L,S,A;L,S*;-;L,S;-;-;L,S,A,V;-
+Rapportage;L;L;L*;L*;L;L;L;L;-
+Jaarrekening;L,S;L,S;-;-;L,S,A;L;L;L,S,A;-
+SBR-deponering KvK;A;-;-;-;A;-;-;A;-
+Rapportage — Annotaties;L,S;L,S;L,S;L,S;L,S;L;-;L,S;-
+AI — Assistent;L;L;L;L*;L;L;-;L;-
+AI — Promptaanpassing;L,S;L,S;-;-;-;-;-;-;-
+AI — Modelbeheer;L,S;L,S;-;-;-;-;-;-;-
+Meldingscentrum;L,A;L,A;L;L;-;L;-;-;-
+Instellingen — Bedrijf;L,S;L,S;-;-;L;-;-;L,S;-
+Instellingen — Gebruikers;L,S,V;-;-;-;L;-;-;L;-
+Instellingen — Rekeningschema;L,S;L,S;-;-;L,S;L;L;L,S;-
+Instellingen — BTW;L,S;L,S;-;-;L,S;L;-;L,S;-
+Instellingen — Nummerreeksen;L,S;L,S;-;-;L,S;-;-;L,S;-
+Instellingen - Gekoppelde apparaten;L,S;L,S;-;-;L;-;-;L;-
+Instellingen - Meldingsbeleid;L,S;L;-;-;L;-;-;-;-
+Instellingen — Inkoopgoedkeuring;L,S;L;-;-;L;-;-;L;-
+Import & Migratie;L,S,A;L,S,A;-;-;L,S;-;-;L,S;-
+Export & Exit;L,A;L,A;-;-;L;-;-;L;-
+Auditlog;L;L;-;-;L;L;L;L;-
+Integraties (API-sleutels);L,S,V;-;-;-;-;-;-;-;-
+Koppelingen;L,S,V;L,S;L;-;L;-;L;L;-
+Partneraanbiedingen;L;L;L;L;-;-;-;-;-
+Uitbreidingen — Gebruiken;L,S;L,S;L;-;L;L;L;L;-
+Uitbreidingen — Beheren;L,S,V;-;-;-;-;-;-;-;-
+Uitbreidingen — Revisies terugdraaien;L,S;L,S;-;-;L;-;L;L;-
+AI — Externe AI-clients;L,S,V;-;-;-;-;-;-;-;-
+Salaris — Medewerkers;L,S,V;L,S;-;-;L,S;-;-;-;L,S
+Salaris — Verloning;L,S,A;L,S,A;-;-;L,S,A;-;-;-;L,S,A
+Salaris — Loonaangifte;L,S,A;L,S,A;-;-;L,S,A;-;-;-;L,S,A
+Salaris — Instellingen;L,S;L;-;-;L,S;-;-;-;L
+Salaris — Rapporten;L;L;-;-;L;-;-;-;L
+Salaris — Afdracht;L,S,A;L,S,A;-;-;L,S,A;-;-;-;L,S,A
+Salaris — Onboarding;L,S;L,S;-;-;L,S;-;-;-;L,S
+Salaris — Medewerkerportaal;L,S;L,S;-;-;L,S;-;-;-;L,S
+Huishoudboekje;L,S,V;L,S,V;-;-;L;L;L;L,S;-
+HR;L,S,V;L,S;-;-;L,S;-;-;-;L,S,V
+HR — Verlof goedkeuren;S;S;-;-;S;-;-;-;S
+Digitaal dossier;L,S,V;L,S,V;-;-;L,S,V;-;L;L,S,V;-
+Praktijkwerkruimte;L,S;-;-;-;L,S;-;-;-;-

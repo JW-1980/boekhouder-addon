@@ -1,0 +1,78 @@
+﻿module;categorie;nooit_extern
+Dashboard;C12;nee
+Dashboard — Online widgets;C12;nee
+Verkoop — Offertes;C1;nee
+Verkoop — Orders;C1;nee
+Werkbonnen;C1;nee
+Verkoop — Facturen;C1;nee
+Verkoop — Prijzen/korting;C1;nee
+Debiteurenbeheer;C2;nee
+Relatiebeheer;C2;nee
+Contracten;C2;nee
+Wtta — toelating vastleggen;C2;nee
+Inkoop — Facturen;C3;nee
+Inkoop — Kosten/bonnen;C3;nee
+Inkoop — Declaraties goedkeuren;C3;nee
+Inkoop — Betalingen;C5;nee
+Crediteurenbeheer;C3;nee
+Bank — Rekeningen;C4;nee
+Bank — Mutaties;C4;nee
+Bank — Betaalpakket;C5;nee
+Boekhouding — Boeken;C6;nee
+Boekhouding — Perioden afsluiten;C8;nee
+Boekhouding — Rekeningschema;C7;nee
+Boekhouding — Vaste activa;C9;nee
+Boekhouding — Beleggingen;C9;nee
+Boekhouding — Vennoten;C11;nee
+BTW — Overzicht;C10;nee
+BTW — Aangifte opstellen;C10;nee
+BTW — Aangifte indienen;C10;nee
+IB — Aangifte opstellen;C10;nee
+IB — Persoonsgegevens;;ja
+IB — Aangifte indienen;C10;nee
+Projecten;C13;nee
+Urenregistratie;C13;nee
+Projecten — Uren goedkeuren;C13;nee
+Rittenregistratie;C13;nee
+Voorraad;C13;nee
+Vastgoed;C13;nee
+Kassa;C1;nee
+Rapportage;C12;nee
+Jaarrekening;C11;nee
+SBR-deponering KvK;C11;nee
+Rapportage — Annotaties;C12;nee
+AI — Assistent;;ja
+AI — Promptaanpassing;;ja
+AI — Modelbeheer;;ja
+Meldingscentrum;;ja
+Instellingen — Bedrijf;C16;nee
+Instellingen — Gebruikers;C16;nee
+Instellingen — Rekeningschema;C7;nee
+Instellingen — BTW;C10;nee
+Instellingen — Nummerreeksen;C16;nee
+Instellingen - Gekoppelde apparaten;C16;nee
+Instellingen - Meldingsbeleid;;ja
+Instellingen — Inkoopgoedkeuring;C16;nee
+Praktijkwerkruimte;;ja
+Import & Migratie;C16;nee
+Export & Exit;C16;nee
+Auditlog;C16;nee
+Integraties (API-sleutels);;ja
+Koppelingen;C1;nee
+Partneraanbiedingen;;ja
+Uitbreidingen — Gebruiken;C16;nee
+Uitbreidingen — Beheren;;ja
+Uitbreidingen — Revisies terugdraaien;C16;nee
+AI — Externe AI-clients;;ja
+Salaris — Medewerkers;C15;nee
+Salaris — Verloning;C15;nee
+Salaris — Loonaangifte;C15;nee
+Salaris — Instellingen;C15;nee
+Salaris — Rapporten;C15;nee
+Huishoudboekje;C4;nee
+HR;C15;nee
+HR — Verlof goedkeuren;C15;nee
+Digitaal dossier;C6;nee
+Salaris — Afdracht;C15;nee
+Salaris — Onboarding;C15;nee
+Salaris — Medewerkerportaal;C15;nee

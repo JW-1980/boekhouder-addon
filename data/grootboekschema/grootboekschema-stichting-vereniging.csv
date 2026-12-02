@@ -1,0 +1,15 @@
+﻿nummer;naam;type;rgs_code;standaard_btw_inkoop;standaard_btw_verkoop;toelichting;status_btw_koppeling;btw_klasse;status_rgs;toelichting_rgs
+3600;Stichtingskapitaal;passief;BEivSevSti;;;Alleen stichting - eigen vermogen (RGS 3.8);te-valideren;A;geverifieerd;
+3610;Verenigingskapitaal;passief;BEivSevVnk;;;Alleen vereniging - eigen vermogen (RGS 3.8);te-valideren;A;geverifieerd;
+3620;Continuïteitsreserve;passief;BEivOvrCor;;;Stichting en vereniging - reserve voor de continuïteit (RGS 3.8);te-valideren;A;geverifieerd;
+3630;Bestemmingsreserves;passief;BEivBerBer;;;Stichting en vereniging - bestemming gegeven door het bestuur (RGS 3.8);te-valideren;A;geverifieerd;
+3640;Bestemmingsfondsen;passief;BEivBefBef;;;Stichting en vereniging - bestemming gegeven door een derde (RGS 3.8);te-valideren;A;geverifieerd;
+3650;Overige reserves;passief;BEivOvrOrs;;;Stichting en vereniging - voorgestelde rekening voor het saldo van baten en lasten bij de jaarafsluiting (besluit SV-3);te-valideren;A;geverifieerd;
+4610;Contributies;opbrengst;WOvbBueCtb;;;Stichting en vereniging - btw-behandeling hangt af van de tegenprestatie en wordt per bate gekozen;te-valideren;C;geverifieerd;
+4620;Donaties en giften;opbrengst;WOvbBueDeg;;;Stichting en vereniging - btw-behandeling hangt af van de tegenprestatie en wordt per bate gekozen;te-valideren;C;geverifieerd;
+4630;Collecten;opbrengst;WOvbBueCol;;;Stichting en vereniging - btw-behandeling hangt af van de tegenprestatie en wordt per bate gekozen;te-valideren;C;geverifieerd;
+4640;Sponsoring;opbrengst;WOvbBueSpo;;;Stichting en vereniging - btw-behandeling hangt af van de tegenprestatie en wordt per bate gekozen;te-valideren;C;geverifieerd;
+4650;Nalatenschappen;opbrengst;WOvbBueNal;;;Stichting en vereniging - btw-behandeling hangt af van de tegenprestatie en wordt per bate gekozen;te-valideren;C;geverifieerd;
+4660;Overheidssubsidies;opbrengst;WOvbOrsOel;;;Stichting en vereniging - RGS 3.8 Overheidssubsidies exclusief loonkostensubsidies;te-valideren;C;geverifieerd;
+4670;Overige subsidies;opbrengst;WOvbOrsOsu;;;Stichting en vereniging - RGS 3.8 Overige ontvangen subsidies;te-valideren;C;geverifieerd;
+7880;Verstrekte subsidies en giften;kosten;WKprTvlVsg;;;Stichting en vereniging - RGS 3.8 Verstrekte subsidies of giften;te-valideren;C;geverifieerd;

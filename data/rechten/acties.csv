@@ -1,0 +1,193 @@
+﻿code;module;module_naam;soort;label;risico
+advertenties.eigen.lezen;advertenties;Advertenties;lezen;Eigen advertenties lezen;laag
+advertenties.eigen.schrijven;advertenties;Advertenties;schrijven;Eigen advertenties beheren;midden
+ai_assistent.lezen;ai_assistent;AI — Assistent;lezen;AI — Assistent lezen;laag
+ai_externe_ai_clients.lezen;ai_externe_ai_clients;AI — Externe AI-clients;lezen;AI — Externe AI-clients lezen;laag
+ai_externe_ai_clients.schrijven;ai_externe_ai_clients;AI — Externe AI-clients;schrijven;AI — Externe AI-clients aanmaken en wijzigen;midden
+ai_externe_ai_clients.verwijderen;ai_externe_ai_clients;AI — Externe AI-clients;verwijderen;AI — Externe AI-clients verwijderen;hoog
+ai_modelbeheer.lezen;ai_modelbeheer;AI — Modelbeheer;lezen;AI — Modelbeheer lezen;laag
+ai_modelbeheer.schrijven;ai_modelbeheer;AI — Modelbeheer;schrijven;AI — Modelbeheer aanmaken en wijzigen;midden
+ai_promptaanpassing.lezen;ai_promptaanpassing;AI — Promptaanpassing;lezen;AI — Promptaanpassing lezen;laag
+ai_promptaanpassing.schrijven;ai_promptaanpassing;AI — Promptaanpassing;schrijven;AI — Promptaanpassing aanmaken en wijzigen;midden
+auditlog.lezen;auditlog;Auditlog;lezen;Auditlog lezen;laag
+bank_betaalpakket.aanmelden;bank_betaalpakket;Bank — Betaalpakket;aanmelden;Bank — Betaalpakket indienen of versturen;hoog
+bank_betaalpakket.lezen;bank_betaalpakket;Bank — Betaalpakket;lezen;Bank — Betaalpakket lezen;laag
+bank_betaalpakket.schrijven;bank_betaalpakket;Bank — Betaalpakket;schrijven;Bank — Betaalpakket aanmaken en wijzigen;midden
+bank_mutaties.lezen;bank_mutaties;Bank — Mutaties;lezen;Bank — Mutaties lezen;laag
+bank_mutaties.schrijven;bank_mutaties;Bank — Mutaties;schrijven;Bank — Mutaties aanmaken en wijzigen;midden
+bank_mutaties.verwijderen;bank_mutaties;Bank — Mutaties;verwijderen;Bank — Mutaties verwijderen;hoog
+bank_rekeningen.lezen;bank_rekeningen;Bank — Rekeningen;lezen;Bank — Rekeningen lezen;laag
+bank_rekeningen.schrijven;bank_rekeningen;Bank — Rekeningen;schrijven;Bank — Rekeningen aanmaken en wijzigen;midden
+bank_rekeningen.verwijderen;bank_rekeningen;Bank — Rekeningen;verwijderen;Bank — Rekeningen verwijderen;hoog
+boekhouding_beleggingen.lezen;boekhouding_beleggingen;Boekhouding — Beleggingen;lezen;Boekhouding — Beleggingen lezen;laag
+boekhouding_beleggingen.schrijven;boekhouding_beleggingen;Boekhouding — Beleggingen;schrijven;Boekhouding — Beleggingen aanmaken en wijzigen;midden
+boekhouding_beleggingen.verwijderen;boekhouding_beleggingen;Boekhouding — Beleggingen;verwijderen;Boekhouding — Beleggingen verwijderen;hoog
+boekhouding_boeken.lezen;boekhouding_boeken;Boekhouding — Boeken;lezen;Boekhouding — Boeken lezen;laag
+boekhouding_boeken.schrijven;boekhouding_boeken;Boekhouding — Boeken;schrijven;Boekhouding — Boeken aanmaken en wijzigen;midden
+boekhouding_boeken.verwijderen;boekhouding_boeken;Boekhouding — Boeken;verwijderen;Boekhouding — Boeken verwijderen;hoog
+boekhouding_perioden_afsluiten.lezen;boekhouding_perioden_afsluiten;Boekhouding — Perioden afsluiten;lezen;Boekhouding — Perioden afsluiten lezen;laag
+boekhouding_perioden_afsluiten.schrijven;boekhouding_perioden_afsluiten;Boekhouding — Perioden afsluiten;schrijven;Boekhouding — Perioden afsluiten aanmaken en wijzigen;midden
+boekhouding_rekeningschema.lezen;boekhouding_rekeningschema;Boekhouding — Rekeningschema;lezen;Boekhouding — Rekeningschema lezen;laag
+boekhouding_rekeningschema.schrijven;boekhouding_rekeningschema;Boekhouding — Rekeningschema;schrijven;Boekhouding — Rekeningschema aanmaken en wijzigen;midden
+boekhouding_vaste_activa.lezen;boekhouding_vaste_activa;Boekhouding — Vaste activa;lezen;Boekhouding — Vaste activa lezen;laag
+boekhouding_vaste_activa.schrijven;boekhouding_vaste_activa;Boekhouding — Vaste activa;schrijven;Boekhouding — Vaste activa aanmaken en wijzigen;midden
+boekhouding_vaste_activa.verwijderen;boekhouding_vaste_activa;Boekhouding — Vaste activa;verwijderen;Boekhouding — Vaste activa verwijderen;hoog
+boekhouding_vennoten.aanmelden;boekhouding_vennoten;Boekhouding — Vennoten;aanmelden;Boekhouding — Vennoten indienen of versturen;hoog
+boekhouding_vennoten.lezen;boekhouding_vennoten;Boekhouding — Vennoten;lezen;Boekhouding — Vennoten lezen;laag
+boekhouding_vennoten.schrijven;boekhouding_vennoten;Boekhouding — Vennoten;schrijven;Boekhouding — Vennoten aanmaken en wijzigen;midden
+btw_aangifte_indienen.aanmelden;btw_aangifte_indienen;BTW — Aangifte indienen;aanmelden;BTW — Aangifte indienen indienen of versturen;hoog
+btw_aangifte_opstellen.aanmelden;btw_aangifte_opstellen;BTW — Aangifte opstellen;aanmelden;BTW — Aangifte opstellen indienen of versturen;hoog
+btw_aangifte_opstellen.lezen;btw_aangifte_opstellen;BTW — Aangifte opstellen;lezen;BTW — Aangifte opstellen lezen;laag
+btw_aangifte_opstellen.schrijven;btw_aangifte_opstellen;BTW — Aangifte opstellen;schrijven;BTW — Aangifte opstellen aanmaken en wijzigen;midden
+btw_overzicht.lezen;btw_overzicht;BTW — Overzicht;lezen;BTW — Overzicht lezen;laag
+contracten.lezen;contracten;Contracten;lezen;Contracten lezen;laag
+contracten.schrijven;contracten;Contracten;schrijven;Contracten aanmaken en wijzigen;midden
+contracten.verwijderen;contracten;Contracten;verwijderen;Contracten verwijderen;hoog
+crediteurenbeheer.lezen;crediteurenbeheer;Crediteurenbeheer;lezen;Crediteurenbeheer lezen;laag
+crediteurenbeheer.schrijven;crediteurenbeheer;Crediteurenbeheer;schrijven;Crediteurenbeheer aanmaken en wijzigen;midden
+crediteurenbeheer.verwijderen;crediteurenbeheer;Crediteurenbeheer;verwijderen;Crediteurenbeheer verwijderen;hoog
+dashboard_online_widgets.lezen;dashboard_online_widgets;Dashboard — Online widgets;lezen;Dashboard — Online widgets lezen;laag
+dashboard.lezen;dashboard;Dashboard;lezen;Dashboard lezen;laag
+debiteurenbeheer.aanmelden;debiteurenbeheer;Debiteurenbeheer;aanmelden;Debiteurenbeheer indienen of versturen;hoog
+debiteurenbeheer.lezen;debiteurenbeheer;Debiteurenbeheer;lezen;Debiteurenbeheer lezen;laag
+debiteurenbeheer.schrijven;debiteurenbeheer;Debiteurenbeheer;schrijven;Debiteurenbeheer aanmaken en wijzigen;midden
+debiteurenbeheer.verwijderen;debiteurenbeheer;Debiteurenbeheer;verwijderen;Debiteurenbeheer verwijderen;hoog
+digitaal_dossier.lezen;digitaal_dossier;Digitaal dossier;lezen;Digitaal dossier lezen;laag
+digitaal_dossier.schrijven;digitaal_dossier;Digitaal dossier;schrijven;Digitaal dossier aanmaken en wijzigen;midden
+digitaal_dossier.verwijderen;digitaal_dossier;Digitaal dossier;verwijderen;Digitaal dossier verwijderen;hoog
+export_exit.aanmelden;export_exit;Export & Exit;aanmelden;Export & Exit indienen of versturen;hoog
+export_exit.lezen;export_exit;Export & Exit;lezen;Export & Exit lezen;laag
+hr_verlof_goedkeuren.schrijven;hr_verlof_goedkeuren;HR — Verlof goedkeuren;schrijven;HR — Verlof goedkeuren aanmaken en wijzigen;midden
+hr.lezen;hr;HR;lezen;HR lezen;laag
+hr.schrijven;hr;HR;schrijven;HR aanmaken en wijzigen;midden
+hr.verwijderen;hr;HR;verwijderen;HR verwijderen;hoog
+huishoudboekje.lezen;huishoudboekje;Huishoudboekje;lezen;Huishoudboekje lezen;laag
+huishoudboekje.schrijven;huishoudboekje;Huishoudboekje;schrijven;Huishoudboekje aanmaken en wijzigen;midden
+huishoudboekje.verwijderen;huishoudboekje;Huishoudboekje;verwijderen;Huishoudboekje verwijderen;hoog
+ib_aangifte_indienen.aanmelden;ib_aangifte_indienen;IB — Aangifte indienen;aanmelden;IB — Aangifte indienen indienen of versturen;hoog
+ib_aangifte_opstellen.lezen;ib_aangifte_opstellen;IB — Aangifte opstellen;lezen;IB — Aangifte opstellen lezen;laag
+ib_aangifte_opstellen.schrijven;ib_aangifte_opstellen;IB — Aangifte opstellen;schrijven;IB — Aangifte opstellen aanmaken en wijzigen;midden
+ib_persoonsgegevens.lezen;ib_persoonsgegevens;IB — Persoonsgegevens;lezen;IB — Persoonsgegevens lezen;laag
+ib_persoonsgegevens.schrijven;ib_persoonsgegevens;IB — Persoonsgegevens;schrijven;IB — Persoonsgegevens aanmaken en wijzigen;midden
+import_migratie.aanmelden;import_migratie;Import & Migratie;aanmelden;Import & Migratie indienen of versturen;hoog
+import_migratie.lezen;import_migratie;Import & Migratie;lezen;Import & Migratie lezen;laag
+import_migratie.schrijven;import_migratie;Import & Migratie;schrijven;Import & Migratie aanmaken en wijzigen;midden
+inkoop_betalingen.aanmelden;inkoop_betalingen;Inkoop — Betalingen;aanmelden;Inkoop — Betalingen indienen of versturen;hoog
+inkoop_betalingen.lezen;inkoop_betalingen;Inkoop — Betalingen;lezen;Inkoop — Betalingen lezen;laag
+inkoop_betalingen.schrijven;inkoop_betalingen;Inkoop — Betalingen;schrijven;Inkoop — Betalingen aanmaken en wijzigen;midden
+inkoop_declaraties_goedkeuren.schrijven;inkoop_declaraties_goedkeuren;Inkoop — Declaraties goedkeuren;schrijven;Inkoop — Declaraties goedkeuren aanmaken en wijzigen;midden
+inkoop_facturen.lezen;inkoop_facturen;Inkoop — Facturen;lezen;Inkoop — Facturen lezen;laag
+inkoop_facturen.schrijven;inkoop_facturen;Inkoop — Facturen;schrijven;Inkoop — Facturen aanmaken en wijzigen;midden
+inkoop_facturen.verwijderen;inkoop_facturen;Inkoop — Facturen;verwijderen;Inkoop — Facturen verwijderen;hoog
+inkoop_kosten_bonnen.lezen;inkoop_kosten_bonnen;Inkoop — Kosten/bonnen;lezen;Inkoop — Kosten/bonnen lezen;laag
+inkoop_kosten_bonnen.schrijven;inkoop_kosten_bonnen;Inkoop — Kosten/bonnen;schrijven;Inkoop — Kosten/bonnen aanmaken en wijzigen;midden
+inkoop_kosten_bonnen.verwijderen;inkoop_kosten_bonnen;Inkoop — Kosten/bonnen;verwijderen;Inkoop — Kosten/bonnen verwijderen;hoog
+instellingen_bedrijf.lezen;instellingen_bedrijf;Instellingen — Bedrijf;lezen;Instellingen — Bedrijf lezen;laag
+instellingen_bedrijf.schrijven;instellingen_bedrijf;Instellingen — Bedrijf;schrijven;Instellingen — Bedrijf aanmaken en wijzigen;midden
+instellingen_btw.lezen;instellingen_btw;Instellingen — BTW;lezen;Instellingen — BTW lezen;laag
+instellingen_btw.schrijven;instellingen_btw;Instellingen — BTW;schrijven;Instellingen — BTW aanmaken en wijzigen;midden
+instellingen_gebruikers.lezen;instellingen_gebruikers;Instellingen — Gebruikers;lezen;Instellingen — Gebruikers lezen;laag
+instellingen_gebruikers.schrijven;instellingen_gebruikers;Instellingen — Gebruikers;schrijven;Instellingen — Gebruikers aanmaken en wijzigen;midden
+instellingen_gebruikers.verwijderen;instellingen_gebruikers;Instellingen — Gebruikers;verwijderen;Instellingen — Gebruikers verwijderen;hoog
+instellingen_gekoppelde_apparaten.lezen;instellingen_gekoppelde_apparaten;Instellingen - Gekoppelde apparaten;lezen;Instellingen - Gekoppelde apparaten lezen;laag
+instellingen_gekoppelde_apparaten.schrijven;instellingen_gekoppelde_apparaten;Instellingen - Gekoppelde apparaten;schrijven;Instellingen - Gekoppelde apparaten aanmaken en wijzigen;midden
+instellingen_inkoopgoedkeuring.lezen;instellingen_inkoopgoedkeuring;Instellingen — Inkoopgoedkeuring;lezen;Instellingen — Inkoopgoedkeuring lezen;laag
+instellingen_inkoopgoedkeuring.schrijven;instellingen_inkoopgoedkeuring;Instellingen — Inkoopgoedkeuring;schrijven;Instellingen — Inkoopgoedkeuring aanmaken en wijzigen;midden
+instellingen_meldingsbeleid.lezen;instellingen_meldingsbeleid;Instellingen - Meldingsbeleid;lezen;Instellingen - Meldingsbeleid lezen;laag
+instellingen_meldingsbeleid.schrijven;instellingen_meldingsbeleid;Instellingen - Meldingsbeleid;schrijven;Instellingen - Meldingsbeleid aanmaken en wijzigen;midden
+instellingen_nummerreeksen.lezen;instellingen_nummerreeksen;Instellingen — Nummerreeksen;lezen;Instellingen — Nummerreeksen lezen;laag
+instellingen_nummerreeksen.schrijven;instellingen_nummerreeksen;Instellingen — Nummerreeksen;schrijven;Instellingen — Nummerreeksen aanmaken en wijzigen;midden
+instellingen_rekeningschema.lezen;instellingen_rekeningschema;Instellingen — Rekeningschema;lezen;Instellingen — Rekeningschema lezen;laag
+instellingen_rekeningschema.schrijven;instellingen_rekeningschema;Instellingen — Rekeningschema;schrijven;Instellingen — Rekeningschema aanmaken en wijzigen;midden
+integraties_api_sleutels.lezen;integraties_api_sleutels;Integraties (API-sleutels);lezen;Integraties (API-sleutels) lezen;laag
+integraties_api_sleutels.schrijven;integraties_api_sleutels;Integraties (API-sleutels);schrijven;Integraties (API-sleutels) aanmaken en wijzigen;midden
+integraties_api_sleutels.verwijderen;integraties_api_sleutels;Integraties (API-sleutels);verwijderen;Integraties (API-sleutels) verwijderen;hoog
+jaarrekening.aanmelden;jaarrekening;Jaarrekening;aanmelden;Jaarrekening indienen of versturen;hoog
+jaarrekening.lezen;jaarrekening;Jaarrekening;lezen;Jaarrekening lezen;laag
+jaarrekening.schrijven;jaarrekening;Jaarrekening;schrijven;Jaarrekening aanmaken en wijzigen;midden
+kantoor.leden.lezen;kantoor;Kantoor;lezen;Kantoorleden lezen;laag
+kantoor.leden.schrijven;kantoor;Kantoor;schrijven;Kantoorleden beheren;hoog
+kantoor.rollen.lezen;kantoor;Kantoor;lezen;Kantoorrollen lezen;laag
+kantoor.rollen.schrijven;kantoor;Kantoor;schrijven;Kantoorrollen beheren;hoog
+kantoor.uitnodigen;kantoor;Kantoor;aanmelden;Kantoorleden uitnodigen;hoog
+kassa.aanmelden;kassa;Kassa;aanmelden;Kassa indienen of versturen;hoog
+kassa.lezen;kassa;Kassa;lezen;Kassa lezen;laag
+kassa.schrijven;kassa;Kassa;schrijven;Kassa aanmaken en wijzigen;midden
+kassa.verwijderen;kassa;Kassa;verwijderen;Kassa verwijderen;hoog
+koppelingen.lezen;koppelingen;Koppelingen;lezen;Koppelingen lezen;laag
+koppelingen.schrijven;koppelingen;Koppelingen;schrijven;Koppelingen aanmaken en wijzigen;midden
+koppelingen.verwijderen;koppelingen;Koppelingen;verwijderen;Koppelingen verwijderen;hoog
+meldingscentrum.aanmelden;meldingscentrum;Meldingscentrum;aanmelden;Meldingscentrum indienen of versturen;hoog
+meldingscentrum.lezen;meldingscentrum;Meldingscentrum;lezen;Meldingscentrum lezen;laag
+partneraanbiedingen.lezen;partneraanbiedingen;Partneraanbiedingen;lezen;Partneraanbiedingen lezen;laag
+praktijkwerkruimte.lezen;praktijkwerkruimte;Praktijkwerkruimte;lezen;Praktijkwerkruimte lezen;laag
+praktijkwerkruimte.schrijven;praktijkwerkruimte;Praktijkwerkruimte;schrijven;Praktijkwerkruimte aanmaken en wijzigen;midden
+projecten_uren_goedkeuren.schrijven;projecten_uren_goedkeuren;Projecten — Uren goedkeuren;schrijven;Projecten — Uren goedkeuren aanmaken en wijzigen;midden
+projecten.lezen;projecten;Projecten;lezen;Projecten lezen;laag
+projecten.schrijven;projecten;Projecten;schrijven;Projecten aanmaken en wijzigen;midden
+projecten.verwijderen;projecten;Projecten;verwijderen;Projecten verwijderen;hoog
+rapportage_annotaties.lezen;rapportage_annotaties;Rapportage — Annotaties;lezen;Rapportage — Annotaties lezen;laag
+rapportage_annotaties.schrijven;rapportage_annotaties;Rapportage — Annotaties;schrijven;Rapportage — Annotaties aanmaken en wijzigen;midden
+rapportage.lezen;rapportage;Rapportage;lezen;Rapportage lezen;laag
+relatiebeheer.lezen;relatiebeheer;Relatiebeheer;lezen;Relatiebeheer lezen;laag
+relatiebeheer.schrijven;relatiebeheer;Relatiebeheer;schrijven;Relatiebeheer aanmaken en wijzigen;midden
+relatiebeheer.verwijderen;relatiebeheer;Relatiebeheer;verwijderen;Relatiebeheer verwijderen;hoog
+rittenregistratie.lezen;rittenregistratie;Rittenregistratie;lezen;Rittenregistratie lezen;laag
+rittenregistratie.schrijven;rittenregistratie;Rittenregistratie;schrijven;Rittenregistratie aanmaken en wijzigen;midden
+rittenregistratie.verwijderen;rittenregistratie;Rittenregistratie;verwijderen;Rittenregistratie verwijderen;hoog
+salaris_afdracht.aanmelden;salaris_afdracht;Salaris — Afdracht;aanmelden;Salaris — Afdracht indienen of versturen;hoog
+salaris_afdracht.lezen;salaris_afdracht;Salaris — Afdracht;lezen;Salaris — Afdracht lezen;laag
+salaris_afdracht.schrijven;salaris_afdracht;Salaris — Afdracht;schrijven;Salaris — Afdracht aanmaken en wijzigen;midden
+salaris_instellingen.lezen;salaris_instellingen;Salaris — Instellingen;lezen;Salaris — Instellingen lezen;laag
+salaris_instellingen.schrijven;salaris_instellingen;Salaris — Instellingen;schrijven;Salaris — Instellingen aanmaken en wijzigen;midden
+salaris_loonaangifte.aanmelden;salaris_loonaangifte;Salaris — Loonaangifte;aanmelden;Salaris — Loonaangifte indienen of versturen;hoog
+salaris_loonaangifte.lezen;salaris_loonaangifte;Salaris — Loonaangifte;lezen;Salaris — Loonaangifte lezen;laag
+salaris_loonaangifte.schrijven;salaris_loonaangifte;Salaris — Loonaangifte;schrijven;Salaris — Loonaangifte aanmaken en wijzigen;midden
+salaris_medewerkerportaal.lezen;salaris_medewerkerportaal;Salaris — Medewerkerportaal;lezen;Salaris — Medewerkerportaal lezen;laag
+salaris_medewerkerportaal.schrijven;salaris_medewerkerportaal;Salaris — Medewerkerportaal;schrijven;Salaris — Medewerkerportaal aanmaken en wijzigen;midden
+salaris_medewerkers.lezen;salaris_medewerkers;Salaris — Medewerkers;lezen;Salaris — Medewerkers lezen;laag
+salaris_medewerkers.schrijven;salaris_medewerkers;Salaris — Medewerkers;schrijven;Salaris — Medewerkers aanmaken en wijzigen;midden
+salaris_medewerkers.verwijderen;salaris_medewerkers;Salaris — Medewerkers;verwijderen;Salaris — Medewerkers verwijderen;hoog
+salaris_onboarding.lezen;salaris_onboarding;Salaris — Onboarding;lezen;Salaris — Onboarding lezen;laag
+salaris_onboarding.schrijven;salaris_onboarding;Salaris — Onboarding;schrijven;Salaris — Onboarding aanmaken en wijzigen;midden
+salaris_rapporten.lezen;salaris_rapporten;Salaris — Rapporten;lezen;Salaris — Rapporten lezen;laag
+salaris_verloning.aanmelden;salaris_verloning;Salaris — Verloning;aanmelden;Salaris — Verloning indienen of versturen;hoog
+salaris_verloning.lezen;salaris_verloning;Salaris — Verloning;lezen;Salaris — Verloning lezen;laag
+salaris_verloning.schrijven;salaris_verloning;Salaris — Verloning;schrijven;Salaris — Verloning aanmaken en wijzigen;midden
+sbr_deponering_kvk.aanmelden;sbr_deponering_kvk;SBR-deponering KvK;aanmelden;SBR-deponering KvK indienen of versturen;hoog
+toegang.intrekken;toegang;Toegang;verwijderen;Toegang intrekken;hoog
+toegang.lezen;toegang;Toegang;lezen;Toegang lezen;laag
+toegang.verlenen;toegang;Toegang;schrijven;Toegang verlenen;hoog
+uitbreidingen_beheren.lezen;uitbreidingen_beheren;Uitbreidingen — Beheren;lezen;Uitbreidingen — Beheren lezen;laag
+uitbreidingen_beheren.schrijven;uitbreidingen_beheren;Uitbreidingen — Beheren;schrijven;Uitbreidingen — Beheren aanmaken en wijzigen;midden
+uitbreidingen_beheren.verwijderen;uitbreidingen_beheren;Uitbreidingen — Beheren;verwijderen;Uitbreidingen — Beheren verwijderen;hoog
+uitbreidingen_gebruiken.lezen;uitbreidingen_gebruiken;Uitbreidingen — Gebruiken;lezen;Uitbreidingen — Gebruiken lezen;laag
+uitbreidingen_gebruiken.schrijven;uitbreidingen_gebruiken;Uitbreidingen — Gebruiken;schrijven;Uitbreidingen — Gebruiken aanmaken en wijzigen;midden
+uitbreidingen_revisies_terugdraaien.lezen;uitbreidingen_revisies_terugdraaien;Uitbreidingen — Revisies terugdraaien;lezen;Uitbreidingen — Revisies terugdraaien lezen;laag
+uitbreidingen_revisies_terugdraaien.schrijven;uitbreidingen_revisies_terugdraaien;Uitbreidingen — Revisies terugdraaien;schrijven;Uitbreidingen — Revisies terugdraaien aanmaken en wijzigen;midden
+urenregistratie.lezen;urenregistratie;Urenregistratie;lezen;Urenregistratie lezen;laag
+urenregistratie.schrijven;urenregistratie;Urenregistratie;schrijven;Urenregistratie aanmaken en wijzigen;midden
+urenregistratie.verwijderen;urenregistratie;Urenregistratie;verwijderen;Urenregistratie verwijderen;hoog
+vastgoed.lezen;vastgoed;Vastgoed;lezen;Vastgoed lezen;laag
+vastgoed.schrijven;vastgoed;Vastgoed;schrijven;Vastgoed aanmaken en wijzigen;midden
+vastgoed.verwijderen;vastgoed;Vastgoed;verwijderen;Vastgoed verwijderen;hoog
+verkoop_facturen.aanmelden;verkoop_facturen;Verkoop — Facturen;aanmelden;Verkoop — Facturen indienen of versturen;hoog
+verkoop_facturen.lezen;verkoop_facturen;Verkoop — Facturen;lezen;Verkoop — Facturen lezen;laag
+verkoop_facturen.schrijven;verkoop_facturen;Verkoop — Facturen;schrijven;Verkoop — Facturen aanmaken en wijzigen;midden
+verkoop_facturen.verwijderen;verkoop_facturen;Verkoop — Facturen;verwijderen;Verkoop — Facturen verwijderen;hoog
+verkoop_offertes.lezen;verkoop_offertes;Verkoop — Offertes;lezen;Verkoop — Offertes lezen;laag
+verkoop_offertes.schrijven;verkoop_offertes;Verkoop — Offertes;schrijven;Verkoop — Offertes aanmaken en wijzigen;midden
+verkoop_offertes.verwijderen;verkoop_offertes;Verkoop — Offertes;verwijderen;Verkoop — Offertes verwijderen;hoog
+verkoop_orders.lezen;verkoop_orders;Verkoop — Orders;lezen;Verkoop — Orders lezen;laag
+verkoop_orders.schrijven;verkoop_orders;Verkoop — Orders;schrijven;Verkoop — Orders aanmaken en wijzigen;midden
+verkoop_orders.verwijderen;verkoop_orders;Verkoop — Orders;verwijderen;Verkoop — Orders verwijderen;hoog
+verkoop_prijzen_korting.lezen;verkoop_prijzen_korting;Verkoop — Prijzen/korting;lezen;Verkoop — Prijzen/korting lezen;laag
+verkoop_prijzen_korting.schrijven;verkoop_prijzen_korting;Verkoop — Prijzen/korting;schrijven;Verkoop — Prijzen/korting aanmaken en wijzigen;midden
+verkoop_prijzen_korting.verwijderen;verkoop_prijzen_korting;Verkoop — Prijzen/korting;verwijderen;Verkoop — Prijzen/korting verwijderen;hoog
+voorraad.lezen;voorraad;Voorraad;lezen;Voorraad lezen;laag
+voorraad.schrijven;voorraad;Voorraad;schrijven;Voorraad aanmaken en wijzigen;midden
+voorraad.verwijderen;voorraad;Voorraad;verwijderen;Voorraad verwijderen;hoog
+werkbonnen.lezen;werkbonnen;Werkbonnen;lezen;Werkbonnen lezen;laag
+werkbonnen.schrijven;werkbonnen;Werkbonnen;schrijven;Werkbonnen aanmaken en wijzigen;midden
+wtta_toelating_vastleggen.lezen;wtta_toelating_vastleggen;Wtta — toelating vastleggen;lezen;Wtta — toelating vastleggen lezen;laag
+wtta_toelating_vastleggen.schrijven;wtta_toelating_vastleggen;Wtta — toelating vastleggen;schrijven;Wtta — toelating vastleggen aanmaken en wijzigen;midden

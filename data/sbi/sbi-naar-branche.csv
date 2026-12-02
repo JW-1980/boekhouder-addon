@@ -1,0 +1,94 @@
+﻿prefix;branche;status;toelichting
+01;landbouw;te-valideren;Landbouw en jacht
+02;landbouw;te-valideren;Bosbouw
+03;landbouw;te-valideren;Visserij en aquacultuur
+06;energie;te-valideren;Aardolie en aardgas
+05;industrie;te-valideren;Delfstoffen
+07;industrie;te-valideren;Delfstoffen
+08;industrie;te-valideren;Delfstoffen
+09;industrie;te-valideren;Delfstoffen
+10;industrie;te-valideren;Voedingsmiddelen
+10.1;industrie;te-valideren;Vleesverwerking is industrie, geen slager
+11;industrie;te-valideren;
+12;industrie;te-valideren;
+13;industrie;te-valideren;
+14;industrie;te-valideren;
+15;industrie;te-valideren;
+16;industrie;te-valideren;
+17;industrie;te-valideren;
+18;creatief;te-valideren;Drukwerk
+19;industrie;te-valideren;
+20;industrie;te-valideren;
+21;industrie;te-valideren;
+22;industrie;te-valideren;
+23;industrie;te-valideren;
+24;industrie;te-valideren;
+25;industrie;te-valideren;
+26;industrie;te-valideren;
+27;industrie;te-valideren;
+28;industrie;te-valideren;
+29;automotive;te-valideren;Motorvoertuigen
+30;industrie;te-valideren;
+31;industrie;te-valideren;
+32;industrie;te-valideren;
+33;industrie;te-valideren;Reparatie en installatie van machines
+35;energie;te-valideren;
+36;energie;te-valideren;Water
+37;recycling;te-valideren;Afvalwater
+38;recycling;te-valideren;
+39;recycling;te-valideren;
+41;bouw;te-valideren;
+42;bouw;te-valideren;
+43;bouw;te-valideren;
+43.2;installatie;te-valideren;Elektrische installatie en loodgieterswerk
+46;detailhandel;te-valideren;Groothandel valt onder handel
+46.7;automotive;te-valideren;Groothandel in motorvoertuigen
+47;detailhandel;te-valideren;
+47.22;slager;te-valideren;Detailhandel in vlees
+47.8;automotive;te-valideren;Detailhandel in motorvoertuigen
+49;transport;te-valideren;
+50;transport;te-valideren;
+51;transport;te-valideren;
+52;transport;te-valideren;
+53;transport;te-valideren;
+55;horeca;te-valideren;
+56;horeca;te-valideren;
+56.2;catering;te-valideren;Cateringdiensten
+58;creatief;te-valideren;Uitgeverijen
+59;cultuur;te-valideren;Film en televisie
+60;creatief;te-valideren;Omroep
+61;ict;te-valideren;
+62;ict;te-valideren;
+63;ict;te-valideren;
+64;financieel;te-valideren;
+65;financieel;te-valideren;
+66;financieel;te-valideren;
+68;vastgoed;te-valideren;
+69;financieel;te-valideren;"Rechtskundige en boekhoudkundige dienstverlening; de groepen 69.1 en 69.2 hebben een eigen regel"
+69.1;juridisch;te-valideren;Rechtskundige dienstverlening
+69.10.1;advocatenkantoor;te-valideren;Advocaten
+69.10.3;notaris;te-valideren;Notarissen
+69.2;accountancy;te-valideren;Accountancy, belastingadvisering en boekhoudadministratie (besluit operator 29-11-2026)
+70;consulting;te-valideren;
+71;consulting;te-valideren;Architecten en ingenieurs
+72;consulting;te-valideren;
+73;creatief;te-valideren;Reclame
+74;creatief;te-valideren;Design en fotografie
+75;zorg;te-valideren;Dierenarts
+77;algemeen;te-valideren;"Verhuur van materieel gebruikt voorraad; algemeen verbergt niets (besluit operator 29-11-2026)"
+77.1;automotive;te-valideren;Verhuur en lease van motorvoertuigen
+78;consulting;te-valideren;Uitzendbureaus
+80;beveiliging;te-valideren;
+81;schoonmaak;te-valideren;
+82;consulting;te-valideren;
+84;non_profit;te-valideren;Overheid
+85;onderwijs;te-valideren;
+86;zorg;te-valideren;
+87;zorg;te-valideren;
+88;zorg;te-valideren;
+90;cultuur;te-valideren;
+91;cultuur;te-valideren;
+93;cultuur;te-valideren;Sport en recreatie
+94;non_profit;te-valideren;Ledenorganisaties
+95.3;automotive;te-valideren;Reparatie van motorvoertuigen
+96.2;persoonlijke_verzorging;te-valideren;Kappers en schoonheidsverzorging

@@ -1,0 +1,23 @@
+{
+  "toelichting": "Gedeelde testgevallen voor de indeling van de loonstrook in de sjablooneditor. Gelezen door packages/contracts/src/sjabloon-loonstrook.test.ts en crates/boekhoud-infra/src/huisstijl.rs.",
+  "gevallen": [
+    { "naam": "standaardvolgorde", "geldig": true, "indeling": { "secties": [
+      { "id": "logo", "zichtbaar": true }, { "id": "werkgever", "zichtbaar": true }, { "id": "medewerker", "zichtbaar": true },
+      { "id": "periode", "zichtbaar": true }, { "id": "bedragen", "zichtbaar": true }, { "id": "werkgeverslasten", "zichtbaar": true },
+      { "id": "cumulatieven", "zichtbaar": true }, { "id": "anders", "zichtbaar": true }, { "id": "meldingen", "zichtbaar": true },
+      { "id": "voettekst", "zichtbaar": true } ] } },
+    { "naam": "andere volgorde en optionele onderdelen verborgen", "geldig": true, "indeling": { "secties": [
+      { "id": "medewerker", "zichtbaar": true }, { "id": "werkgever", "zichtbaar": true }, { "id": "bedragen", "zichtbaar": true },
+      { "id": "periode", "zichtbaar": true }, { "id": "cumulatieven", "zichtbaar": false }, { "id": "logo", "zichtbaar": false },
+      { "id": "meldingen", "zichtbaar": true } ] } },
+    { "naam": "lege lijst wordt aangevuld", "geldig": true, "indeling": { "secties": [] } },
+    { "naam": "verplicht onderdeel verborgen", "geldig": false, "indeling": { "secties": [ { "id": "bedragen", "zichtbaar": false } ] } },
+    { "naam": "meldingen verborgen", "geldig": false, "indeling": { "secties": [ { "id": "meldingen", "zichtbaar": false } ] } },
+    { "naam": "onbekend onderdeel", "geldig": false, "indeling": { "secties": [ { "id": "salarisgeheim", "zichtbaar": true } ] } },
+    { "naam": "dubbel onderdeel", "geldig": false, "indeling": { "secties": [ { "id": "logo", "zichtbaar": true }, { "id": "logo", "zichtbaar": false } ] } },
+    { "naam": "extra veld in onderdeel", "geldig": false, "indeling": { "secties": [ { "id": "logo", "zichtbaar": true, "kleur": "#000000" } ] } },
+    { "naam": "zichtbaar is geen ja/nee", "geldig": false, "indeling": { "secties": [ { "id": "logo", "zichtbaar": "ja" } ] } },
+    { "naam": "extra veld in indeling", "geldig": false, "indeling": { "secties": [], "tekst": "x" } },
+    { "naam": "secties geen lijst", "geldig": false, "indeling": { "secties": {} } }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "versie": 1,
+  "besluit": "AI-HW-1 (docs/BESLUITEN.md §64)",
+  "gemeten": "2026-10-31",
+  "methode": "Per model: Ollama 0.40.13 op de referentiecomputer, alleen CPU, context 4096, POST /api/generate met temperatuur 0, zaadje 1 en 128 tokens op een Nederlandse vraag; tokensPerSeconde is de mediaan van drie keer eval_count / eval_duration (zonder laadtijd). werkgeheugenBytes is de RSS van llama-server met het geladen model (afgerond op MiB). tokensPerWoord is de mediaan van eval_count / aantal woorden over drie Nederlandse vragen van 160 (Gemma 4: 256) tokens. geheugensnelheidBytesPerSeconde is de mediaan van drie runs van `cargo run --release -p boekhoud-hardwaretest --example meet` (standaardinstelling, 4 threads, 1 GiB) op dezelfde computer zonder andere belasting: 26,39, 28,64 en 26,39 GB/s.",
+  "nauwkeurigheid": "Gecontroleerd door dezelfde modellen met 1, 2 en 4 threads te meten tegen de gemeten bandbreedte bij 1, 2 en 4 threads (9,07, 17,1 en 26,4 GB/s). Gemma 2, Mistral NeMo en Llama 3.1 volgen de bandbreedte: geijkt bij 4 threads voorspelt de formule 1 thread 10 tot 14 procent te laag en 2 threads 8 tot 16 procent te laag. Gemma 4 E4B niet: met 2 threads haalde het 3,65 en met 4 threads 3,73 tokens per seconde, dus bij 4 threads begrenst iets anders dan het geheugen; de voorspelling valt voor dit model op tragere computers tot ongeveer 50 procent te laag uit en kan op snellere computers te hoog uitvallen. De threadsmeting van Qwen 3.5 liep tegelijk met een compilatie en is niet gebruikt. Eén referentiecomputer (Linux in een VM); Windows, laptops en videokaarten zijn niet gemeten.",
+  "referentie": {
+    "processor": "Intel(R) Xeon(R) Processor @ 2.10GHz (KVM, 4 vCPU, AVX-512)",
+    "werkgeheugenBytes": 16872808448,
+    "geheugensnelheidBytesPerSeconde": 26390000000,
+    "engine": "Ollama 0.40.13 (Linux x86-64, alleen CPU)",
+    "contextTokens": 4096
+  },
+  "modellen": [
+    { "model": "gemma4:e4b", "tokensPerSeconde": 3.51, "werkgeheugenBytes": 7629438976, "tokensPerWoord": 1.97 },
+    { "model": "qwen3.5:9b", "tokensPerSeconde": 3.56, "werkgeheugenBytes": 7067402240, "tokensPerWoord": 1.82 },
+    { "model": "llama3.1:8b-instruct-q6_K", "tokensPerSeconde": 2.84, "werkgeheugenBytes": 7228882944, "tokensPerWoord": 1.75 },
+    { "model": "mistral-nemo:12b-instruct-2407-q3_K_L", "tokensPerSeconde": 2.34, "werkgeheugenBytes": 7445938176, "tokensPerWoord": 1.74 },
+    { "model": "gemma2:9b-instruct-q5_K_M", "tokensPerSeconde": 2.21, "werkgeheugenBytes": 9073328128, "tokensPerWoord": 1.76 }
+  ]
+}

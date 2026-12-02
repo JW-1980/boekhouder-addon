@@ -1,0 +1,45 @@
+﻿rgs;modelpost;blokkade;herkomst;status
+BIva;D.A.I;nee;MVP-49 §8.2;te-valideren
+BMva;D.A.II;nee;MVP-49 §8.2;te-valideren
+BVas;;nee;MVP-49 §8.2 (geen aparte modelpost, de gebruiker kiest);te-valideren
+BFva;D.A.III;nee;MVP-49 §8.2;te-valideren
+BVrd;D.B.I;nee;MVP-49 §8.2;te-valideren
+BPro;D.B.I;nee;MVP-49 §8.2 (MIDDEL);te-valideren
+BVor;D.B.II;nee;MVP-49 §8.2;te-valideren
+BEff;D.B.III;nee;MVP-49 §8.2;te-valideren
+BLim;D.B.IV;nee;MVP-49 §8.2;te-valideren
+BEivGok;D.P.A.I;nee;MVP-49 §8.2;te-valideren
+BEivAgi;D.P.A.II;nee;MVP-49 §8.2;te-valideren
+BEivHer;D.P.A.III;nee;MVP-49 §8.2;te-valideren
+BEivWer;D.P.A.IV;nee;MVP-49 §8.2;te-valideren
+BEivStr;D.P.A.IV;nee;MVP-49 §8.2;te-valideren
+BEivOvr;D.P.A.V;nee;MVP-49 §8.2;te-valideren
+BEivOre;D.P.A.VI;nee;MVP-49 §8.2;te-valideren
+BEivKap;;ja;MVP-49 §8.2 (eigen vermogen van een natuurlijk persoon past niet bij een bv);te-valideren
+BEivKa2;;ja;MVP-49 §8.2 (eigen vermogen van een firmant past niet bij een bv);te-valideren
+BEivKa3;;ja;MVP-49 §8.2 (eigen vermogen van een firmant past niet bij een bv);te-valideren
+BEivKa4;;ja;MVP-49 §8.2 (eigen vermogen van een firmant past niet bij een bv);te-valideren
+BEivKa5;;ja;MVP-49 §8.2 (eigen vermogen van een firmant past niet bij een bv);te-valideren
+BEivCok;;ja;MVP-49 §8.2 (commanditair kapitaal past niet bij een bv);te-valideren
+BVrz;D.P.B;nee;MVP-49 §8.2;te-valideren
+BLas;D.P.C;nee;MVP-49 §8.2;te-valideren
+BSch;D.P.D;nee;MVP-49 §8.2;te-valideren
+WOmz;I.BM.OMZ;nee;MVP-49 §8.2 (telt mee voor het criterium netto-omzet);te-valideren
+WWiv;I.BM.WIV;nee;MVP-49 §8.2;te-valideren
+WKpr;I.BM.KPR;nee;MVP-49 §8.2 (MIDDEL);te-valideren
+WOvb;I.BM.OVB;nee;MVP-49 §8.2 (telt niet mee als netto-omzet);te-valideren
+WPerLesLon;I.LON;nee;eigen voorstel taak 25 uit de RGS-naam Lonen (niveau 4);te-valideren
+WPerLesVag;I.LON;nee;eigen voorstel taak 25 uit de RGS-naam Vakantiebijslag (niveau 4);te-valideren
+WPerLesEuk;I.LON;nee;eigen voorstel taak 25 uit de RGS-naam Eindejaarsuitkering (niveau 4);te-valideren
+WPerSolPsv;I.SOC;nee;eigen voorstel taak 25 uit de RGS-naam Premies sociale verzekeringen (niveau 4);te-valideren
+WAfs;I.AFS;nee;MVP-49 §8.2;te-valideren
+WAfsRvm;;nee;eigen afwijking taak 25: een boekresultaat op materiële vaste activa is geen afschrijving, de gebruiker kiest;te-valideren
+WWvi;I.WVA;nee;MVP-49 §8.2;te-valideren
+WBed;I.OBK;nee;MVP-49 §8.2 (MIDDEL, JR-ONB-2);te-valideren
+WOvt;I.OVE;nee;MVP-49 §8.2;te-valideren
+WWfa;I.WVF;nee;MVP-49 §8.2;te-valideren
+WFbeRlm;I.RBA;nee;eigen voorstel taak 25 uit de RGS-naam Rentebaten en soortgelijke opbrengsten (niveau 3);te-valideren
+WFbeRls;I.RLA;nee;eigen voorstel taak 25 uit de RGS-naam Rentelasten en soortgelijke kosten (niveau 3);te-valideren
+WBel;I.BEL;nee;MVP-49 §8.2;te-valideren
+WRed;I.DLN;nee;MVP-49 §8.2;te-valideren
+NL;;ja;MVP-49 §8.2 (niet in de jaarrekening);te-valideren

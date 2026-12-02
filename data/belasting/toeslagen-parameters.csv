@@ -1,0 +1,87 @@
+﻿parameter;waarde;eenheid;geldig_van;geldig_tot;bron;status
+zorgtoeslag_inkomen_max_alleen;40857;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/maximaal-inkomen-voor-zorgtoeslag en bevestigd in de Berekening 2026 van de Belastingdienst;geverifieerd
+zorgtoeslag_inkomen_max_partner;51142;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/maximaal-inkomen-voor-zorgtoeslag en bevestigd in de Berekening 2026 van de Belastingdienst;geverifieerd
+zorgtoeslag_vermogen_max_alleen;146011;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/maximaal-vermogen-zorgtoeslag en bevestigd in de Berekening 2026 van de Belastingdienst;geverifieerd
+zorgtoeslag_vermogen_max_partner;184633;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/maximaal-vermogen-zorgtoeslag en bevestigd in de Berekening 2026 van de Belastingdienst;geverifieerd
+kgb_vermogen_max_alleen;146011;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/kindgebonden-budget/content/maximaal-vermogen-kindgebonden-budget en bevestigd in de Berekening 2026 van de Belastingdienst;geverifieerd
+kgb_vermogen_max_partner;184633;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/kindgebonden-budget/content/maximaal-vermogen-kindgebonden-budget en bevestigd in de Berekening 2026 van de Belastingdienst;geverifieerd
+huurtoeslag_vermogen_max_alleen;38479;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/maximaal-vermogen-huurtoeslag en bevestigd in de Berekening 2026 van de Belastingdienst;geverifieerd
+huurtoeslag_vermogen_max_partner;76958;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/maximaal-vermogen-huurtoeslag en bevestigd in de Berekening 2026 van de Belastingdienst;geverifieerd
+huurtoeslag_huur_max_berekening;932.93;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/huurtoeslag-verandert-vanaf-2026 en bevestigd in de Berekening 2026 van de Belastingdienst;geverifieerd
+huurtoeslag_huur_max_jongeren;498.20;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/huurtoeslag/content/huurtoeslag-verandert-vanaf-2026 en bevestigd in de Berekening 2026 van de Belastingdienst;geverifieerd
+zorgtoeslag_vermogen_max_alleen;119122;euro;2027-01-01;2027-12-31;https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/toeslagen/lagere-vermogensgrenzen-zorgtoeslag-kindgebonden-budget-vanaf-1-januari-2027;geverifieerd
+zorgtoeslag_vermogen_max_partner;158748;euro;2027-01-01;2027-12-31;https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/toeslagen/lagere-vermogensgrenzen-zorgtoeslag-kindgebonden-budget-vanaf-1-januari-2027;geverifieerd
+kgb_vermogen_max_alleen;119122;euro;2027-01-01;2027-12-31;https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/toeslagen/lagere-vermogensgrenzen-zorgtoeslag-kindgebonden-budget-vanaf-1-januari-2027;geverifieerd
+kgb_vermogen_max_partner;158748;euro;2027-01-01;2027-12-31;https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/berichten/nieuws/toeslagen/lagere-vermogensgrenzen-zorgtoeslag-kindgebonden-budget-vanaf-1-januari-2027;geverifieerd
+zorgtoeslag_standaardpremie;2119;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0051838/2026-01-01;geverifieerd
+zorgtoeslag_norm_alleen;0.01912;percentage;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0018451/2026-01-01 art. 2 lid 3;geverifieerd
+zorgtoeslag_norm_partner;0.04289;percentage;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0018451/2026-01-01 art. 2 lid 3;geverifieerd
+zorgtoeslag_afbouw;0.1373;percentage;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0018451/2026-01-01 art. 2 lid 3;geverifieerd
+drempelinkomen;29736;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z62fd.pdf (Berekening 2026, stap 3 resp. 6);geverifieerd
+kgb_basis_per_kind;2580;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0022751/2026-01-01 art. 2 lid 2;geverifieerd
+kgb_verhoging_12_15;724;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0022751/2026-01-01 art. 2 lid 4;geverifieerd
+kgb_verhoging_16_17;964;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0022751/2026-01-01 art. 2 lid 5;geverifieerd
+kgb_alo_kop;3416;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0022751/2026-01-01 art. 2 lid 6;geverifieerd
+kgb_afbouw;0.076;percentage;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0022751/2026-01-01 art. 2 lid 7 en art. 3 lid 5;geverifieerd
+kgb_partner_drempel_extra;9405;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0022751/2026-01-01 art. 2 lid 8;geverifieerd
+huurtoeslag_kwaliteitskortingsgrens;498.20;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0008659/2026-01-01 art. 20;geverifieerd
+huurtoeslag_aftoppingsgrens_1_2;713.02;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0008659/2026-01-01 art. 20;geverifieerd
+huurtoeslag_aftoppingsgrens_3plus;764.14;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0008659/2026-01-01 art. 20;geverifieerd
+huurtoeslag_min_inkomen_een;23425;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0051841/2026-01-01 art. 3;geverifieerd
+huurtoeslag_min_inkomen_meer;31500;euro;2026-01-01;2026-12-31;https://wetten.overheid.nl/BWBR0051841/2026-01-01 art. 3;geverifieerd
+huurtoeslag_afbouw_een;0.27;percentage;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z62fd.pdf (Berekening 2026, stap 3 resp. 6);geverifieerd
+huurtoeslag_afbouw_meer;0.22;percentage;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z62fd.pdf (Berekening 2026, stap 3 resp. 6);geverifieerd
+huurtoeslag_basishuur_een;202.52;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z62fd.pdf stap 2;geverifieerd
+huurtoeslag_basishuur_meer;200.71;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z62fd.pdf stap 2;geverifieerd
+huurtoeslag_huurgrens;932.93;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z62fd.pdf stap 1;geverifieerd
+huurtoeslag_huurgrens_jongeren;498.20;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z62fd.pdf stap 1;geverifieerd
+huurtoeslag_percentage_b;0.65;percentage;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z62fd.pdf stap 4 en 7;geverifieerd
+huurtoeslag_percentage_c;0.40;percentage;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z62fd.pdf stap 4 en 7;geverifieerd
+huurtoeslag_kind_vrijstelling;6218;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z62fd.pdf stap 5;geverifieerd
+zorgtoeslag_max_alleen_afgerond;1550;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z62fd.pdf stap 3;geverifieerd
+zorgtoeslag_max_partner_afgerond;2963;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z62fd.pdf stap 3;geverifieerd
+kgb_max_een_kind_alleenstaand;5996;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z61fd.pdf stap 1;geverifieerd
+kgb_max_twee_kinderen_alleenstaand;8576;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z61fd.pdf stap 1;geverifieerd
+kgb_verhoging_vanaf_derde_kind;2580;euro;2026-01-01;2026-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z61fd.pdf stap 1;geverifieerd
+zorgtoeslag_inkomen_max_alleen;39719;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) stap 2;geverifieerd
+zorgtoeslag_inkomen_max_partner;50206;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) stap 2;geverifieerd
+zorgtoeslag_vermogen_max_alleen;141896;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) vermogenstabel;geverifieerd
+zorgtoeslag_vermogen_max_partner;179429;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) vermogenstabel;geverifieerd
+zorgtoeslag_standaardpremie;2112;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) stap 1;geverifieerd
+zorgtoeslag_norm_alleen;0.01896;percentage;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) stap 3;geverifieerd
+zorgtoeslag_norm_partner;0.04273;percentage;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) stap 3;geverifieerd
+zorgtoeslag_afbouw;0.1370;percentage;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) stap 3;geverifieerd
+drempelinkomen;28406;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) stap 3;geverifieerd
+zorgtoeslag_max_alleen_afgerond;1573;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) stap 3;geverifieerd
+zorgtoeslag_max_partner_afgerond;3010;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_zorgtoeslag_tg0821z51fd.pdf (Berekening zorgtoeslag 2025) stap 3;geverifieerd
+kgb_vermogen_max_alleen;141896;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) vermogenstabel;geverifieerd
+kgb_vermogen_max_partner;179429;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) vermogenstabel;geverifieerd
+kgb_basis_per_kind;2511;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) stap 1;geverifieerd
+kgb_verhoging_12_15;703;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) stap 2;geverifieerd
+kgb_verhoging_16_17;936;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) stap 2;geverifieerd
+kgb_alo_kop;3389;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) stap 1 (5.900 min 2.511, letterlijk € 3.389 in data/historie-2020-2025/toeslagen.csv);te-valideren
+kgb_afbouw;0.071;percentage;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) stap 4;geverifieerd
+kgb_partner_drempel_extra;9139;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) stap 4 (37.545 min 28.406, letterlijk € 9.139 in data/historie-2020-2025/toeslagen.csv);te-valideren
+kgb_max_een_kind_alleenstaand;5900;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) stap 1;geverifieerd
+kgb_max_twee_kinderen_alleenstaand;8411;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) stap 1;geverifieerd
+kgb_verhoging_vanaf_derde_kind;2511;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_kindgebonden_budget_tg0811z51fd.pdf (Berekening kindgebonden budget 2025) stap 1;geverifieerd
+huurtoeslag_vermogen_max_alleen;37395;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) vermogenstabel;geverifieerd
+huurtoeslag_vermogen_max_partner;74790;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) vermogenstabel;geverifieerd
+huurtoeslag_huurgrens;900.07;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 2;geverifieerd
+huurtoeslag_huurgrens_jongeren;477.20;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 2 (jongeren jonger dan 23);geverifieerd
+huurtoeslag_kwaliteitskortingsgrens;477.20;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 6;geverifieerd
+huurtoeslag_aftoppingsgrens_1_2;682.96;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 7;geverifieerd
+huurtoeslag_aftoppingsgrens_3plus;731.93;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 7;geverifieerd
+huurtoeslag_kind_vrijstelling;6042;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 3;geverifieerd
+huurtoeslag_servicekosten_max_per_soort;12;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 1;geverifieerd
+huurtoeslag_factor_a_een;0.000000438698;factor;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 5;geverifieerd
+huurtoeslag_factor_a_meer;0.000000298184;factor;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 5;geverifieerd
+huurtoeslag_factor_b_een;0.000446392665;factor;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 5;geverifieerd
+huurtoeslag_factor_b_meer;-0.001382497146;factor;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 5;geverifieerd
+huurtoeslag_taakstellingsbedrag;-37.14;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 5;geverifieerd
+huurtoeslag_min_inkomen_een;22700;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 5;geverifieerd
+huurtoeslag_min_inkomen_meer;30450;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 5;geverifieerd
+huurtoeslag_minimumbasishuur_een;199.05;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 5;geverifieerd
+huurtoeslag_minimumbasishuur_meer;197.24;euro;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 5;geverifieerd
+huurtoeslag_percentage_b;0.65;percentage;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 7 en 8;geverifieerd
+huurtoeslag_percentage_c;0.40;percentage;2025-01-01;2025-12-31;https://download.belastingdienst.nl/toeslagen/docs/berekening_huurtoeslag_tg0831z52fd.pdf (Berekening huurtoeslag 2025) stap 7 en 8;geverifieerd

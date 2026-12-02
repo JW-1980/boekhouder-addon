@@ -1,0 +1,24 @@
+{
+  "toelichting": "Gedeelde testgevallen voor de indeling van de zakelijke brief in de sjablooneditor. Gelezen door packages/contracts/src/sjabloon-brief.test.ts en crates/boekhoud-infra/src/huisstijl.rs.",
+  "gevallen": [
+    { "naam": "standaardvolgorde", "geldig": true, "indeling": { "secties": [
+      { "id": "logo", "zichtbaar": true }, { "id": "briefhoofd", "zichtbaar": true }, { "id": "adresblok", "zichtbaar": true },
+      { "id": "datum_kenmerk", "zichtbaar": true }, { "id": "betreft", "zichtbaar": true }, { "id": "aanhef_inhoud", "zichtbaar": true },
+      { "id": "vordering_overzicht", "zichtbaar": true }, { "id": "ondertekening", "zichtbaar": true }, { "id": "bijlagen", "zichtbaar": true },
+      { "id": "voettekst", "zichtbaar": true } ] } },
+    { "naam": "andere volgorde en optionele onderdelen verborgen", "geldig": true, "indeling": { "secties": [
+      { "id": "briefhoofd", "zichtbaar": true }, { "id": "logo", "zichtbaar": false }, { "id": "adresblok", "zichtbaar": true },
+      { "id": "datum_kenmerk", "zichtbaar": true }, { "id": "betreft", "zichtbaar": true }, { "id": "aanhef_inhoud", "zichtbaar": true },
+      { "id": "vordering_overzicht", "zichtbaar": false }, { "id": "ondertekening", "zichtbaar": true }, { "id": "bijlagen", "zichtbaar": false },
+      { "id": "voettekst", "zichtbaar": false } ] } },
+    { "naam": "lege lijst wordt aangevuld", "geldig": true, "indeling": { "secties": [] } },
+    { "naam": "verplicht adresblok verborgen", "geldig": false, "indeling": { "secties": [ { "id": "adresblok", "zichtbaar": false } ] } },
+    { "naam": "verplicht ondertekening verborgen", "geldig": false, "indeling": { "secties": [ { "id": "ondertekening", "zichtbaar": false } ] } },
+    { "naam": "onbekend onderdeel", "geldig": false, "indeling": { "secties": [ { "id": "postzegel", "zichtbaar": true } ] } },
+    { "naam": "dubbel onderdeel", "geldig": false, "indeling": { "secties": [ { "id": "logo", "zichtbaar": true }, { "id": "logo", "zichtbaar": false } ] } },
+    { "naam": "extra veld in onderdeel", "geldig": false, "indeling": { "secties": [ { "id": "logo", "zichtbaar": true, "positie": "rechts" } ] } },
+    { "naam": "zichtbaar is geen ja/nee", "geldig": false, "indeling": { "secties": [ { "id": "logo", "zichtbaar": "ja" } ] } },
+    { "naam": "extra veld in indeling", "geldig": false, "indeling": { "secties": [], "extra": 1 } },
+    { "naam": "secties geen lijst", "geldig": false, "indeling": { "secties": {} } }
+  ]
+}

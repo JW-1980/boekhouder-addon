@@ -1,0 +1,25 @@
+﻿onderwerp;parameter;waarde;eenheid;geldig_van;geldig_tot;bron;zekerheid;status
+aangifte_vpb;maanden_na_einde_boekjaar;5;maanden;2025-01-01;9999-12-31;Belastingdienst pagina Aangifte vennootschapsbelasting doen (pagina zonder jaartal - gelezen 20-11-2026) - bij een boekjaar gelijk aan het kalenderjaar is dat voor 1 juni;HOOG;te-valideren
+aangifte_ib;uiterste_datum_zonder_aangiftebrief;2026-07-14;datum;2025-01-01;2025-12-31;Belastingdienst pagina Aangifte doen (aangifte 2025) - in ieder geval voor 14 juli volgend op het belastingjaar;HOOG;te-valideren
+aangifte_ib;standaarddatum;2026-05-01;datum;2025-01-01;2025-12-31;Belastingdienst Handleiding becon-uitstel belastingjaar 2025 (uitstel_belastingconsulent_vpb1061z51fd.pdf) inleiding - voor 1 mei;HOOG;te-valideren
+becon_uitstel;aanvragen_vanaf;2026-03-01;datum;2025-01-01;2025-12-31;Belastingdienst Handleiding becon-uitstel belastingjaar 2025 par. 2.1;HOOG;te-valideren
+becon_uitstel;uitstel_tot_en_met;2027-04-30;datum;2025-01-01;2025-12-31;Belastingdienst Handleiding becon-uitstel belastingjaar 2025 par. 2.1 - tot en met 30 april van het volgende jaar;HOOG;te-valideren
+becon_uitstel;vpb_gebroken_boekjaar_maanden_na_einde_boekjaar;16;maanden;2025-01-01;2025-12-31;Belastingdienst Handleiding becon-uitstel belastingjaar 2025 par. 2.1 - tot en met de 16e maand na afloop van het boekjaar;HOOG;te-valideren
+bezwaar;termijn;6;weken;2026-01-01;9999-12-31;Belastingdienst pagina Eisen bezwaar (zonder jaartal - gelezen 20-11-2026) - Awb art. 6:7 (BWBR0005537 toestand 2026-01-01);HOOG;te-valideren
+bezwaar;ingang_dagen_na_dagtekening;1;dagen;2026-01-01;9999-12-31;AWR art. 22j (BWBR0002320 toestand 2026-01-01) - de dag na de dagtekening van het aanslagbiljet;HOOG;te-valideren
+eia;percentage;40;procent;2025-01-01;2026-12-31;Wet IB 2001 art. 3.42 lid 3 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01);HOOG;te-valideren
+eia;minimum_investering;2500;euro;2025-01-01;2026-12-31;Wet IB 2001 art. 3.45 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01) - RVO voorwaarden EIA;HOOG;te-valideren
+mia;percentage_categorie_1;45;procent;2025-01-01;2026-12-31;Wet IB 2001 art. 3.42a lid 3 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01);HOOG;te-valideren
+mia;percentage_categorie_2;36;procent;2025-01-01;2026-12-31;Wet IB 2001 art. 3.42a lid 3 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01);HOOG;te-valideren
+mia;percentage_categorie_3;27;procent;2025-01-01;2026-12-31;Wet IB 2001 art. 3.42a lid 3 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01);HOOG;te-valideren
+mia;minimum_investering;2500;euro;2025-01-01;2026-12-31;Wet IB 2001 art. 3.45 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01) - RVO voorwaarden MIA en Vamil;HOOG;te-valideren
+vamil;percentage_willekeurig_afschrijven;75;procent;2025-01-01;2025-12-31;Wet IB 2001 art. 3.31 lid 1 (BWBR0011353 toestand 2025-01-01 - alleen de kop gelezen);MIDDEL;te-valideren
+vamil;percentage_willekeurig_afschrijven;75;procent;2026-01-01;2026-12-31;Wet IB 2001 art. 3.31 lid 1 (BWBR0011353 toestand 2026-01-01);HOOG;te-valideren
+eia_mia_vamil;meldtermijn_na_aangaan_verplichting;3;maanden;2025-01-01;2026-12-31;Belastingdienst pagina Melden bij RVO (zonder jaartal - gelezen 20-11-2026) - RVO voorwaarden EIA en MIA en Vamil - de uitvoeringsregelingen zijn niet gelezen;HOOG;te-valideren
+herinvesteringsreserve;jaren_na_jaar_van_vervreemding;3;jaren;2025-01-01;2026-12-31;Wet IB 2001 art. 3.54 lid 1 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01);HOOG;te-valideren
+verlies_ib_box1;jaren_terug;3;jaren;2025-01-01;2026-12-31;Wet IB 2001 art. 3.150 lid 1 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01);HOOG;te-valideren
+verlies_ib_box1;jaren_vooruit;9;jaren;2025-01-01;2026-12-31;Wet IB 2001 art. 3.150 lid 1 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01);HOOG;te-valideren
+verlies_ib_box2;jaren_terug;1;jaren;2025-01-01;2026-12-31;Wet IB 2001 art. 4.49 lid 1 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01);HOOG;te-valideren
+verlies_ib_box2;jaren_vooruit;6;jaren;2025-01-01;2026-12-31;Wet IB 2001 art. 4.49 lid 1 (BWBR0011353 toestanden 2025-01-01 en 2026-01-01);HOOG;te-valideren
+fiscale_eenheid;belang_minimum;95;procent;2025-01-01;2025-12-31;Wet Vpb 1969 art. 15 lid 1 (BWBR0002672 toestand 2025-01-01);HOOG;te-valideren
+wwft;wettelijke_bewaartermijn_na_einde_relatie;5;jaren;2026-01-01;9999-12-31;Wwft art. 33 lid 3 (BWBR0024282 toestand 2026-01-01) - de app bewaart langer: 7 jaar volgens besluit ACC-60-13;HOOG;te-valideren

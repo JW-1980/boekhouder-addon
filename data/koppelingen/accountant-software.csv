@@ -1,0 +1,26 @@
+﻿naam;categorie;api;koppelvorm;prioriteit;status;bron;toelichting
+Exact Online;boekhoudpakket;REST API met sync-endpoints en webhooks;API en MCP;1;TE VALIDEREN;https://start.exactonline.nl/docs/HlpRestAPIResources.aspx;Grootste zakelijke bereik in Nederland. De API is gedocumenteerd per divisie en heeft accountancy-endpoints. Partnerafspraken en tarieven niet onderzocht.
+Twinfield;boekhoudpakket;API via leveranciersportaal;API en MCP;1;TE VALIDEREN;https://www.wolterskluwer.com/nl-nl/solutions/twinfield-accounting;Professioneel boekhoudpakket met meer dan vijfhonderd koppelingen. De exacte API-vorm en partnerregels moeten bij Wolters Kluwer worden nagevraagd.
+AFAS Profit;ERP en boekhoudpakket;REST en SOAP API;API en MCP;1;TE VALIDEREN;https://api.afas.nl/;Grote Nederlandse ERP-speler met een gedocumenteerde API. De online documentatie was tijdens dit onderzoek niet bereikbaar.
+SnelStart;boekhoudpakket;B2B REST API via developerportaal;API en MCP;1;TE VALIDEREN;https://b2bapi-developer.snelstart.nl/;Veelgebruikt bij kleine ondernemingen en administratiekantoren. Documentatie vraagt een ontwikkelaarsaccount.
+e-Boekhouden.nl;boekhoudpakket;REST API met eigen documentatie;API en MCP;2;TE VALIDEREN;https://api.e-boekhouden.nl/scalar/;Gericht op zzp en kleine ondernemingen. De leverancier noemt een eigen API en verwijst voor koppelingen naar contact.
+Moneybird;boekhoudpakket;REST API v2 met OAuth of token en webhooks;API en MCP;1;TE VALIDEREN;https://developer.moneybird.com/introduction;Duidelijke documentatie met sandbox en een MCP-en-CLI-pagina. Rate limits staan in de documentatie.
+Yuki;boekhoudpakket;SOAP en REST API;API;2;TE VALIDEREN;https://support.yuki.be/en/support/solutions/articles/80000787603-yuki-api-documentation;Automatiserende boekhouding voor kantoren. De API vraagt een sleutel per domein.
+Nmbrs;boekhoudpakket;REST API via developerportaal;API;2;TE VALIDEREN;https://www.nmbrs.com/;Salaris en boekhouding voor kantoren. De publieke API-documentatie is niet in dit onderzoek geopend.
+Visma AccountView;boekhoudpakket;ONBEKEND;ONBEKEND;3;ONBEKEND;https://www.visma.nl/accountview/;Groot kantoorpakket. Geen openbare API-documentatie gevonden in dit onderzoek.
+Exact Globe;ERP;REST en SOAP API;API;3;TE VALIDEREN;https://www.exact.com/;Middelgroot ERP. De API-verschillen per versie moeten worden nagegaan.
+Basecone;documentverwerking;ONBEKEND;ONBEKEND;2;ONBEKEND;https://www.wolterskluwer.com/en/solutions/basecone;Documentscan en boekingsvoorstellen. Vaak naast Twinfield gebruikt. Geen openbare API gevonden.
+Datasnipper;documentverwerking;ONBEKEND;ONBEKEND;2;ONBEKEND;https://www.datasnipper.com/;Gegevensovername uit documenten voor accountants. Geen openbare API gevonden.
+Silverfin;jaarwerk en controle;ONBEKEND;ONBEKEND;3;ONBEKEND;https://silverfin.com/;Jaarwerk en samenstellen. De koppelstrategie is niet openbaar onderzocht.
+CaseWare;audit en dossier;ONBEKEND;ONBEKEND;3;ONBEKEND;https://www.caseware.com/products;Audit en dossierbeheer. Geen openbare API gevonden.
+Xero;boekhoudpakket;REST API met OAuth en webhooks;API;3;TE VALIDEREN;https://developer.xero.com/;Internationaal, minder Nederlands-specifiek. Nuttig voor grensoverschrijdende klanten.
+QuickBooks Online;boekhoudpakket;REST API met OAuth;API;3;TE VALIDEREN;https://developer.intuit.com/;Internationaal. Nederlands fiscaal gebruik is beperkt.
+Mollie;betalingen;REST API met webhooks;API;3;TE VALIDEREN;https://docs.mollie.com/;Veelgebruikt voor online betalingen. Alleen betalingen, geen boekhouding.
+Stripe;betalingen;REST API met webhooks;API;3;TE VALIDEREN;https://stripe.com/docs/api;Internationaal betalingsverkeer. Alleen betalingen, geen boekhouding.
+Microsoft 365;productiviteit;Microsoft Graph REST API;API;2;TE VALIDEREN;https://learn.microsoft.com/graph/;E-mail, bestanden en agenda. Vereist OAuth en toestemming per tenant.
+Google Workspace;productiviteit;Google Workspace REST API;API;3;TE VALIDEREN;https://developers.google.com/workspace;E-mail, Drive en agenda. Vereist OAuth en toestemming per gebruiker.
+Teamleader;CRM en praktijk;REST API;API;3;TE VALIDEREN;https://developer.teamleader.eu/;CRM en offertes. Kan een brug zijn naar klant- en projectgegevens.
+DocuSign;ondertekening;REST API;API;4;TE VALIDEREN;https://developers.docusign.com/;Ondertekening van opdrachtbrieven en jaarrekeningen.
+Adobe Acrobat Sign;ondertekening;REST API;API;4;TE VALIDEREN;https://developer.adobe.com/document-services/;Alternatief voor DocuSign.
+Belastingdienst Digipoort en SBR;overheid;SBR en Digipoort met certificaat;bestandsimport;4;TE VALIDEREN;https://www.belastingdienst.nl/;Geen gewone REST-koppeling. Aangiften en deponeringen lopen via SBR en Digipoort met een eigen certificaat.
+Power BI en Excel;analyse;ODBC en bestandsexport;bestandsimport;4;TE VALIDEREN;https://learn.microsoft.com/power-bi/;Analyse bovenop exports. Geen schrijfkoppeling nodig.

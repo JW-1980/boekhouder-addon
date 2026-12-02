@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://boekhouder-v3/ai/functies.schema.json",
+  "title": "Functiecatalogus van het AI-centrum",
+  "description": "De 116 AI-functies uit de catalogus (30 uit docs/AI-CENTRUM-FO.md §13, 25 uit docs/PRAKTIJK-WERK-FO.md §7, A56/A57/A58/A62, 50 uit docs/PRAKTIJK-AI-50.md en 7 uit docs/AI-UITVOERING-FO.md §8). Elke functie noemt haar prompt of staat als nieuw gemarkeerd; een bedrag, tarief of code staat hier nooit in (die komen uit data/).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "versie",
+    "opgesteld",
+    "bron",
+    "functies"
+  ],
+  "properties": {
+    "versie": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "opgesteld": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "bron": {
+      "type": "string",
+      "minLength": 1
+    },
+    "functies": {
+      "type": "array",
+      "minItems": 116,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "code",
+          "naam",
+          "prompt",
+          "nieuw",
+          "klasse",
+          "niveaus",
+          "beeld",
+          "watAiDoet",
+          "terugval"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^A[0-9]{2,3}$"
+          },
+          "naam": {
+            "type": "string",
+            "minLength": 1
+          },
+          "prompt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^ai/prompts/[0-9]{2,3}-[a-z0-9-]+\\.md$"
+          },
+          "nieuw": {
+            "type": "boolean"
+          },
+          "klasse": {
+            "enum": [
+              "K0",
+              "K1",
+              "K2",
+              "K3",
+              "K4"
+            ]
+          },
+          "subtypen": {
+            "description": "De soorten binnen K4. Verplicht bij K4; de router weigert een K4-functie zonder soort.",
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "loon",
+                "bsn",
+                "gezondheid"
+              ]
+            }
+          },
+          "niveaus": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "lokaal",
+                "europees",
+                "gratis",
+                "deepseek_proxy",
+                "eigen_sleutel"
+              ]
+            }
+          },
+          "beeld": {
+            "type": "boolean"
+          },
+          "watAiDoet": {
+            "type": "string",
+            "minLength": 1
+          },
+          "terugval": {
+            "type": "string",
+            "minLength": 1
+          },
+          "voorwaarde": {
+            "description": "Een regel bij de klasse of de niveaus: wanneer de functie een lagere klasse of meer niveaus mag gebruiken (bijvoorbeeld: alleen zonder voorbeeldwaarden), of een strengere regel die voor de functie geldt (bijvoorbeeld: K3 met schuilnamen en een bevestiging per verzending).",
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          }
+        },
+        "allOf": [
+          {
+            "description": "Een nieuwe functie heeft nog geen promptbestand; een bestaande heeft er een.",
+            "if": {
+              "properties": {
+                "nieuw": {
+                  "const": true
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "prompt": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "prompt": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "description": "K4 heeft een subtype. Sinds het besluit van de operator van 25-11-2026 (AI-PROXY-VRIJ-1, vervangt O-12) mag K4 naar elk niveau, altijd met toestemming en via internet gepseudonimiseerd; een BSN gaat nooit naar een model; ook gezondheid mag met toestemming (AI-PROXY-VRIJ-2).",
+            "if": {
+              "properties": {
+                "klasse": {
+                  "const": "K4"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "subtypen"
+              ],
+              "properties": {
+                "subtypen": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

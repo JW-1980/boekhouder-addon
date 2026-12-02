@@ -1,0 +1,7 @@
+{
+  "formaat": "boekhouder-wortelsleutels/1",
+  "status": "ONBEKEND",
+  "toelichting": "De drie gepinde wortelsleutels van het uitbreidingenregister (docs/UITBREIDINGEN-TECHNISCH.md §2.4 en §2.5): de publieke Ed25519-sleutels als base64 (32 bytes), drempel 2 van 3, en het laagste aanvaarde volgnummer van de sleutelverklaring. De sleutels en hun houders zijn ONBEKEND; de beheerder van Boekhouder levert ze aan. Zolang de lijst leeg is, weigert de app elke installatie uit de winkel met een Nederlandse melding. Een lijst met een ander aantal dan drie of een ongeldige sleutel is een fout in de build.",
+  "min_volgnummer": 1,
+  "wortelsleutels": []
+}

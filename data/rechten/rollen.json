@@ -1,0 +1,82 @@
+{
+  "versie": 1,
+  "rollen": [
+    {
+      "sleutel": "accountant_assistent",
+      "naam": "Accountant-assistent",
+      "soort": "kantoor",
+      "basis": "accountant",
+      "zonder": [
+        "verkoop_facturen.aanmelden",
+        "debiteurenbeheer.aanmelden",
+        "inkoop_betalingen.aanmelden",
+        "bank_betaalpakket.aanmelden",
+        "kassa.aanmelden",
+        "jaarrekening.schrijven",
+        "jaarrekening.aanmelden",
+        "digitaal_dossier.verwijderen",
+        "sbr_deponering_kvk.*",
+        "btw_aangifte_indienen.*",
+        "ib_aangifte_indienen.*",
+        "ib_persoonsgegevens.*",
+        "boekhouding_perioden_afsluiten.schrijven",
+        "boekhouding_rekeningschema.schrijven",
+        "instellingen_bedrijf.schrijven",
+        "instellingen_gebruikers.*",
+        "instellingen_rekeningschema.schrijven",
+        "instellingen_btw.schrijven",
+        "instellingen_nummerreeksen.*",
+        "instellingen_gekoppelde_apparaten.*",
+        "import_migratie.*",
+        "export_exit.*",
+        "integraties.*",
+        "ai_promptaanpassing.*",
+        "ai_modelbeheer.*",
+        "partneraanbiedingen.*"
+      ]
+    },
+    {
+      "sleutel": "externe_boekhouder",
+      "naam": "Externe boekhouder",
+      "soort": "kantoor",
+      "basis": "boekhouder",
+      "zonder": [
+        "instellingen_gebruikers.*",
+        "instellingen_gekoppelde_apparaten.*",
+        "import_migratie.*",
+        "export_exit.*",
+        "integraties.*",
+        "partneraanbiedingen.*",
+        "jaarrekening.schrijven",
+        "jaarrekening.aanmelden",
+        "sbr_deponering_kvk.*"
+      ]
+    },
+    {
+      "sleutel": "kantoorbeheerder",
+      "naam": "Kantoorbeheerder",
+      "soort": "kantoor",
+      "alle_acties": false,
+      "acties": [
+        "kantoor.leden.lezen",
+        "kantoor.leden.schrijven",
+        "kantoor.rollen.lezen",
+        "kantoor.rollen.schrijven",
+        "kantoor.uitnodigen",
+        "toegang.lezen",
+        "toegang.verlenen",
+        "toegang.intrekken"
+      ]
+    },
+    {
+      "sleutel": "adverteerder",
+      "naam": "Adverteerder",
+      "soort": "partner",
+      "alle_acties": false,
+      "acties": [
+        "advertenties.eigen.lezen",
+        "advertenties.eigen.schrijven"
+      ]
+    }
+  ]
+}

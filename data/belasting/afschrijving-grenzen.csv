@@ -1,0 +1,4 @@
+﻿soort;waarde;geldig_van;geldig_tot;bron;status
+max_jaarpercentage;20;2007-01-01;9999-12-31;Wet IB 2001 art. 3.30 lid 2 (BWBR0011353 toestand 2026-01-01 - Stb. 2006 631 in werking 2007-01-01): andere bedrijfsmiddelen ten hoogste 20% van de aanschaffings- of voortbrengingskosten op jaarbasis;geverifieerd
+max_jaarpercentage_goodwill;10;2007-01-01;9999-12-31;Wet IB 2001 art. 3.30 lid 2 (BWBR0011353 toestand 2026-01-01 - Stb. 2006 631 in werking 2007-01-01): goodwill ten hoogste 10% op jaarbasis;geverifieerd
+direct_kosten_grens;450;2026-01-01;9999-12-31;Belastingdienst Wat is afschrijven? (opgehaald 20-10-2026): Koopt u een bedrijfsmiddel voor minder dan 450 euro? Dan trekt u het bedrag wel in 1 keer af als kosten - ingangsdatum van het bedrag niet onderzocht;te-valideren

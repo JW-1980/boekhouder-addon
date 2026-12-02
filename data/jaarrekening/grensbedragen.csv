@@ -1,0 +1,16 @@
+﻿categorie;criterium;grens;vergelijking;geldig_vanaf_boekjaar_begin;geldig_tot_boekjaar_begin;bron;zekerheid;status
+micro;activa;350000;niet_meer_dan;0001-01-01;2023-12-31;BW 2:395a lid 1 sub a (tekst vóór 13-03-2024) en Stb. 2024 52 art. 1;HOOG;geverifieerd
+micro;activa;450000;niet_meer_dan;2024-01-01;9999-12-31;BW 2:395a lid 1 sub a (toestand 2026-07-01) en Stb. 2024 52 art. 1 en art. 4 lid 2;HOOG;geverifieerd
+micro;netto_omzet;700000;niet_meer_dan;0001-01-01;2023-12-31;BW 2:395a lid 1 sub b (tekst vóór 13-03-2024) en Stb. 2024 52 art. 1;HOOG;geverifieerd
+micro;netto_omzet;900000;niet_meer_dan;2024-01-01;9999-12-31;BW 2:395a lid 1 sub b (toestand 2026-07-01) en Stb. 2024 52 art. 1 en art. 4 lid 2;HOOG;geverifieerd
+micro;werknemers;10;minder_dan;0001-01-01;9999-12-31;BW 2:395a lid 1 sub c;HOOG;geverifieerd
+klein;activa;6000000;niet_meer_dan;0001-01-01;2023-12-31;Stb. 2024 52 nota van toelichting §3 (oude bedrag staat niet meer in BW 2);MIDDEL;te-valideren
+klein;activa;7500000;niet_meer_dan;2024-01-01;9999-12-31;BW 2:396 lid 1 sub a (toestand 2026-07-01) en Stb. 2024 52 art. 2 en art. 4 lid 2;HOOG;geverifieerd
+klein;netto_omzet;12000000;niet_meer_dan;0001-01-01;2023-12-31;Stb. 2024 52 nota van toelichting §3 (oude bedrag staat niet meer in BW 2);MIDDEL;te-valideren
+klein;netto_omzet;15000000;niet_meer_dan;2024-01-01;9999-12-31;BW 2:396 lid 1 sub b (toestand 2026-07-01) en Stb. 2024 52 art. 2 en art. 4 lid 2;HOOG;geverifieerd
+klein;werknemers;50;minder_dan;0001-01-01;9999-12-31;BW 2:396 lid 1 sub c;HOOG;geverifieerd
+middelgroot;activa;20000000;niet_meer_dan;0001-01-01;2023-12-31;Stb. 2024 52 nota van toelichting §3 (oude bedrag staat niet meer in BW 2);MIDDEL;te-valideren
+middelgroot;activa;25000000;niet_meer_dan;2024-01-01;9999-12-31;BW 2:397 lid 1 sub a (toestand 2026-07-01) en Stb. 2024 52 art. 3 en art. 4 lid 2;HOOG;geverifieerd
+middelgroot;netto_omzet;40000000;niet_meer_dan;0001-01-01;2023-12-31;Stb. 2024 52 nota van toelichting §3 (oude bedrag staat niet meer in BW 2);MIDDEL;te-valideren
+middelgroot;netto_omzet;50000000;niet_meer_dan;2024-01-01;9999-12-31;BW 2:397 lid 1 sub b (toestand 2026-07-01) en Stb. 2024 52 art. 3 en art. 4 lid 2;HOOG;geverifieerd
+middelgroot;werknemers;250;minder_dan;0001-01-01;9999-12-31;BW 2:397 lid 1 sub c;HOOG;geverifieerd

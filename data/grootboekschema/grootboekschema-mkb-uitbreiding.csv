@@ -1,0 +1,102 @@
+﻿nummer;naam;type;rgs_code;standaard_btw_inkoop;standaard_btw_verkoop;categorie;toelichting;status_btw_koppeling;btw_klasse;status_rgs;toelichting_rgs
+0050;Omslagboek onderhoudscontracten;kosten;WBedEem;;;omslag;Periodieke onderhoud/abonnementen per maand;te-valideren;C;te-valideren;omslagrekening zonder eigen RGS-plaats - groep exploitatie- en machinekosten
+0060;Omslagboek verzekeringspremies;kosten;WBedAss;;;omslag;Premies maandelijks;te-valideren;A;te-valideren;omslagrekening zonder eigen RGS-plaats - groep assurantiekosten
+0070;Omslagboek leasebedragen;kosten;WBedAlkOal;;;omslag;Leasetermijnen;te-valideren;C;te-valideren;omslagrekening zonder eigen RGS-plaats - algemene kosten
+0080;Omslagboek teruglevering verplichtingen;kosten;WBedAlkOal;;;omslag;Teruglevering zonnepanelen;te-valideren;C;te-valideren;omslagrekening zonder eigen RGS-plaats - algemene kosten
+1240;Rekening-courant DGA (vordering);actief;BVorOvrRcb;;;vorderingen;Bv - vordering op de bestuurder-aandeelhouder - omslagcode RGS BSchOvsRcb;te-valideren;A;geverifieerd;
+1241;Vordering op aandeelhouder;actief;BVorOvrRca;;;vorderingen;Bv - vordering op de aandeelhouder;te-valideren;A;geverifieerd;
+1450;Werk in uitvoering - projecten in opbouw;actief;BProOnpGkn;;;projecten;Productie- en projectcapaciteit in uitvoering;te-valideren;A;te-valideren;werk in uitvoering als onderhanden projecten aangenomen (ook BVrdOweVoo mogelijk)
+1460;Voorraad gereed product (MKB);actief;BVrdGepVoo;;;voorraad;;te-valideren;A;geverifieerd;
+1470;Voorraad halfafgewijzigd product;actief;BVrdHalVoo;;;voorraad;;te-valideren;A;te-valideren;halfafgewijzigd product als halffabrikaat aangenomen
+1520;Aankoopwaarde machines - cum. afschrijving;actief;BMvaMeiCae;;;vaste activa;Tegenrekening;te-valideren;A;te-valideren;dubbel met 1610
+1640;Aankoopwaarde inventaris - cum. afschrijving;actief;BMvaBeiCae;;;vaste activa;Tegenrekening;te-valideren;A;te-valideren;dubbel met 1630
+1690;Aankoopwaarde leasemiddelen - cum. afschrijving;actief;BMvaObeCae;;;vaste activa;Tegenrekening;te-valideren;A;te-valideren;leasemiddelen - andere vaste bedrijfsmiddelen aangenomen
+1710;Software in eigen beheer;actief;BIvaKooVvp;;;immateriele activa;Ontwikkelde software;te-valideren;A;te-valideren;eigen software als kosten van ontwikkeling aangenomen
+1720;Cumulatieve afschrijving eigen beheer software;actief;BIvaKooCae;;;immateriele activa;;te-valideren;A;te-valideren;eigen software als kosten van ontwikkeling aangenomen
+1730;Uitgaven voor vernieuwing;actief;BMva;;;vaste activa;Verplicht opbouwen (art. 2:248a BW);te-valideren;A;te-valideren;betekenis van de rekening onduidelijk - groep materiele vaste activa
+1740;Cumulatieve afschrijving vernieuwing;actief;BMva;;;vaste activa;;te-valideren;A;te-valideren;betekenis van de rekening onduidelijk - groep materiele vaste activa
+1750;Deelnemingen in dochterondernemingen;actief;BFvaDigNev;;;financieel vast;Consolidatie;te-valideren;A;geverifieerd;
+1760;Langlopende leningen uitgeleend;actief;BFvaLenLen;;;financieel vast;;te-valideren;A;geverifieerd;
+1770;Effecten (aandelen/obligaties);actief;BFvaOveWaa;;;financieel vast;;te-valideren;A;te-valideren;kortlopende effecten horen onder BEff
+1780;Uitgestelde belastingvordering;actief;BFvaLbvVtv;;;latente belasting;;te-valideren;A;te-valideren;verrekenbare tijdelijke verschillen aangenomen (verliezen: BFvaLbvBll)
+2102;Te betalen btw eenloketsysteem (OSS);passief;BSchBepBtw;;;BTW- verschuldiging;OSS-btw staat los van de Nederlandse aangifte (BD-OSS);te-valideren;A;te-valideren;geen eigen RGS-code voor OSS gevonden, niveau 4 aangenomen
+2300;Rekening-courant DGA (schuld);passief;BSchOvsRcb;;;schulden;Bv - schuld aan de bestuurder-aandeelhouder - omslagcode RGS BVorOvrRcb;te-valideren;A;geverifieerd;
+2301;Schuld aan aandeelhouder;passief;BSchOvsSaa;;;schulden;Bv - schuld aan de aandeelhouder;te-valideren;A;geverifieerd;
+2310;Te betalen dividend;passief;BSchOvsTbd;;;schulden;Bv - vastgesteld maar nog niet betaald dividend - netto na in te houden dividendbelasting (2250);te-valideren;A;te-valideren;BSchDhaDha is een even geldige keuze (besluit V207 O13)
+2430;Eigen vermogen - herwaardering reserve;passief;BEivHerHew;;;eigen vermogen;Overschrijdingsreserve;te-valideren;A;geverifieerd;
+2450;Eigen vermogen - onverdeelde winst;passief;BEivOreOvw;;;eigen vermogen;Winstverdeling;te-valideren;A;geverifieerd;
+2451;Dividenduitkeringen;passief;BEivOreOvwDiv;;;eigen vermogen;Bv - uitgekeerd dividend ten laste van de niet verdeelde winst (geen kosten);te-valideren;A;geverifieerd;
+2460;Eigen vermogen - resultaat boekjaar;passief;BEivOreRvh;;;eigen vermogen;Saldo-resultaat (tijdelijk);te-valideren;A;geverifieerd;
+2470;Voorziening uitgestelde belastingverplichting;passief;BVrzVvbVlb;;;latente belasting;;te-valideren;A;geverifieerd;
+2480;Voorziening duurzaamheidsinvesteringen;passief;BVrzOvzOvz;;;;;te-valideren;A;te-valideren;geen eigen code - overige voorzieningen
+2495;Schulden lease - langlopend;passief;BLasFlvFlv;;;leasingschuld;;te-valideren;A;geverifieerd;
+2496;Schulden lease - kortlopend deel;passief;BSchFlkFlk;;;leasingschuld;;te-valideren;A;geverifieerd;
+2485;Voorziening voor verzuimvergoedingen;passief;BVrzOvzVza;;;verzuim;;te-valideren;A;te-valideren;voorziening voor ziekte of arbeidsongeschiktheid aangenomen
+2465;Verplichting uit opbouwverplichting werknemers;passief;BVrzOvzUhp;;;personeel;;te-valideren;A;te-valideren;voorziening uit hoofde van personeelsbeloningen aangenomen
+4105;Omzet productie - intern verkoop;opbrengst;WOmz;;;groep/divisie;Elimineren bij consolidatie;te-valideren;C;te-valideren;interne verkoop - groep netto-omzet
+4130;Omzet uit zorgverlening;opbrengst;WOmzNodNod;;VRIJ-ZORG;zorg;Zorgverlener (vrijgesteld);te-valideren;B;geverifieerd;
+4140;Omzet uit onderwijs;opbrengst;WOmzNodNod;;VRIJ-ONDERWIJS;onderwijs;Erkende instelling;te-valideren;B;geverifieerd;
+4150;Omzet uit financiele diensten;opbrengst;WOmzNodNod;;VRIJ-FIN;financieel;;te-valideren;B;geverifieerd;
+4160;Omzet - verhuur onroerende zaken;opbrengst;WOmzNod;;;vastgoed;;te-valideren;C;te-valideren;verhuur van onroerende zaken is vrijgesteld of met keuze belast - groep diensten
+4170;Omzet - sportvereniging;opbrengst;WOmzNod;;LAAG-SPORT-09;non-profit;;te-valideren;B;te-valideren;sport kan vrijgesteld of met 9% belast zijn - groep diensten
+4190;Omzet - intracommunautaire B2C (OSS);opbrengst;WOmz;;;oss;OSS-rapportage, BTW-code voor OSS ontbreekt nog in btw-codes-2026.csv;te-valideren;C;te-valideren;afstandsverkopen van goederen (WOmzNohOla) of diensten (WOmzNodOda) - groep netto-omzet
+4910;Omzet - interne doorbelasting;opbrengst;WOvbOvoOvo;;;groep;Elimineren bij consolidatie;te-valideren;C;te-valideren;interne doorbelasting als overige opbrengsten aangenomen
+4911;Omzet - royalty van dochtermaatschappij;opbrengst;WOmzNooNdy;;;groep;;te-valideren;C;te-valideren;royalty's van een groepsmaatschappij kunnen ook intercompany zijn
+5040;Personeelskosten - uitzendbureau;kosten;WBedOvpUit;INKOOP-21;;personeel;;te-valideren;B;geverifieerd;
+5120;Personeelskosten - scholing en vakliteratuur;kosten;WBedOvpOpk;;;personeel;;te-valideren;C;te-valideren;vakliteratuur heeft een eigen code (WBedKanVak)
+5130;Eigen bijdrage auto van de zaak;kosten;WBedAut;;;personeel;Eigen bijdrage van de werknemer voor de auto van de zaak als vermindering van de autokosten (besluit OPEN-14 - ontwerp salaris Bijlage B). Voorheen Personeelskosten - bedrijfsauto regeling;te-valideren;C;te-valideren;WBedAut staat in rgs/ (RGS 3.8 geverifieerd) als groep autokosten - een specifiekere code op niveau 4 of 5 voor de eigen bijdrage staat niet in rgs/ (ONBEKEND)
+5140;Personeelskosten - vitaliteits-/loopbaanregeling;kosten;WBedOvpLbo;;;personeel;;te-valideren;C;te-valideren;vitaliteit en loopbaan als loopbaanontwikkeling aangenomen
+5150;Personeelskosten - OR-verlofvergoeding;kosten;WBedOvpOvp;;;personeel;;te-valideren;A;te-valideren;geen eigen code - overige personeelskosten
+5990;Tijdelijk personeel - uitzendkrachten;kosten;WBedOvpUik;INKOOP-21;;personeel;;te-valideren;B;geverifieerd;
+6180;Beveiliging en surveillance;kosten;WBedHuiBev;INKOOP-21;;pand;;te-valideren;B;geverifieerd;
+6290;Software-ontwikkeling (extern);kosten;WBedKanKoa;;;ict;;te-valideren;C;te-valideren;softwareontwikkeling kan ook geactiveerd worden
+6291;Onderhoud softwarecontract;kosten;WBedKanKoa;;;ict;;te-valideren;C;te-valideren;onderhoudscontract software als kosten automatisering aangenomen
+6350;Licentiekosten ERP/CRM;kosten;WBedKanSof;;;ict;;te-valideren;C;te-valideren;ERP- en CRM-licenties als softwareabonnementen aangenomen
+6380;Data-abonnementen en marktdata;kosten;WBedKanCea;;;ict;AI/databronnen;te-valideren;C;te-valideren;data-abonnementen als contributies en abonnementen aangenomen
+6390;IT-ondersteuning / systeembeheer;kosten;WBedKanKoa;;;ict;;te-valideren;C;geverifieerd;
+6590;Kosten doorberekende dienstverlening;kosten;WBedAlkOal;;;doorbelasting;;te-valideren;C;te-valideren;doorberekende dienstverlening - algemene kosten
+6660;Reiskosten buitenland - medewerkers;kosten;WBedOvpRkv;;;reizen;;te-valideren;C;te-valideren;reiskosten van medewerkers als reiskostenvergoeding aangenomen
+6680;Cursus- en trainingskosten medewerkers;kosten;WBedOvpOpk;;;personeel;;te-valideren;C;geverifieerd;
+6860;Kosten productie - personeel;kosten;WPerLesLon;;;productie;Directe loonkosten productie;te-valideren;A;te-valideren;personeel in de productie kan ook kostprijs zijn - de RGS 3.8-code daarvoor (WKprKvg) komt in de bron twee keer voor
+6870;Kosten productie - energie/utilities;kosten;WKprKraOdk;;;productie;;te-valideren;C;te-valideren;energie in de productie als overige directe kosten aangenomen
+6880;Kosten productie - gereedschap/hulpmiddelen;kosten;WBedEemGsk;INKOOP-21;;productie;;te-valideren;B;geverifieerd;
+6890;Kosten productie - uitbesteed werk;kosten;WKprKuwKuw;;;productie;;te-valideren;C;geverifieerd;
+6891;Kosten productie - doorlooptijd;kosten;WKprKra;;;productie;Verlies bij verliesgevende order;te-valideren;C;te-valideren;betekenis van de rekening onduidelijk - groep kosten van rente, afschrijvingen en overig
+6892;Kosten productie - onderbesteding;kosten;WKprKra;;;productie;Winst bij onderbesteding;te-valideren;C;te-valideren;betekenis van de rekening onduidelijk - groep kosten van rente, afschrijvingen en overig
+6960;Afschrijving verliesgevende contracten;kosten;WBedDvvDvc;;;bijzondere waardevermindering;;te-valideren;A;te-valideren;afschrijving verliesgevende contracten als dotatie voorziening aangenomen
+7001;Inkoop - dienstverlening ingekocht;kosten;WKprKuwAek;INKOOP-21;;inkoop;Binnenlandse leveranciers - EU-diensten op 7002;te-valideren;B;te-valideren;ingekochte diensten als andere externe kosten aangenomen
+7002;Inkoop - diensten uit andere EU-lidstaat (btw verlegd);kosten;WKprKuwAek;INKOOP-EU-DIENST-21;;inkoop;Diensten van ondernemers uit een andere EU-lidstaat - rubriek 4b en 5b (diensten aan onroerende zaken naar 2a);te-valideren;S;te-valideren;ingekochte diensten als andere externe kosten aangenomen (zoals 7001) - verlegde btw uit een andere EU-lidstaat
+7102;Inkoop - intracommunautaire goederen;kosten;WKprInhInh;INKOOP-EU-GOED-21;;inkoop;4b/5b;te-valideren;S;te-valideren;handelsgoederen aangenomen (grondstoffen: WKprKvgKgi)
+7103;Inkoop - goederen uit niet-EU;kosten;WKprInhInh;INKOOP-INVOER-21;;inkoop;Invoerrecht/Douane;te-valideren;S;te-valideren;handelsgoederen aangenomen (grondstoffen: WKprKvgKgi)
+7104;Inkoop - Rijksoverheidsopdrachten;kosten;WKprKuwAek;;;inkoop;;te-valideren;C;te-valideren;betekenis van de rekening onduidelijk - andere externe kosten
+7105;Inkoop - bouwprojecten (verlegging);kosten;WKprKuwKuw;;;inkoop;ABC-regel;te-valideren;C;te-valideren;bouwprojecten als uitbesteed werk aangenomen
+7106;Inkoop - btw niet aftrekbaar (auto);kosten;WBedAdlNbo;;;inkoop;Pro rata aftrek;te-valideren;A;te-valideren;niet-aftrekbare btw op de auto - kan ook bij de autokosten
+7150;Leveringskosten inkoop (transport/douane);kosten;WBedTraAki;;;inkoop;;te-valideren;C;te-valideren;transport en douane bij inkoop als afhandelingskosten import aangenomen
+7220;Inkoopkosten - retour/korting leverancier;kosten;WKprLebLeb;;;inkoop;;te-valideren;C;te-valideren;retour en korting als inkoopkortingen aangenomen
+7250;Afschrijving voorraadverliezen;kosten;WKprInhVrv;;;voorraad;;te-valideren;A;te-valideren;voorraadverliezen als voorraadverschillen handelsgoederen aangenomen
+7320;Importbelasting betaald;kosten;WBedTraAki;;;douane;;te-valideren;A;te-valideren;invoerrechten zijn een belasting - afhandelingskosten import aangenomen
+7501;Doorbelasting materiaalverbruik projecten;kosten;WKprKvgKvg;;;doorbelasting;;te-valideren;C;te-valideren;materiaalverbruik projecten als grond- en hulpstoffen aangenomen - de bovenliggende code WKprKvg komt in de bron twee keer voor
+7610;Kosten betaalprovider/PSP;kosten;WBedAdlBan;;;digital;;te-valideren;C;te-valideren;kosten van een betaalprovider als bankkosten aangenomen
+7640;Valutawinst/-verlies betaalstromen;kosten;WBedAdlVal;;;valuta;;te-valideren;A;geverifieerd;
+7710;Afschrijving debiteuren - btw;kosten;WBedVkkAdd;;;debiteuren;;te-valideren;A;te-valideren;afschrijving debiteuren - btw-deel heeft geen eigen code
+7720;Dotatie voorziening oninbaarheid;kosten;WBedVkkDvd;;;debiteuren;;te-valideren;A;geverifieerd;
+7930;Kosten - niet aftrekbare btw auto;kosten;WBedAdlNbo;;;bijzonder;;te-valideren;A;geverifieerd;
+7960;Kosten - belasting op eigen middelen;kosten;WBedAdlOvb;;;bijzonder;;te-valideren;A;te-valideren;betekenis van de rekening onduidelijk - overige belastingen
+8900;Vennootschapsbelasting boekjaar;kosten;WBelBgrBgr;;;belastingen;Bv - last Vpb over het resultaat van het boekjaar - bedrag door de gebruiker;te-valideren;A;geverifieerd;
+8910;Vennootschapsbelasting voorgaande boekjaren;kosten;WBelBgrBuv;;;belastingen;Bv - correcties Vpb van eerdere jaren;te-valideren;A;geverifieerd;
+8990;Resultaat tussentijds - consolidatie;memo;NLItn;;;consolidatie;;te-valideren;A;te-valideren;consolidatie-tussenrekening - geen RGS-code (interne code)
+8991;Eliminatie onderlinge verhoudingen (intra-group);memo;NLmu;;;consolidatie;Bij geconsolideerde cijfers;te-valideren;A;te-valideren;eliminatierekening - geen RGS-code (interne code)
+8992;Intercompany - vordering op dochter;actief;BVorVog;;;groep;Elimineren bij consolidatie;te-valideren;A;te-valideren;kortlopende vordering aangenomen (langlopend: BFvaVog)
+8993;Intercompany - schuld aan dochter;passief;BSchSag;;;groep;Elimineren bij consolidatie;te-valideren;A;te-valideren;kortlopende schuld aangenomen (langlopend: BLasSag)
+8994;Intercompany - omzet dochter;opbrengst;WOmzOitOvg;;;groep;Elimineren bij consolidatie;te-valideren;C;geverifieerd;
+8995;Intercompany - inkoop dochter;kosten;WKprKitKit;;;groep;Elimineren bij consolidatie;te-valideren;C;geverifieerd;
+8996;Valutaresultaat op geconsolideerde posten;kosten;WFbeWisWis;;;consolidatie;SCA/EUR;te-valideren;A;te-valideren;valutaresultaat op consolidatie als koersverschil aangenomen
+9200;BTW-kosten niet aftrekbaar - collectief;kosten;WBedAdlNbo;;;bijzonder;;te-valideren;A;geverifieerd;
+9300;Sancties en boetes Belastingdienst;kosten;WBedAdlBev;;;bijzonder;Niet-verhaalbare boetes;te-valideren;A;geverifieerd;
+9400;Rente - verplichtingen aan deelnemers;kosten;WFbeRlsRdi;;;verplichtingen;Eigen kapitaal;te-valideren;A;te-valideren;rente aan deelnemers - binnenland aangenomen
+9401;Resultaat deelneming;kosten;WRedAir;;;deelneming;Resultaat op basis van jaarrekening deelnemer;te-valideren;A;te-valideren;kostenrekening voor een resultaat dat ook positief kan zijn
+9402;Waardeverandering deelneming;kosten;WWfaBwv;;;deelneming;Goodwill impairment test;te-valideren;A;te-valideren;waardeverandering deelneming - groep waardeveranderingen financiele vaste activa
+9600;Winst op verkoop dochtermaatschappij;opbrengst;WFbe;;;deelneming;;te-valideren;A;te-valideren;verkoopwinst deelneming heeft geen eigen code - groep financiele baten en lasten
+9700;Liquidatie- en opheffingswinst;opbrengst;WOvbOvoOvo;;;bijzonder;;te-valideren;C;te-valideren;liquidatiewinst als overige opbrengsten aangenomen
+9800;Kosten eigen aandeelinkopen;kosten;WBedAlkOal;;;eigen vermogen;;te-valideren;C;te-valideren;kosten inkoop eigen aandelen - algemene kosten
+9900;Slotafschrijving/vennootschapsfusie;kosten;WBedAlkOal;;;bijzonder;Waardedefinitief fusie;te-valideren;A;te-valideren;betekenis van de rekening onduidelijk - algemene kosten

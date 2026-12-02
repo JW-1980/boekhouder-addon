@@ -1,0 +1,38 @@
+﻿model;code;ouder;volgorde;naam;kant;toewijsbaar;saldo_andere_kant;kasstroom;herkomst;status
+D;D.A;;10;Vaste activa;actief;nee;nvt;geen;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken) en BMJ art. 5 lid 1;te-valideren
+D;D.A.I;D.A;11;Immateriële vaste activa;actief;ja;binnen_post;investering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.A.II;D.A;12;Materiële vaste activa;actief;ja;binnen_post;investering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.A.III;D.A;13;Financiële vaste activa;actief;ja;binnen_post;investering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.B;;20;Vlottende activa;actief;nee;nvt;geen;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken) en BMJ art. 5 lid 1;te-valideren
+D;D.B.I;D.B;21;Voorraden;actief;ja;tegenpost;operationeel;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.B.II;D.B;22;Vorderingen;actief;ja;tegenpost;operationeel;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken) (inclusief overlopende activa);te-valideren
+D;D.B.III;D.B;23;Effecten;actief;ja;tegenpost;investering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.B.IV;D.B;24;Liquide middelen;actief;ja;tegenpost;liquide;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.P.A;;30;Eigen vermogen;passief;nee;nvt;geen;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken) en BMJ art. 5 lid 1;te-valideren
+D;D.P.A.I;D.P.A;31;Gestort en opgevraagd kapitaal;passief;ja;binnen_post;financiering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.P.A.II;D.P.A;32;Agio;passief;ja;binnen_post;financiering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.P.A.III;D.P.A;33;Herwaarderingsreserve;passief;ja;binnen_post;financiering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.P.A.IV;D.P.A;34;Wettelijke en statutaire reserves;passief;ja;binnen_post;financiering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.P.A.V;D.P.A;35;Overige reserves;passief;ja;binnen_post;financiering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.P.A.VI;D.P.A;36;Onverdeelde winst;passief;ja;binnen_post;financiering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+D;D.P.A.R;D.P.A;37;Resultaat boekjaar;passief;nee;binnen_post;financiering;BMJ art. 11 (resultaat na belastingen als laatste post van het eigen vermogen) en MVP-49 JR-10;te-valideren
+D;D.P.B;;40;Voorzieningen;passief;ja;tegenpost;operationeel;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken) en BMJ art. 5 lid 1;te-valideren
+D;D.P.C;;50;Langlopende schulden;passief;ja;tegenpost;financiering;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken) en BMJ art. 5 lid 1 (nog voor meer dan een jaar);te-valideren
+D;D.P.D;;60;Kortlopende schulden;passief;ja;tegenpost;operationeel;BMJ model D (MVP-49 §5, afbeelding in het onderzoek bekeken) en BMJ art. 5 lid 1 (ten hoogste een jaar, inclusief overlopende passiva);te-valideren
+I;I.BM;;10;Bruto-marge;baat;nee;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken), BW 2:396 lid 4 noemt de post bruto-bedrijfsresultaat;te-valideren
+I;I.BM.OMZ;I.BM;11;Netto-omzet;baat;ja;nvt;geen;BW 2:377 lid 3 onder a en lid 6 (onderdeel van de bruto-marge);te-valideren
+I;I.BM.WIV;I.BM;12;Wijziging in voorraden;baat;ja;nvt;geen;BW 2:377 lid 3 onder b (onderdeel van de bruto-marge);te-valideren
+I;I.BM.OVB;I.BM;13;Overige bedrijfsopbrengsten;baat;ja;nvt;geen;BW 2:377 lid 3 onder d (onderdeel van de bruto-marge);te-valideren
+I;I.BM.KPR;I.BM;14;Kosten van grond- en hulpstoffen en overige externe kosten;last;ja;nvt;geen;BW 2:377 lid 3 onder g (onderdeel van de bruto-marge);te-valideren
+I;I.LON;;20;Lonen en salarissen;last;ja;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.SOC;;21;Sociale lasten;last;ja;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.AFS;;22;Afschrijvingen op immateriële en materiële vaste activa;last;ja;nvt;afschrijving;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.WVA;;23;Overige waardeveranderingen van immateriële en materiële vaste activa;last;ja;nvt;afschrijving;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.BWV;;24;Bijzondere waardevermindering van vlottende activa;last;ja;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.OBK;;25;Overige bedrijfskosten;last;ja;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.OVE;;30;Opbrengst van vorderingen die tot de vaste activa behoren en van effecten;baat;ja;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.RBA;;31;Andere rentebaten en soortgelijke opbrengsten;baat;ja;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.WVF;;32;Waardeveranderingen van vorderingen die tot de vaste activa behoren en van effecten;last;ja;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.RLA;;33;Rentelasten en soortgelijke kosten;last;ja;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.BEL;;40;Belastingen;last;ja;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren
+I;I.DLN;;41;Aandeel in winst of verlies van ondernemingen waarin wordt deelgenomen;baat;ja;nvt;geen;BMJ model I (MVP-49 §5, afbeelding in het onderzoek bekeken);te-valideren

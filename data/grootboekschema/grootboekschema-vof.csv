@@ -1,0 +1,14 @@
+﻿nummer;naam;type;rgs_code;standaard_btw_inkoop;standaard_btw_verkoop;toelichting;status_btw_koppeling;btw_klasse;status_rgs;toelichting_rgs
+3100;Kapitaal vennoot 2;passief;BEivKa2Ond;;;Vof - ondernemingsvermogen firmant 2 (RGS 3.8);te-valideren;A;geverifieerd;
+3110;Privé-opnamen vennoot 2;passief;BEivKa2Pro;;;Vof - privé-opnamen firmant 2 (RGS 3.8);te-valideren;A;geverifieerd;
+3120;Privé-stortingen vennoot 2;passief;BEivKa2Prs;;;Vof - privé-stortingen firmant 2 (RGS 3.8);te-valideren;A;geverifieerd;
+3200;Kapitaal vennoot 3;passief;BEivKa3Ond;;;Vof - ondernemingsvermogen firmant 3 (RGS 3.8);te-valideren;A;geverifieerd;
+3210;Privé-opnamen vennoot 3;passief;BEivKa3Pro;;;Vof - privé-opnamen firmant 3 (RGS 3.8);te-valideren;A;geverifieerd;
+3220;Privé-stortingen vennoot 3;passief;BEivKa3Prs;;;Vof - privé-stortingen firmant 3 (RGS 3.8);te-valideren;A;geverifieerd;
+3300;Kapitaal vennoot 4;passief;BEivKa4Ond;;;Vof - ondernemingsvermogen firmant 4 (RGS 3.8);te-valideren;A;geverifieerd;
+3310;Privé-opnamen vennoot 4;passief;BEivKa4Pro;;;Vof - privé-opnamen firmant 4 (RGS 3.8);te-valideren;A;geverifieerd;
+3320;Privé-stortingen vennoot 4;passief;BEivKa4Prs;;;Vof - privé-stortingen firmant 4 (RGS 3.8);te-valideren;A;geverifieerd;
+3400;Kapitaal vennoot 5;passief;BEivKa5Ond;;;Vof - ondernemingsvermogen firmant 5 (RGS 3.8);te-valideren;A;geverifieerd;
+3410;Privé-opnamen vennoot 5;passief;BEivKa5Pro;;;Vof - privé-opnamen firmant 5 (RGS 3.8);te-valideren;A;geverifieerd;
+3420;Privé-stortingen vennoot 5;passief;BEivKa5Prs;;;Vof - privé-stortingen firmant 5 (RGS 3.8);te-valideren;A;geverifieerd;
+3500;Te verdelen resultaat;passief;BEivOreRvh;;;Vof - verzamelrekening voor het resultaat van het boekjaar. De jaarafsluiting van een vof boekt hierop (niet op een rekening van een vennoot) en de resultaatverdeling boekt het saldo naar de kapitaalrekeningen volgens de winstsleutel (besluit R4-4 - gebruik als instelling R4-4b);te-valideren;A;te-valideren;Omschrijving Resultaat van het boekjaar dekt de rekening - of de code voor een personenvennootschap bedoeld is is niet in de bron vastgesteld (RGS 3.7 rij 2269 vult zowel de selectiekolom EZ/VOF als de vervalkolom BV - F2173)

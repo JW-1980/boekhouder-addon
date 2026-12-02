@@ -1,0 +1,1938 @@
+{
+  "versie": 14,
+  "datum": "2026-11-29",
+  "bron": "docs/APPGEBRUIK-STATISTIEK-FO.md §4 en §14 (besluit STAT-7, keuzes STAT-7-A t/m STAT-7-K, DG-B49 en STAT-8 en DG-B65 in docs/BESLUITEN.md)",
+  "toelichting": "De enige bron van de allowlist van de app-gebruiksstatistiek. Rust (crates/boekhoud-koppeling/src/appgebruik_catalogus.rs), TypeScript (packages/contracts/src/appgebruikCatalogus.generated.ts) en PHP (server/backend/config/appgebruik.php) worden hieruit gegenereerd met `node tools/appgebruik/genereer.mjs`. Uitbreiden vraagt een besluit van de operator (STAT-7-K); schrappen mag altijd. De AI-functies staan niet in dit bestand: de generator neemt ze over uit ai/functies.json (besluit DG-B49, 08-11-2026), met de code in kleine letters als sleutel en de naam als omschrijving, behalve de codes in bewust_niet_opgenomen_ai_functies. De omschrijvingen zijn TE VALIDEREN.",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "architecturen": [
+    "x64",
+    "x86",
+    "arm64"
+  ],
+  "gebeurtenissen": [
+    {
+      "id": "app_actief",
+      "omschrijving": "De app was die dag in gebruik (met versie, platform en architectuur)"
+    },
+    {
+      "id": "scherm_geopend",
+      "omschrijving": "Een scherm is die dag ten minste één keer geopend"
+    },
+    {
+      "id": "functie_gebruikt",
+      "omschrijving": "Een vaste handeling is die dag ten minste één keer geslaagd"
+    },
+    {
+      "id": "ai_functie_gebruikt",
+      "omschrijving": "Een AI-functie is die dag ten minste één keer gestart"
+    },
+    {
+      "id": "scherm_verblijf",
+      "omschrijving": "De totale tijd op een scherm was die dag in deze tijdklasse (geen exacte duur)"
+    },
+    {
+      "id": "ui_actie",
+      "omschrijving": "Een bediening in de app (zoals Tiles of Widgets aanpassen) is die dag ten minste één keer gebruikt"
+    }
+  ],
+  "schermen": [
+    {
+      "sleutel": "dashboard",
+      "route": "dashboard",
+      "omschrijving": "Dashboard"
+    },
+    {
+      "sleutel": "meldingen",
+      "route": "meldingen",
+      "omschrijving": "Meldingen"
+    },
+    {
+      "sleutel": "boekhouding_journaal",
+      "route": "boekhouding/journaal",
+      "omschrijving": "Boekhouding: journaal"
+    },
+    {
+      "sleutel": "boekhouding_boeken",
+      "route": "boekhouding/boeken",
+      "omschrijving": "Boekhouding: boeken (memoriaal)"
+    },
+    {
+      "sleutel": "boekhouding_openingsbalans",
+      "route": "boekhouding/openingsbalans",
+      "omschrijving": "Boekhouding: openingsbalans"
+    },
+    {
+      "sleutel": "boekhouding_kas",
+      "route": "boekhouding/kas",
+      "omschrijving": "Boekhouding: kas"
+    },
+    {
+      "sleutel": "boekhouding_perioden",
+      "route": "boekhouding/perioden",
+      "omschrijving": "Boekhouding: perioden"
+    },
+    {
+      "sleutel": "boekhouding_rekeningschema",
+      "route": "boekhouding/rekeningschema",
+      "omschrijving": "Boekhouding: rekeningschema"
+    },
+    {
+      "sleutel": "boekhouding_vaste_activa",
+      "route": "boekhouding/vaste-activa",
+      "omschrijving": "Boekhouding: vaste activa"
+    },
+    {
+      "sleutel": "boekhouding_beleggingen",
+      "route": "boekhouding/beleggingen",
+      "omschrijving": "Boekhouding: beleggingen"
+    },
+    {
+      "sleutel": "boekhouding_dividend",
+      "route": "boekhouding/dividend",
+      "omschrijving": "Boekhouding: dividend"
+    },
+    {
+      "sleutel": "boekhouding_uren",
+      "route": "boekhouding/uren",
+      "omschrijving": "Boekhouding: uren"
+    },
+    {
+      "sleutel": "rapportage_proefbalans",
+      "route": "rapportage/proefbalans",
+      "omschrijving": "Rapportage: proefbalans"
+    },
+    {
+      "sleutel": "rapportage_kapitaalverloop",
+      "route": "rapportage/kapitaalverloop",
+      "omschrijving": "Rapportage: kapitaalverloop"
+    },
+    {
+      "sleutel": "rapportage_fiscale_winst",
+      "route": "rapportage/fiscale-winst",
+      "omschrijving": "Rapportage: fiscale winst"
+    },
+    {
+      "sleutel": "rapportage_jaarrekening",
+      "route": "rapportage/jaarrekening",
+      "omschrijving": "Rapportage: jaarrekening"
+    },
+    {
+      "sleutel": "rapportage_jaarrekening_afdruk",
+      "route": "rapportage/jaarrekening-afdruk",
+      "omschrijving": "Rapportage: afdruk van de jaarrekening"
+    },
+    {
+      "sleutel": "rapportage_balans",
+      "route": "rapportage/balans",
+      "omschrijving": "Rapportage: balans"
+    },
+    {
+      "sleutel": "rapportage_winst_en_verlies",
+      "route": "rapportage/winst-en-verlies",
+      "omschrijving": "Rapportage: winst-en-verliesrekening"
+    },
+    {
+      "sleutel": "rapportage_afdruk",
+      "route": "rapportage/afdruk",
+      "omschrijving": "Rapportage: afdruk van een rapport"
+    },
+    {
+      "sleutel": "bank_rekeningen",
+      "route": "bank/rekeningen",
+      "omschrijving": "Bank: rekeningen"
+    },
+    {
+      "sleutel": "bank_mutaties",
+      "route": "bank/mutaties",
+      "omschrijving": "Bank: mutaties"
+    },
+    {
+      "sleutel": "bank_importeren",
+      "route": "bank/importeren",
+      "omschrijving": "Bank: bankbestand importeren"
+    },
+    {
+      "sleutel": "belasting_btw_aangifte",
+      "route": "belasting/btw-aangifte",
+      "omschrijving": "Belasting: btw-aangifte"
+    },
+    {
+      "sleutel": "belasting_box3",
+      "route": "belasting/box3",
+      "omschrijving": "Belasting: box 3"
+    },
+    {
+      "sleutel": "belasting_ib_aangifte",
+      "route": "belasting/ib-aangifte",
+      "omschrijving": "Belasting: aangifte inkomstenbelasting"
+    },
+    {
+      "sleutel": "belasting_btw_overzicht",
+      "route": "belasting/btw-overzicht",
+      "omschrijving": "Belasting: btw-overzicht"
+    },
+    {
+      "sleutel": "belasting_btw_suppletie",
+      "route": "belasting/btw-suppletie",
+      "omschrijving": "Belasting: btw-suppletie"
+    },
+    {
+      "sleutel": "verkoop_relaties",
+      "route": "verkoop/relaties",
+      "omschrijving": "Verkoop: relaties"
+    },
+    {
+      "sleutel": "verkoop_facturen",
+      "route": "verkoop/facturen",
+      "omschrijving": "Verkoop: facturen"
+    },
+    {
+      "sleutel": "verkoop_offertes",
+      "route": "verkoop/offertes",
+      "omschrijving": "Verkoop: offertes"
+    },
+    {
+      "sleutel": "verkoop_offerte_afdruk",
+      "route": "verkoop/offerte-afdruk",
+      "omschrijving": "Verkoop: afdruk van een offerte"
+    },
+    {
+      "sleutel": "verkoop_debiteuren",
+      "route": "verkoop/debiteuren",
+      "omschrijving": "Verkoop: debiteuren"
+    },
+    {
+      "sleutel": "verkoop_sjablonen",
+      "route": "verkoop/sjablonen",
+      "omschrijving": "Verkoop: sjablonen"
+    },
+    {
+      "sleutel": "verkoop_binnengekomen",
+      "route": "verkoop/binnengekomen",
+      "omschrijving": "Verkoop: binnengekomen bestellingen"
+    },
+    {
+      "sleutel": "verkoop_afdruk",
+      "route": "verkoop/afdruk",
+      "omschrijving": "Verkoop: afdruk van een factuur"
+    },
+    {
+      "sleutel": "inkoop_facturen",
+      "route": "inkoop/facturen",
+      "omschrijving": "Inkoop: facturen"
+    },
+    {
+      "sleutel": "inkoop_crediteuren",
+      "route": "inkoop/crediteuren",
+      "omschrijving": "Inkoop: crediteuren"
+    },
+    {
+      "sleutel": "inkoop_scans",
+      "route": "inkoop/scans",
+      "omschrijving": "Inkoop: scans"
+    },
+    {
+      "sleutel": "instellingen_ai",
+      "route": "instellingen/ai",
+      "omschrijving": "Instellingen: AI"
+    },
+    {
+      "sleutel": "instellingen_administratie",
+      "route": "instellingen/administratie",
+      "omschrijving": "Instellingen: administratie"
+    },
+    {
+      "sleutel": "instellingen_auditlog",
+      "route": "instellingen/auditlog",
+      "omschrijving": "Instellingen: auditlog"
+    },
+    {
+      "sleutel": "gegevens_importeren",
+      "route": "gegevens/importeren",
+      "omschrijving": "Gegevens: importeren"
+    },
+    {
+      "sleutel": "instellingen_vennoten",
+      "route": "instellingen/vennoten",
+      "omschrijving": "Instellingen: vennoten"
+    },
+    {
+      "sleutel": "instellingen_koppelingen",
+      "route": "instellingen/koppelingen",
+      "omschrijving": "Instellingen: koppelingen"
+    },
+    {
+      "sleutel": "instellingen_verkoopkanalen",
+      "route": "instellingen/verkoopkanalen",
+      "omschrijving": "Instellingen: verkoopkanalen"
+    },
+    {
+      "sleutel": "instellingen_aandeelhouders",
+      "route": "instellingen/aandeelhouders",
+      "omschrijving": "Instellingen: aandeelhouders"
+    },
+    {
+      "sleutel": "instellingen_backup",
+      "route": "instellingen/backup",
+      "omschrijving": "Instellingen: back-up"
+    },
+    {
+      "sleutel": "instellingen_synchronisatie",
+      "route": "instellingen/synchronisatie",
+      "omschrijving": "Instellingen: synchronisatie"
+    },
+    {
+      "sleutel": "instellingen_herstelgegevens",
+      "route": "instellingen/herstelgegevens",
+      "omschrijving": "Instellingen: herstelgegevens"
+    },
+    {
+      "sleutel": "instellingen_telefoon",
+      "route": "instellingen/telefoon",
+      "omschrijving": "Instellingen: telefoon"
+    },
+    {
+      "sleutel": "instellingen_beveiliging",
+      "route": "instellingen/beveiliging",
+      "omschrijving": "Instellingen: beveiliging"
+    },
+    {
+      "sleutel": "instellingen_bevestigingen",
+      "route": "instellingen/bevestigingen",
+      "omschrijving": "Instellingen: bevestigingen"
+    },
+    {
+      "sleutel": "instellingen_cloudaccount",
+      "route": "instellingen/cloudaccount",
+      "omschrijving": "Instellingen: cloudaccount"
+    },
+    {
+      "sleutel": "instellingen_externe_toegang",
+      "route": "instellingen/externe-toegang",
+      "omschrijving": "Instellingen: externe toegang"
+    },
+    {
+      "sleutel": "instellingen_over",
+      "route": "instellingen/over",
+      "omschrijving": "Instellingen: over de app"
+    },
+    {
+      "sleutel": "account",
+      "route": "account",
+      "omschrijving": "Account"
+    },
+    {
+      "sleutel": "instellingen_meldingsinstellingen",
+      "route": "instellingen/meldingsinstellingen",
+      "omschrijving": "Instellingen: meldingen"
+    },
+    {
+      "sleutel": "instellingen_meldingsbeleid",
+      "route": "instellingen/meldingsbeleid",
+      "omschrijving": "Instellingen: meldingsbeleid"
+    },
+    {
+      "sleutel": "instellingen_overstappen",
+      "route": "instellingen/overstappen",
+      "omschrijving": "Instellingen: overstappen"
+    },
+    {
+      "sleutel": "instellingen_praktijkmodus",
+      "route": "instellingen/praktijkmodus",
+      "omschrijving": "Instellingen: werkomgevingsmodus"
+    },
+    {
+      "sleutel": "praktijk_dashboard",
+      "route": "praktijk/dashboard",
+      "omschrijving": "Werkomgeving: dashboard"
+    },
+    {
+      "sleutel": "praktijk_klanten",
+      "route": "praktijk/klanten",
+      "omschrijving": "Werkomgeving: klanten en dossiers"
+    },
+    {
+      "sleutel": "praktijk_werk",
+      "route": "praktijk/werk",
+      "omschrijving": "Werkomgeving: werkvoorraad en agenda"
+    },
+    {
+      "sleutel": "praktijk_ai_hulp",
+      "route": "praktijk/ai-hulp",
+      "omschrijving": "Werkomgeving: AI-hulp"
+    },
+    {
+      "sleutel": "praktijk_brief_en_memo",
+      "route": "praktijk/brief-en-memo",
+      "omschrijving": "Werkomgeving: brief en memo"
+    },
+    {
+      "sleutel": "samenwerking_voorstellen",
+      "route": "samenwerking/voorstellen",
+      "omschrijving": "Samenwerking: voorstellen"
+    },
+    {
+      "sleutel": "samenwerking_vragen",
+      "route": "samenwerking/vragen",
+      "omschrijving": "Samenwerking: vragen"
+    },
+    {
+      "sleutel": "gemeenschap_berichten",
+      "route": "gemeenschap/berichten",
+      "omschrijving": "Hub: berichten"
+    },
+    {
+      "sleutel": "gemeenschap_ruimtes",
+      "route": "gemeenschap/ruimtes",
+      "omschrijving": "Hub: ruimtes"
+    },
+    {
+      "sleutel": "gemeenschap_geblokkeerd",
+      "route": "gemeenschap/geblokkeerd",
+      "omschrijving": "Hub: geblokkeerd"
+    },
+    {
+      "sleutel": "gemeenschap_beheer",
+      "route": "gemeenschap/beheer",
+      "omschrijving": "Hub: beheer"
+    },
+    {
+      "sleutel": "gemeenschap_assistent",
+      "route": "gemeenschap/assistent",
+      "omschrijving": "Hub: boekhoudassistent"
+    },
+    {
+      "sleutel": "gemeenschap_wachtwoord_vergeten",
+      "route": "gemeenschap/wachtwoord-vergeten",
+      "omschrijving": "Hub: wachtwoord vergeten"
+    },
+    {
+      "sleutel": "gemeenschap_wachtwoord_herstellen",
+      "route": "gemeenschap/wachtwoord-herstellen",
+      "omschrijving": "Hub: wachtwoord herstellen"
+    },
+    {
+      "sleutel": "gemeenschap_privacy",
+      "route": "gemeenschap/privacy",
+      "omschrijving": "Hub: privacy"
+    },
+    {
+      "sleutel": "gemeenschap_gids",
+      "route": "gemeenschap/gids",
+      "omschrijving": "Hub: gids"
+    },
+    {
+      "sleutel": "gemeenschap_experthulp",
+      "route": "gemeenschap/experthulp",
+      "omschrijving": "Hub: experthulp"
+    },
+    {
+      "sleutel": "gemeenschap_organisatie",
+      "route": "gemeenschap/organisatie",
+      "omschrijving": "Hub: organisatie"
+    },
+    {
+      "sleutel": "cloud_inloggen",
+      "route": "cloud/inloggen",
+      "omschrijving": "Cloud: inloggen"
+    },
+    {
+      "sleutel": "cloud_administraties",
+      "route": "cloud/administraties",
+      "omschrijving": "Cloud: administraties"
+    },
+    {
+      "sleutel": "cloud_administratie",
+      "route": "cloud/administratie",
+      "omschrijving": "Cloud: administratie"
+    },
+    {
+      "sleutel": "administratie_nieuw",
+      "route": "administratie/nieuw",
+      "omschrijving": "Nieuwe administratie"
+    },
+    {
+      "sleutel": "salaris_medewerkers",
+      "route": "salaris/medewerkers",
+      "omschrijving": "Salaris: medewerkers (alleen het openen van het scherm, geen gegevens; besluit DG-B45)"
+    },
+    {
+      "sleutel": "praktijk_klant",
+      "route": "praktijk/klant",
+      "omschrijving": "Werkomgeving: klantwerkruimte"
+    },
+    {
+      "sleutel": "instellingen_btw_codes",
+      "route": "instellingen/btw-codes",
+      "omschrijving": "Instellingen: btw-codes"
+    },
+    {
+      "sleutel": "boekhouding_vastleggen",
+      "route": "boekhouding/vastleggen",
+      "omschrijving": "Boekhouding: iets anders vastleggen"
+    },
+    {
+      "sleutel": "hulp_begrippen",
+      "route": "hulp/begrippen",
+      "omschrijving": "Hulp: begrippen"
+    },
+    {
+      "sleutel": "instellingen_ai_geschiedenis",
+      "route": "instellingen/ai-geschiedenis",
+      "omschrijving": "Instellingen: AI-geschiedenis"
+    },
+    {
+      "sleutel": "instellingen_rollen",
+      "route": "instellingen/rollen",
+      "omschrijving": "Instellingen: rollen"
+    },
+    {
+      "sleutel": "instellingen_wtta",
+      "route": "instellingen/wtta",
+      "omschrijving": "Instellingen: Wtta"
+    },
+    {
+      "sleutel": "instellingen_ai_clients",
+      "route": "instellingen/ai-clients",
+      "omschrijving": "Instellingen: AI-clients (MCP)"
+    },
+    {
+      "sleutel": "instellingen_aangiftemiddelen",
+      "route": "instellingen/aangiftemiddelen",
+      "omschrijving": "Instellingen: aangiftemiddelen"
+    },
+    {
+      "sleutel": "bank_ai_werkvoorraad",
+      "route": "bank/ai-werkvoorraad",
+      "omschrijving": "Bank: AI-werkvoorraad"
+    },
+    {
+      "sleutel": "verkoop_crm",
+      "route": "verkoop/crm",
+      "omschrijving": "Verkoop: CRM"
+    },
+    {
+      "sleutel": "verkoop_abonnementen",
+      "route": "verkoop/abonnementen",
+      "omschrijving": "Verkoop: abonnementen"
+    },
+    {
+      "sleutel": "cloud_dossier",
+      "route": "cloud/dossier",
+      "omschrijving": "Cloud: digitaal dossier"
+    },
+    {
+      "sleutel": "cloud_dossiers",
+      "route": "cloud/dossiers",
+      "omschrijving": "Cloud: digitale dossiers"
+    },
+    {
+      "sleutel": "belasting_erven_schenken",
+      "route": "belasting/erven-schenken",
+      "omschrijving": "Belasting: erven en schenken"
+    },
+    {
+      "sleutel": "belasting_partnerverdeling",
+      "route": "belasting/partnerverdeling",
+      "omschrijving": "Belasting: partnerverdeling"
+    },
+    {
+      "sleutel": "belasting_toeslagen",
+      "route": "belasting/toeslagen",
+      "omschrijving": "Belasting: toeslagen"
+    },
+    {
+      "sleutel": "boekhouding_projecten",
+      "route": "boekhouding/projecten",
+      "omschrijving": "Boekhouding: projecten"
+    },
+    {
+      "sleutel": "inkoop_declaraties",
+      "route": "inkoop/declaraties",
+      "omschrijving": "Inkoop: declaraties"
+    },
+    {
+      "sleutel": "inkoop_inkooporders",
+      "route": "inkoop/inkooporders",
+      "omschrijving": "Inkoop: inkooporders"
+    },
+    {
+      "sleutel": "inkoop_voorraad",
+      "route": "inkoop/voorraad",
+      "omschrijving": "Inkoop: voorraad"
+    },
+    {
+      "sleutel": "instellingen_verkoop",
+      "route": "instellingen/verkoop",
+      "omschrijving": "Instellingen: verkoop"
+    },
+    {
+      "sleutel": "rapportage_liquiditeit",
+      "route": "rapportage/liquiditeit",
+      "omschrijving": "Rapportage: liquiditeit"
+    },
+    {
+      "sleutel": "salaris_loonaangifte",
+      "route": "salaris/loonaangifte",
+      "omschrijving": "Salaris: loonaangifte"
+    },
+    {
+      "sleutel": "salaris_loonstroken",
+      "route": "salaris/loonstroken",
+      "omschrijving": "Salaris: loonstroken"
+    },
+    {
+      "sleutel": "salaris_verloning",
+      "route": "salaris/verloning",
+      "omschrijving": "Salaris: verloning"
+    },
+    {
+      "sleutel": "belasting_indienen",
+      "route": "belasting/indienen",
+      "omschrijving": "Belasting: indienen"
+    },
+    {
+      "sleutel": "instellingen_ai_autopilot",
+      "route": "instellingen/ai-autopilot",
+      "omschrijving": "Instellingen: AI-autopilot"
+    },
+    {
+      "sleutel": "rapportage_rapporten",
+      "route": "rapportage/rapporten",
+      "omschrijving": "Rapportage: rapporten"
+    },
+    {
+      "sleutel": "rapportage_vpb_voorbereiding",
+      "route": "rapportage/vpb-voorbereiding",
+      "omschrijving": "Rapportage: Vpb-voorbereiding"
+    },
+    {
+      "sleutel": "rapportage_wkr",
+      "route": "rapportage/wkr",
+      "omschrijving": "Rapportage: werkkostenregeling"
+    },
+    {
+      "sleutel": "salaris_onboarding",
+      "route": "salaris/onboarding",
+      "omschrijving": "Salaris: onboarding"
+    },
+    {
+      "sleutel": "salaris_verlof",
+      "route": "salaris/verlof",
+      "omschrijving": "Salaris: verlof"
+    },
+    {
+      "sleutel": "verkoop_contracten",
+      "route": "verkoop/contracten",
+      "omschrijving": "Verkoop: contracten"
+    },
+    {
+      "sleutel": "verkoop_kassa",
+      "route": "verkoop/kassa",
+      "omschrijving": "Verkoop: kassa"
+    },
+    {
+      "sleutel": "verkoop_peppol",
+      "route": "verkoop/peppol",
+      "omschrijving": "Verkoop: Peppol"
+    },
+    {
+      "sleutel": "verkoop_valuta",
+      "route": "verkoop/valuta",
+      "omschrijving": "Verkoop: valuta"
+    },
+    {
+      "sleutel": "rapportage_budget",
+      "route": "rapportage/budget",
+      "omschrijving": "Rapportage: budget"
+    },
+    {
+      "sleutel": "rapportage_kostenplaatsen",
+      "route": "rapportage/kostenplaatsen",
+      "omschrijving": "Rapportage: kostenplaatsen"
+    },
+    {
+      "sleutel": "rapportage_consolidatie",
+      "route": "rapportage/consolidatie",
+      "omschrijving": "Rapportage: consolidatie"
+    },
+    {
+      "sleutel": "rapportage_kostprijs",
+      "route": "rapportage/kostprijs",
+      "omschrijving": "Rapportage: kostprijs"
+    },
+    {
+      "sleutel": "bank_betaalrun",
+      "route": "bank/betaalrun",
+      "omschrijving": "Bank: betaalrun"
+    },
+    {
+      "sleutel": "bank_incasso",
+      "route": "bank/incasso",
+      "omschrijving": "Bank: incasso"
+    },
+    {
+      "sleutel": "inkoop_margegoederen",
+      "route": "inkoop/margegoederen",
+      "omschrijving": "Inkoop: margegoederen"
+    },
+    {
+      "sleutel": "inkoop_invoer",
+      "route": "inkoop/invoer",
+      "omschrijving": "Inkoop: invoer"
+    },
+    {
+      "sleutel": "instellingen_ai_geplande_taken",
+      "route": "instellingen/ai-geplande-taken",
+      "omschrijving": "Instellingen: ai geplande taken"
+    },
+    {
+      "sleutel": "instellingen_ai_geheugen",
+      "route": "instellingen/ai-geheugen",
+      "omschrijving": "Instellingen: ai geheugen"
+    },
+    {
+      "sleutel": "salaris_instellingen",
+      "route": "salaris/instellingen",
+      "omschrijving": "Salaris: instellingen"
+    },
+    {
+      "sleutel": "salaris_afdracht",
+      "route": "salaris/afdracht",
+      "omschrijving": "Salaris: afdracht"
+    },
+    {
+      "sleutel": "instellingen_boekhoudbot",
+      "route": "instellingen/boekhoudbot",
+      "omschrijving": "Instellingen: boekhoudbot"
+    },
+    {
+      "sleutel": "holding_agenda",
+      "route": "holding/agenda",
+      "omschrijving": "Holding: agenda"
+    },
+    {
+      "sleutel": "holding_spiegeltest",
+      "route": "holding/spiegeltest",
+      "omschrijving": "Holding: spiegeltest"
+    },
+    {
+      "sleutel": "holding_managementfee",
+      "route": "holding/managementfee",
+      "omschrijving": "Holding: managementfee"
+    },
+    {
+      "sleutel": "rapportage_deelnemingen",
+      "route": "rapportage/deelnemingen",
+      "omschrijving": "Rapportage: deelnemingen"
+    },
+    {
+      "sleutel": "verkoop_verhuur",
+      "route": "verkoop/verhuur",
+      "omschrijving": "Verkoop: verhuur"
+    },
+    {
+      "sleutel": "inkoop_orders_goedkeuren",
+      "route": "inkoop/orders/goedkeuren",
+      "omschrijving": "Inkoop: goedkeuring van inkooporders"
+    },
+    {
+      "sleutel": "instellingen_alle_onderdelen",
+      "route": "instellingen/alle-onderdelen",
+      "omschrijving": "Instellingen: alle onderdelen"
+    },
+    {
+      "sleutel": "assistent",
+      "route": "assistent",
+      "omschrijving": "Assistent (het scherm)"
+    },
+    {
+      "sleutel": "binnenkomend",
+      "route": "binnenkomend",
+      "omschrijving": "Binnenkomend werk"
+    },
+    {
+      "sleutel": "praktijk_bulkoverzichten",
+      "route": "praktijk/bulkoverzichten",
+      "omschrijving": "Werkomgeving: bulkoverzichten over alle klanten"
+    },
+    {
+      "sleutel": "rapportage_export",
+      "route": "rapportage/export",
+      "omschrijving": "Rapportage: exportcentrum"
+    },
+    {
+      "sleutel": "verkoop_betalingsregelingen",
+      "route": "verkoop/betalingsregelingen",
+      "omschrijving": "Verkoop: betalingsregelingen"
+    },
+    {
+      "sleutel": "verkoop_werkbonnen",
+      "route": "verkoop/werkbonnen",
+      "omschrijving": "Verkoop: werkbonnen"
+    }
+  ],
+  "bewust_niet_opgenomen_routes": [
+    {
+      "route": "onbekend",
+      "reden": "Geen scherm: een adres dat de app niet kent."
+    },
+    {
+      "route": "dossier/portaal",
+      "reden": "Klantportaal van het digitaal dossier zonder account en zonder app-context; geen scherm van de app. Niet tellen is de behoudende keuze (dataminimalisatie)."
+    },
+    {
+      "route": "desktop-aanmelden",
+      "reden": "Geen scherm van de app: de webpagina waarop de systeembrowser de aanmelding van de desktop bij de cloud-API afrondt (CLOUDLOGIN-A, BESLUITEN §399); niet tellen is de behoudende keuze (dataminimalisatie)."
+    },
+    {
+      "route": "huishoudboekje",
+      "reden": "Het huishoudboekje is de privésfeer van de gebruiker, niet de onderneming; ook het openen van het scherm wordt niet geteld (dataminimalisatie, AVG art. 5 lid 1 sub c; besluit APPGEBRUIK-ROUTES-2, 15-11-2026)."
+    },
+    {
+      "route": "belasting/partner-koppelen",
+      "reden": "Ruimte in het dagbericht: met dit scherm erbij laat een volle dag appgebruik minder dan 100.000 bytes over voor de rest van het bericht (256 KB). Een eenmalig of zeldzaam scherm met weinig productsignaal valt daarom af (dataminimalisatie; besluit APPGEBRUIK-ROUTES-2, 15-11-2026)."
+    },
+    {
+      "route": "inkoop/uitlener",
+      "reden": "Ruimte in het dagbericht: met dit scherm erbij laat een volle dag appgebruik minder dan 100.000 bytes over voor de rest van het bericht (256 KB). Een eenmalig of zeldzaam scherm met weinig productsignaal valt daarom af (dataminimalisatie; besluit APPGEBRUIK-ROUTES-2, 15-11-2026)."
+    },
+    {
+      "route": "salaris/transitievergoeding",
+      "reden": "Het openen van dit scherm verraadt dat er een ontslag of einde dienstverband speelt; dat is gevoelige informatie over een werknemer. Niet tellen (dataminimalisatie, AVG art. 5 lid 1 sub c; besluit APPGEBRUIK-ROUTES-2, 15-11-2026)."
+    },
+    {
+      "route": "medewerkerportaal",
+      "reden": "Medewerkerportaal zonder cloudaccount en zonder app-context (MP-1); geen scherm van de app. Niet tellen is de behoudende keuze (dataminimalisatie)."
+    },
+    {
+      "route": "salaris/medewerkerportaal",
+      "reden": "Nieuw salarisscherm van het medewerkerportaal (MP-9); niet opgenomen tot een besluit van de operator, zoals STAT-7-K. Niet tellen is de behoudende keuze (dataminimalisatie)."
+    },
+    {
+      "route": "holding/agenda",
+      "reden": "Nieuw scherm na het besluit APPGEBRUIK-ROUTES-4 (25-11-2026), dat alleen de dertig routes van POORT-HERSTEL-1 opnam; opnemen vraagt een besluit van de operator (STAT-7-K). Tot dat besluit wordt het niet geteld, de behoudende keuze (dataminimalisatie)."
+    },
+    {
+      "route": "holding/managementfee",
+      "reden": "Nieuw scherm na het besluit APPGEBRUIK-ROUTES-4 (25-11-2026), dat alleen de dertig routes van POORT-HERSTEL-1 opnam; opnemen vraagt een besluit van de operator (STAT-7-K). Tot dat besluit wordt het niet geteld, de behoudende keuze (dataminimalisatie)."
+    },
+    {
+      "route": "holding/spiegeltest",
+      "reden": "Nieuw scherm na het besluit APPGEBRUIK-ROUTES-4 (25-11-2026), dat alleen de dertig routes van POORT-HERSTEL-1 opnam; opnemen vraagt een besluit van de operator (STAT-7-K). Tot dat besluit wordt het niet geteld, de behoudende keuze (dataminimalisatie)."
+    },
+    {
+      "route": "inkoop/orders/goedkeuren",
+      "reden": "Nieuw scherm na het besluit APPGEBRUIK-ROUTES-4 (25-11-2026), dat alleen de dertig routes van POORT-HERSTEL-1 opnam; opnemen vraagt een besluit van de operator (STAT-7-K). Tot dat besluit wordt het niet geteld, de behoudende keuze (dataminimalisatie)."
+    },
+    {
+      "route": "instellingen/alle-onderdelen",
+      "reden": "Nieuw scherm na het besluit APPGEBRUIK-ROUTES-4 (25-11-2026), dat alleen de dertig routes van POORT-HERSTEL-1 opnam; opnemen vraagt een besluit van de operator (STAT-7-K). Tot dat besluit wordt het niet geteld, de behoudende keuze (dataminimalisatie)."
+    },
+    {
+      "route": "rapportage/deelnemingen",
+      "reden": "Nieuw scherm na het besluit APPGEBRUIK-ROUTES-4 (25-11-2026), dat alleen de dertig routes van POORT-HERSTEL-1 opnam; opnemen vraagt een besluit van de operator (STAT-7-K). Tot dat besluit wordt het niet geteld, de behoudende keuze (dataminimalisatie)."
+    }
+  ],
+  "functies": [
+    {
+      "sleutel": "maak_factuur_definitief",
+      "commando": "maak_factuur_definitief",
+      "gebied": "Verkoop",
+      "omschrijving": "Een factuur definitief maken",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "verzend_offerte",
+      "commando": "verzend_offerte",
+      "gebied": "Verkoop",
+      "omschrijving": "Een offerte als verzonden vastleggen",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "offerte_naar_factuurconcept",
+      "commando": "offerte_naar_factuurconcept",
+      "gebied": "Verkoop",
+      "omschrijving": "Een offerte omzetten naar een factuurconcept",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "maak_relatie",
+      "commando": "maak_relatie",
+      "gebied": "Verkoop",
+      "omschrijving": "Een relatie aanmaken",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "controleer_btw_id_bij_vies",
+      "commando": "controleer_btw_id_bij_vies",
+      "gebied": "Verkoop",
+      "omschrijving": "Een btw-id controleren bij VIES",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "boek_inkoopfactuur",
+      "commando": "boek_inkoopfactuur",
+      "gebied": "Inkoop",
+      "omschrijving": "Een inkoopfactuur boeken",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "scan_inkoop_document",
+      "commando": "scan_inkoop_document",
+      "gebied": "Inkoop",
+      "omschrijving": "Een bon of factuur scannen",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "importeer_bankbestand",
+      "commando": "importeer_bankbestand",
+      "gebied": "Bank en kas",
+      "omschrijving": "Een bankbestand importeren",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "koppel_bankmutatie",
+      "commando": "koppel_bankmutatie",
+      "gebied": "Bank en kas",
+      "omschrijving": "Een bankmutatie koppelen",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "boek_kasmutatie",
+      "commando": "boek_kasmutatie",
+      "gebied": "Bank en kas",
+      "omschrijving": "Een kasmutatie boeken",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "boek_memoriaal_concept",
+      "commando": "boek_memoriaal_concept",
+      "gebied": "Boekhouding",
+      "omschrijving": "Een memoriaalboeking boeken",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "boek_afschrijving",
+      "commando": "boek_afschrijving",
+      "gebied": "Boekhouding",
+      "omschrijving": "Een afschrijving boeken",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "sluit_periode",
+      "commando": "sluit_periode",
+      "gebied": "Boekhouding",
+      "omschrijving": "Een periode afsluiten",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "sluit_boekjaar",
+      "commando": "sluit_boekjaar",
+      "gebied": "Boekhouding",
+      "omschrijving": "Een boekjaar afsluiten",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "leg_btw_aangifte_vast",
+      "commando": "leg_btw_aangifte_vast",
+      "gebied": "Belasting",
+      "omschrijving": "Een btw-aangifte vastleggen",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "exporteer_btw_aangifte",
+      "commando": "exporteer_btw_aangifte",
+      "gebied": "Belasting",
+      "omschrijving": "Een btw-aangifte exporteren",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "exporteer_btw_icp",
+      "commando": "exporteer_btw_icp",
+      "gebied": "Belasting",
+      "omschrijving": "Een opgaaf ICP exporteren",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "leg_btw_suppletie_vast",
+      "commando": "leg_btw_suppletie_vast",
+      "gebied": "Belasting",
+      "omschrijving": "Een btw-suppletie vastleggen",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "maak_backup_nu",
+      "commando": "maak_backup_nu",
+      "gebied": "Gegevens",
+      "omschrijving": "Een back-up maken",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "exporteer_volledig",
+      "commando": "exporteer_volledig",
+      "gebied": "Gegevens",
+      "omschrijving": "Een volledige export maken",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "importeer_import",
+      "commando": "importeer_import",
+      "gebied": "Gegevens",
+      "omschrijving": "Gegevens importeren",
+      "telpunt": "rust"
+    },
+    {
+      "sleutel": "exporteer_balans",
+      "commando": "exporteer_balans",
+      "gebied": "Rapportage",
+      "omschrijving": "De balans exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_resultatenrekening",
+      "commando": "exporteer_resultatenrekening",
+      "gebied": "Rapportage",
+      "omschrijving": "De resultatenrekening exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_journaal",
+      "commando": "exporteer_journaal",
+      "gebied": "Rapportage",
+      "omschrijving": "Het journaal exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_journaal_xlsx",
+      "commando": "exporteer_journaal_xlsx",
+      "gebied": "Rapportage",
+      "omschrijving": "Het journaal als spreadsheet exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_proefbalans",
+      "commando": "exporteer_proefbalans",
+      "gebied": "Rapportage",
+      "omschrijving": "De proefbalans exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_proefbalans_xlsx",
+      "commando": "exporteer_proefbalans_xlsx",
+      "gebied": "Rapportage",
+      "omschrijving": "De proefbalans als spreadsheet exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_kapitaalverloop",
+      "commando": "exporteer_kapitaalverloop",
+      "gebied": "Rapportage",
+      "omschrijving": "Het kapitaalverloop exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_winstoverzicht",
+      "commando": "exporteer_winstoverzicht",
+      "gebied": "Rapportage",
+      "omschrijving": "Het winstoverzicht exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_debiteuren",
+      "commando": "exporteer_debiteuren",
+      "gebied": "Rapportage",
+      "omschrijving": "De debiteurenlijst exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_crediteuren",
+      "commando": "exporteer_crediteuren",
+      "gebied": "Rapportage",
+      "omschrijving": "De crediteurenlijst exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_auditlog",
+      "commando": "exporteer_auditlog",
+      "gebied": "Gegevens",
+      "omschrijving": "Het auditlog exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_xaf",
+      "commando": "exporteer_xaf",
+      "gebied": "Gegevens",
+      "omschrijving": "Een XAF-auditfile exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_btw_xbrl",
+      "commando": "exporteer_btw_xbrl",
+      "gebied": "Belasting",
+      "omschrijving": "De btw-aangifte als XBRL exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_btw_suppletie",
+      "commando": "exporteer_btw_suppletie",
+      "gebied": "Belasting",
+      "omschrijving": "Een btw-suppletie exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "exporteer_aandeelhouders",
+      "commando": "exporteer_aandeelhouders",
+      "gebied": "Gegevens",
+      "omschrijving": "De aandeelhouderslijst exporteren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "boek_bankmutatie",
+      "commando": "boek_bankmutatie",
+      "gebied": "Bank en kas",
+      "omschrijving": "Een bankmutatie boeken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "boek_ontvangst",
+      "commando": "boek_ontvangst",
+      "gebied": "Verkoop",
+      "omschrijving": "Een ontvangst boeken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "boek_openingsbalans",
+      "commando": "boek_openingsbalans",
+      "gebied": "Boekhouding",
+      "omschrijving": "De openingsbalans boeken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "boek_loonjournaalpost",
+      "commando": "boek_loonjournaalpost",
+      "gebied": "Salaris",
+      "omschrijving": "Een loonjournaalpost boeken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "boek_oninbaar",
+      "commando": "boek_oninbaar",
+      "gebied": "Verkoop",
+      "omschrijving": "Een vordering als oninbaar boeken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "boek_btw_suppletie_afrekening",
+      "commando": "boek_btw_suppletie_afrekening",
+      "gebied": "Belasting",
+      "omschrijving": "De afrekening van een btw-suppletie boeken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "boek_winstbestemming",
+      "commando": "boek_winstbestemming",
+      "gebied": "Boekhouding",
+      "omschrijving": "De winstbestemming boeken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "boek_vof_jaarboeking",
+      "commando": "boek_vof_jaarboeking",
+      "gebied": "Boekhouding",
+      "omschrijving": "De jaarboeking van een vof boeken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "leg_btw_nihilaangifte_vast",
+      "commando": "leg_btw_nihilaangifte_vast",
+      "gebied": "Belasting",
+      "omschrijving": "Een nihilaangifte btw vastleggen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "leg_creditnota_vast",
+      "commando": "leg_creditnota_vast",
+      "gebied": "Verkoop",
+      "omschrijving": "Een creditnota vastleggen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "leg_herinnering_vast",
+      "commando": "leg_herinnering_vast",
+      "gebied": "Verkoop",
+      "omschrijving": "Een betalingsherinnering vastleggen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "leg_ib_indiening_vast",
+      "commando": "leg_ib_indiening_vast",
+      "gebied": "Belasting",
+      "omschrijving": "Een indiening van de IB-aangifte vastleggen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "leg_loonaangifte_ingediend_vast",
+      "commando": "leg_loonaangifte_ingediend_vast",
+      "gebied": "Salaris",
+      "omschrijving": "Een ingediende loonaangifte vastleggen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "leg_vies_controle_vast",
+      "commando": "leg_vies_controle_vast",
+      "gebied": "Verkoop",
+      "omschrijving": "Een VIES-controle vastleggen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "leg_voorraadmutatie_vast",
+      "commando": "leg_voorraadmutatie_vast",
+      "gebied": "Bedrijfsvoering",
+      "omschrijving": "Een voorraadmutatie vastleggen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "leg_inkooporder_ontvangst_vast",
+      "commando": "leg_inkooporder_ontvangst_vast",
+      "gebied": "Inkoop",
+      "omschrijving": "De ontvangst van een inkooporder vastleggen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "leg_wtta_controle_vast",
+      "commando": "leg_wtta_controle_vast",
+      "gebied": "Salaris",
+      "omschrijving": "Een Wtta-controle vastleggen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bewaar_factuurconcept",
+      "commando": "bewaar_factuurconcept",
+      "gebied": "Verkoop",
+      "omschrijving": "Een factuurconcept bewaren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bewaar_inkooporder",
+      "commando": "bewaar_inkooporder",
+      "gebied": "Inkoop",
+      "omschrijving": "Een inkooporder bewaren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bewaar_project",
+      "commando": "bewaar_project",
+      "gebied": "Bedrijfsvoering",
+      "omschrijving": "Een project bewaren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bewaar_uren",
+      "commando": "bewaar_uren",
+      "gebied": "Bedrijfsvoering",
+      "omschrijving": "Gewerkte uren bewaren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bewaar_crm_kans",
+      "commando": "bewaar_crm_kans",
+      "gebied": "Verkoop",
+      "omschrijving": "Een kans in het CRM bewaren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bewaar_ib_aangifte",
+      "commando": "bewaar_ib_aangifte",
+      "gebied": "Belasting",
+      "omschrijving": "Een IB-aangifte bewaren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bewaar_declaratie",
+      "commando": "bewaar_declaratie",
+      "gebied": "Inkoop",
+      "omschrijving": "Een declaratie bewaren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bewaar_voorraad_artikel",
+      "commando": "bewaar_voorraad_artikel",
+      "gebied": "Bedrijfsvoering",
+      "omschrijving": "Een voorraadartikel bewaren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bewaar_spaardoel",
+      "commando": "bewaar_spaardoel",
+      "gebied": "Huishouden",
+      "omschrijving": "Een spaardoel bewaren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bewaar_memoriaal_sjabloon",
+      "commando": "bewaar_memoriaal_sjabloon",
+      "gebied": "Boekhouding",
+      "omschrijving": "Een memoriaalsjabloon bewaren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "bereken_verloning",
+      "commando": "bereken_verloning",
+      "gebied": "Salaris",
+      "omschrijving": "Een verloning berekenen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "maak_betaalbestand_nettolonen",
+      "commando": "maak_betaalbestand_nettolonen",
+      "gebied": "Salaris",
+      "omschrijving": "Een betaalbestand voor nettolonen maken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "maak_dossierpakket",
+      "commando": "maak_dossierpakket",
+      "gebied": "Gegevens",
+      "omschrijving": "Een dossierpakket maken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "maak_besluitenpakket",
+      "commando": "maak_besluitenpakket",
+      "gebied": "Gegevens",
+      "omschrijving": "Een besluitenpakket maken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "koppel_bankmutatie_aan_facturen",
+      "commando": "koppel_bankmutatie_aan_facturen",
+      "gebied": "Bank en kas",
+      "omschrijving": "Een bankmutatie aan facturen koppelen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "koppel_aan_factuur",
+      "commando": "koppel_aan_factuur",
+      "gebied": "Bank en kas",
+      "omschrijving": "Een betaling aan een verkoopfactuur koppelen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "koppel_aan_inkoopfactuur",
+      "commando": "koppel_aan_inkoopfactuur",
+      "gebied": "Bank en kas",
+      "omschrijving": "Een betaling aan een inkoopfactuur koppelen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "ontkoppel_bankmutatie",
+      "commando": "ontkoppel_bankmutatie",
+      "gebied": "Bank en kas",
+      "omschrijving": "Een bankmutatie ontkoppelen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "genereer_terugkerende_concepten",
+      "commando": "genereer_terugkerende_concepten",
+      "gebied": "Verkoop",
+      "omschrijving": "Terugkerende facturen als concept genereren",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "sluit_inkooporder",
+      "commando": "sluit_inkooporder",
+      "gebied": "Inkoop",
+      "omschrijving": "Een inkooporder sluiten",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "maak_betaling_ongedaan",
+      "commando": "maak_betaling_ongedaan",
+      "gebied": "Verkoop",
+      "omschrijving": "Een betaling ongedaan maken",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "voeg_inkoop_origineel_toe",
+      "commando": "voeg_inkoop_origineel_toe",
+      "gebied": "Inkoop",
+      "omschrijving": "Het originele document bij een inkoopfactuur voegen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "voeg_migratiebestand_toe",
+      "commando": "voeg_migratiebestand_toe",
+      "gebied": "Gegevens",
+      "omschrijving": "Een bestand aan een overstap toevoegen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "open_binnenkomende_scan",
+      "commando": "open_binnenkomende_scan",
+      "gebied": "Inkoop",
+      "omschrijving": "Een binnengekomen scan openen",
+      "telpunt": "web"
+    },
+    {
+      "sleutel": "maak_fictief_loon",
+      "commando": "maak_fictief_loon",
+      "gebied": "Salaris",
+      "omschrijving": "Een fictief loon vastleggen",
+      "telpunt": "web"
+    }
+  ],
+  "bewust_niet_opgenomen_ai_functies": [
+    {
+      "code": "A232",
+      "reden": "Toegevoegd zonder besluit van de operator over het tellen (STAT-7-K). Niet tellen is de behoudende keuze (dataminimalisatie); schrappen mag altijd."
+    },
+    {
+      "code": "A233",
+      "reden": "Toegevoegd zonder besluit van de operator over het tellen (STAT-7-K). Niet tellen is de behoudende keuze (dataminimalisatie); schrappen mag altijd."
+    }
+  ],
+  "soorten": [
+    {
+      "id": "gebruiker",
+      "omschrijving": "Gewone gebruiker (eigenaar, boekhouder, medewerker, lezer, auditor, salarisadministratie)"
+    },
+    {
+      "id": "accountant",
+      "omschrijving": "Accountant (externe rol Accountant)"
+    },
+    {
+      "id": "externe_boekhouder",
+      "omschrijving": "Externe boekhouder (externe rol Boekhouder (extern))"
+    }
+  ],
+  "verblijf_klassen": [
+    {
+      "klasse": 1,
+      "omschrijving": "Korter dan 10 seconden",
+      "midden_seconden": 5,
+      "kort": "< 10 s"
+    },
+    {
+      "klasse": 2,
+      "omschrijving": "10 seconden tot 1 minuut",
+      "midden_seconden": 35,
+      "kort": "10 s – 1 min"
+    },
+    {
+      "klasse": 3,
+      "omschrijving": "1 tot 5 minuten",
+      "midden_seconden": 180,
+      "kort": "1 – 5 min"
+    },
+    {
+      "klasse": 4,
+      "omschrijving": "5 tot 15 minuten",
+      "midden_seconden": 600,
+      "kort": "5 – 15 min"
+    },
+    {
+      "klasse": 5,
+      "omschrijving": "Langer dan 15 minuten",
+      "midden_seconden": 1500,
+      "kort": "> 15 min"
+    }
+  ],
+  "ui_acties": [
+    {
+      "sleutel": "tiles_aanpassen_geopend",
+      "groep": "Tiles",
+      "omschrijving": "Tiles aanpassen geopend"
+    },
+    {
+      "sleutel": "tiles_aanpassen_gesloten",
+      "groep": "Tiles",
+      "omschrijving": "Tiles aanpassen afgerond"
+    },
+    {
+      "sleutel": "tiles_automatisch_gekozen",
+      "groep": "Tiles",
+      "omschrijving": "Tiles: automatische indeling gekozen"
+    },
+    {
+      "sleutel": "tiles_handmatig_gekozen",
+      "groep": "Tiles",
+      "omschrijving": "Tiles: handmatige indeling gekozen"
+    },
+    {
+      "sleutel": "tile_toegevoegd",
+      "groep": "Tiles",
+      "omschrijving": "Een tile op het startscherm gezet"
+    },
+    {
+      "sleutel": "tile_verwijderd",
+      "groep": "Tiles",
+      "omschrijving": "Een tile van het startscherm gehaald"
+    },
+    {
+      "sleutel": "tile_verplaatst",
+      "groep": "Tiles",
+      "omschrijving": "Een tile naar een andere plek gesleept"
+    },
+    {
+      "sleutel": "tile_maken_geopend",
+      "groep": "Tiles",
+      "omschrijving": "Maak Tile geopend"
+    },
+    {
+      "sleutel": "tile_gemaakt",
+      "groep": "Tiles",
+      "omschrijving": "Een eigen tile gemaakt"
+    },
+    {
+      "sleutel": "tile_eigen_verwijderd",
+      "groep": "Tiles",
+      "omschrijving": "Een eigen tile verwijderd"
+    },
+    {
+      "sleutel": "tile_actie_gekozen",
+      "groep": "Tiles",
+      "omschrijving": "Een tile met een snelle actie gekozen"
+    },
+    {
+      "sleutel": "tile_pagina_gekozen",
+      "groep": "Tiles",
+      "omschrijving": "Een tile met een pagina gekozen"
+    },
+    {
+      "sleutel": "widgets_aanpassen_geopend",
+      "groep": "Widgets",
+      "omschrijving": "Widgets aanpassen geopend"
+    },
+    {
+      "sleutel": "widgets_aanpassen_gesloten",
+      "groep": "Widgets",
+      "omschrijving": "Widgets aanpassen afgerond"
+    },
+    {
+      "sleutel": "widget_toegevoegd",
+      "groep": "Widgets",
+      "omschrijving": "Een widget aan het dashboard toegevoegd"
+    },
+    {
+      "sleutel": "widget_verwijderd",
+      "groep": "Widgets",
+      "omschrijving": "Een widget van het dashboard gehaald"
+    },
+    {
+      "sleutel": "widget_verplaatst",
+      "groep": "Widgets",
+      "omschrijving": "Een widget verplaatst"
+    },
+    {
+      "sleutel": "widget_formaat_gewijzigd",
+      "groep": "Widgets",
+      "omschrijving": "Het formaat van een widget gewijzigd"
+    },
+    {
+      "sleutel": "widgets_standaard_hersteld",
+      "groep": "Widgets",
+      "omschrijving": "De standaardindeling van de widgets hersteld"
+    },
+    {
+      "sleutel": "widget_maken_geopend",
+      "groep": "Widgets",
+      "omschrijving": "Maak Widget geopend"
+    },
+    {
+      "sleutel": "widget_gemaakt",
+      "groep": "Widgets",
+      "omschrijving": "Een eigen widget gemaakt"
+    },
+    {
+      "sleutel": "widget_link_gevolgd",
+      "groep": "Widgets",
+      "omschrijving": "Een verwijzing in een widget gevolgd"
+    },
+    {
+      "sleutel": "commandopalet_geopend",
+      "groep": "Navigatie",
+      "omschrijving": "Het commandopalet geopend"
+    },
+    {
+      "sleutel": "commandopalet_pagina_gekozen",
+      "groep": "Navigatie",
+      "omschrijving": "Een pagina gekozen in het commandopalet"
+    },
+    {
+      "sleutel": "commandopalet_actie_gekozen",
+      "groep": "Navigatie",
+      "omschrijving": "Een actie gekozen in het commandopalet"
+    },
+    {
+      "sleutel": "sneltoetsen_geopend",
+      "groep": "Navigatie",
+      "omschrijving": "Het overzicht van sneltoetsen geopend"
+    },
+    {
+      "sleutel": "bestand_bewaard",
+      "groep": "Bestandsmenu",
+      "omschrijving": "Bewaren gekozen in het bestandsmenu"
+    },
+    {
+      "sleutel": "bestand_bewaard_als",
+      "groep": "Bestandsmenu",
+      "omschrijving": "Bewaren als gekozen in het bestandsmenu"
+    },
+    {
+      "sleutel": "bestand_geopend",
+      "groep": "Bestandsmenu",
+      "omschrijving": "Openen gekozen in het bestandsmenu"
+    },
+    {
+      "sleutel": "bestand_afgedrukt",
+      "groep": "Bestandsmenu",
+      "omschrijving": "Afdrukken gekozen in het bestandsmenu"
+    },
+    {
+      "sleutel": "bestand_nieuwe_administratie",
+      "groep": "Bestandsmenu",
+      "omschrijving": "Nieuwe administratie gekozen in het bestandsmenu"
+    },
+    {
+      "sleutel": "werkwijze_gekozen",
+      "groep": "Begin",
+      "omschrijving": "Een werkwijze gekozen bij het begin"
+    },
+    {
+      "sleutel": "demo_geopend",
+      "groep": "Begin",
+      "omschrijving": "De voorbeeldadministratie geopend"
+    },
+    {
+      "sleutel": "onboarding_voorbeeld_geopend",
+      "groep": "Begin",
+      "omschrijving": "Het voorbeeld uit de beginchecklist geopend"
+    },
+    {
+      "sleutel": "onboarding_gids_geopend",
+      "groep": "Begin",
+      "omschrijving": "De stapsgewijze gids uit de beginchecklist geopend"
+    },
+    {
+      "sleutel": "thema_gewisseld",
+      "groep": "Weergave",
+      "omschrijving": "Het thema (licht of donker) gewisseld"
+    },
+    {
+      "sleutel": "tekstgrootte_gewijzigd",
+      "groep": "Weergave",
+      "omschrijving": "De tekstgrootte gewijzigd"
+    },
+    {
+      "sleutel": "widget_toegevoegd_resultaat_maand",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: resultaat-maand"
+    },
+    {
+      "sleutel": "widget_toegevoegd_boekingen",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: boekingen"
+    },
+    {
+      "sleutel": "widget_toegevoegd_proefbalans",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: proefbalans"
+    },
+    {
+      "sleutel": "widget_toegevoegd_rekeningschema",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: rekeningschema"
+    },
+    {
+      "sleutel": "widget_toegevoegd_debiteuren",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: debiteuren"
+    },
+    {
+      "sleutel": "widget_toegevoegd_crediteuren",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: crediteuren"
+    },
+    {
+      "sleutel": "widget_toegevoegd_btw_stand",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: btw-stand"
+    },
+    {
+      "sleutel": "widget_toegevoegd_banksaldi",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: banksaldi"
+    },
+    {
+      "sleutel": "widget_toegevoegd_aan_de_slag",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: aan-de-slag"
+    },
+    {
+      "sleutel": "widget_toegevoegd_activiteit",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: activiteit"
+    },
+    {
+      "sleutel": "widget_toegevoegd_omzet_jaar",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: omzet-jaar"
+    },
+    {
+      "sleutel": "widget_toegevoegd_kosten_jaar",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: kosten-jaar"
+    },
+    {
+      "sleutel": "widget_toegevoegd_winst_jaar",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: winst-jaar"
+    },
+    {
+      "sleutel": "widget_toegevoegd_omzet_vorig_jaar",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: omzet-vorig-jaar"
+    },
+    {
+      "sleutel": "widget_toegevoegd_omzet_per_maand",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: omzet-per-maand"
+    },
+    {
+      "sleutel": "widget_toegevoegd_resultaat_per_maand",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: resultaat-per-maand"
+    },
+    {
+      "sleutel": "widget_toegevoegd_kosten_per_categorie",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: kosten-per-categorie"
+    },
+    {
+      "sleutel": "widget_toegevoegd_liquiditeit",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: liquiditeit"
+    },
+    {
+      "sleutel": "widget_toegevoegd_cashflow_maand",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: cashflow-maand"
+    },
+    {
+      "sleutel": "widget_toegevoegd_balanstotaal",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: balanstotaal"
+    },
+    {
+      "sleutel": "widget_toegevoegd_debiteuren_ouderdom",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: debiteuren-ouderdom"
+    },
+    {
+      "sleutel": "widget_toegevoegd_kasstroomprognose",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: kasstroomprognose"
+    },
+    {
+      "sleutel": "widget_toegevoegd_liquiditeitsprognose",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: liquiditeitsprognose"
+    },
+    {
+      "sleutel": "widget_toegevoegd_omzet_per_maand_3d",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: omzet-per-maand-3d"
+    },
+    {
+      "sleutel": "widget_toegevoegd_verkoopkanalen",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: verkoopkanalen"
+    },
+    {
+      "sleutel": "widget_toegevoegd_crediteuren_ouderdom",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: crediteuren-ouderdom"
+    },
+    {
+      "sleutel": "widget_toegevoegd_vervallen_facturen",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: vervallen-facturen"
+    },
+    {
+      "sleutel": "widget_toegevoegd_open_facturen",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: open-facturen"
+    },
+    {
+      "sleutel": "widget_toegevoegd_factuurconcepten",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: factuurconcepten"
+    },
+    {
+      "sleutel": "widget_toegevoegd_open_offertes",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: open-offertes"
+    },
+    {
+      "sleutel": "widget_toegevoegd_btw_deadline",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: btw-deadline"
+    },
+    {
+      "sleutel": "widget_toegevoegd_herinneringen",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: herinneringen"
+    },
+    {
+      "sleutel": "widget_toegevoegd_uren_jaar",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: uren-jaar"
+    },
+    {
+      "sleutel": "widget_toegevoegd_voorraadwaarde",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: voorraadwaarde"
+    },
+    {
+      "sleutel": "widget_toegevoegd_open_projecten",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: open-projecten"
+    },
+    {
+      "sleutel": "widget_toegevoegd_omzet_maand",
+      "groep": "Widgets per soort",
+      "omschrijving": "Widget toegevoegd: omzet-maand"
+    }
+  ],
+  "branches": [
+    {
+      "id": "bouw",
+      "omschrijving": "Bouw"
+    },
+    {
+      "id": "consulting",
+      "omschrijving": "Consulting"
+    },
+    {
+      "id": "zorg",
+      "omschrijving": "Zorg"
+    },
+    {
+      "id": "detailhandel",
+      "omschrijving": "Detailhandel"
+    },
+    {
+      "id": "transport",
+      "omschrijving": "Transport"
+    },
+    {
+      "id": "vastgoed",
+      "omschrijving": "Vastgoed"
+    },
+    {
+      "id": "ict",
+      "omschrijving": "ICT"
+    },
+    {
+      "id": "horeca",
+      "omschrijving": "Horeca"
+    },
+    {
+      "id": "landbouw",
+      "omschrijving": "Landbouw"
+    },
+    {
+      "id": "energie",
+      "omschrijving": "Energie"
+    },
+    {
+      "id": "creatief",
+      "omschrijving": "Creatief"
+    },
+    {
+      "id": "juridisch",
+      "omschrijving": "Juridisch"
+    },
+    {
+      "id": "financieel",
+      "omschrijving": "Financieel (banken, verzekeraars, financieel advies)"
+    },
+    {
+      "id": "onderwijs",
+      "omschrijving": "Onderwijs"
+    },
+    {
+      "id": "automotive",
+      "omschrijving": "Automotive"
+    },
+    {
+      "id": "industrie",
+      "omschrijving": "Industrie"
+    },
+    {
+      "id": "non_profit",
+      "omschrijving": "Non-profit"
+    },
+    {
+      "id": "e_commerce",
+      "omschrijving": "E-commerce"
+    },
+    {
+      "id": "freelance",
+      "omschrijving": "Freelance"
+    },
+    {
+      "id": "installatie",
+      "omschrijving": "Installatie"
+    },
+    {
+      "id": "schoonmaak",
+      "omschrijving": "Schoonmaak"
+    },
+    {
+      "id": "beveiliging",
+      "omschrijving": "Beveiliging"
+    },
+    {
+      "id": "recycling",
+      "omschrijving": "Recycling"
+    },
+    {
+      "id": "cultuur",
+      "omschrijving": "Cultuur"
+    },
+    {
+      "id": "persoonlijke_verzorging",
+      "omschrijving": "Persoonlijke verzorging"
+    },
+    {
+      "id": "notaris",
+      "omschrijving": "Notaris"
+    },
+    {
+      "id": "catering",
+      "omschrijving": "Catering"
+    },
+    {
+      "id": "slager",
+      "omschrijving": "Slager"
+    },
+    {
+      "id": "advocatenkantoor",
+      "omschrijving": "Advocatenkantoor"
+    },
+    {
+      "id": "boer",
+      "omschrijving": "Boer"
+    },
+    {
+      "id": "accountancy",
+      "omschrijving": "Accountancy en boekhouding"
+    }
+  ]
+}

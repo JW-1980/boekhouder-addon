@@ -1,0 +1,55 @@
+﻿bron_pakket;export_type;bron_veld;bron_label;doel_veld;doel_label;transformatie;zekerheid;opmerking
+ALLE;CSV;datum;Datum;boekdatum;Boekdatum;datum_dmy;hoog;Standaardkolom, formaat dd-mm-jjjj
+ALLE;CSV;omschrijving;Omschrijving;omschrijving;Omschrijving;trim;hoog;
+ALLE;CSV;bedrag;Bedrag;bedrag;Bedrag;bedrag_komma;hoog;Negatief = credit bij éénbedragkolom
+ALLE;CSV;rekening;Rekening;grootboek;Grootboekrekening;geen;hoog;Moet bestaan in het rekeningschema
+ALLE;CSV;debit_credit;Debiet/Credit;debit_credit;Debiet/Credit;geen;midden;Soms K/L, soms D/C
+ALLE;CSV;referentie;Referentie;referentie;Referentie;geen;hoog;Factuurnummer indien aanwezig
+ALLE;XLSX;btw;BTW;btw_bedrag;BTW-bedrag;bedrag_komma;hoog;
+ALLE;XLSX;btw_code;BTW-code;btw_code;BTW-code;geen;laag;Broncodes verschillen per pakket
+E-BOEKHOUDEN;CSV;boekingsdatum;Boekingsdatum;boekdatum;Boekdatum;datum_dmy;hoog;
+E-BOEKHOUDEN;CSV;boekingsnr;Boekingsnr.;boekstuk_nr;Boekstuknummer;geen;hoog;Boekstuk per factuur, niet per regel
+E-BOEKHOUDEN;CSV;kostenplaats;Kostenplaats;kostenplaats;Kostenplaats;geen;midden;Bronformaat is een code, geen naam
+E-BOEKHOUDEN;CSV;project;Project;project;Project;geen;midden;Kan numeriek of tekst zijn
+E-BOEKHOUDEN;CSV;relatie;Relatie;relatie;Relatie;geen;hoog;Match op relatienummer in debiteuren/crediteuren
+EXACT_ONLINE;CSV;YourRef;Your Reference;referentie;Referentie;geen;hoog;Factuurnummer van de klant
+EXACT_ONLINE;CSV;Journal;Journal;boekstuk_nr;Boekstuknummer;geen;hoog;Boekstukgroep, geen unieke regel-id
+EXACT_ONLINE;CSV;Account;Grootboekrekening;grootboek;Grootboekrekening;geen;hoog;Exact-nummer wijkt af van RGS
+EXACT_ONLINE;CSV;Costcenter;Kostenplaats;kostenplaats;Kostenplaats;geen;hoog;Verplicht voor MKB-analyses
+EXACT_ONLINE;CSV;Costunit;Kostendrager;kostendrager;Kostendrager;geen;hoog;Project- of taakcode
+EXACT_ONLINE;CSV;VATAmount;BTW-bedrag;btw_bedrag;BTW-bedrag;bedrag_punt;hoog;Exact exporteert met punt
+EXACT_ONLINE;CSV;Type;Boekingssoort;boekstuk_type;Type;geen;hoog;SalesPurchase/CashTransaction
+TWINFIELD;XML;boekstuk;Boekstuk;boekstuk_nr;Boekstuknummer;geen;hoog;Genereer één boekstuk per factuurgroep
+TWINFIELD;XML;datum;Datum;boekdatum;Boekdatum;datum_dmy;hoog;
+TWINFIELD;XML;grootboek;Grootboek;grootboek;Grootboekrekening;geen;hoog;Twinfield-nummer wijkt af
+TWINFIELD;XML;bedrag;Bedrag;bedrag;Bedrag;bedrag_komma;hoog;
+TWINFIELD;XML;btw_periode;BTW-periode;btw_periode;BTW-periode;geen;midden;Voor controle van de aangifte
+SNELSTART;CSV;Boekdatum;Boekdatum;boekdatum;Boekdatum;datum_dmy;hoog;
+SNELSTART;CSV;Rekeningnummer;Rekeningnummer;grootboek;Grootboekrekening;geen;hoog;
+SNELSTART;CSV;Bedrag;Bedrag;bedrag;Bedrag;bedrag_komma;hoog;
+SNELSTART;CSV;KostenplaatsNaam;Kostenplaats;kostenplaats;Kostenplaats;geen;hoog;SnelStart exporteert namen
+SNELSTART;CSV;Projectnummer;Project;project;Project;geen;hoog;
+MONEYBIRD;CSV;contact_id;Contact-id;relatie;Relatie;geen;hoog;Match op contact_id in de relatie-import
+MONEYBIRD;CSV;amount;Amount;bedrag;Bedrag;bedrag_punt;hoog;Moneybird exporteert centen als geheel getal
+MONEYBIRD;CSV;vat_amount;BTW-bedrag;btw_bedrag;BTW-bedrag;bedrag_punt;hoog;Controleer schaal 1.00 vs 100
+MONEYBIRD;CSV;financial_year;Boekjaar;boekjaar;Boekjaar;geen;hoog;
+ROMPSLOMP;CSV;datum;Datum;boekdatum;Boekdatum;datum_dmy;hoog;
+ROMPSLOMP;CSV;kostenplaats;Kostenplaats;kostenplaats;Kostenplaats;geen;midden;
+JORTT;CSV;date;Date;boekdatum;Boekdatum;datum_dmy;hoog;Engelse kolomnamen in de export
+JORTT;CSV;amount;Amount;bedrag;Bedrag;bedrag_punt;hoog;
+JORTT;CSV;ledger_account;Ledger account;grootboek;Grootboekrekening;geen;hoog;
+MONEYMONK;CSV;Boekingsdatum;Boekingsdatum;boekdatum;Boekdatum;datum_dmy;hoog;
+MONEYMONK;CSV;Bedrag;Bedrag;bedrag;Bedrag;bedrag_komma;hoog;
+AFAS;CSV;Boekdatum;Boekdatum;boekdatum;Boekdatum;datum_dmy;hoog;AFAS exporteert met puntkomma en aanhalingsteken
+AFAS;CSV;Rekening;Rekening;grootboek;Grootboekrekening;geen;hoog;AFAS-nummer wijkt af van RGS
+AFAS;CSV;Omschrijving;Omschrijving;omschrijving;Omschrijving;trim;hoog;
+AFAS;CSV;Belastingbedrag;Belastingbedrag;btw_bedrag;BTW-bedrag;bedrag_komma;hoog;
+BV_KASSA;CSV;bonnummer;Bon;referentie;Referentie;geen;hoog;Kassasysteem-export voor de kassa-administratie
+BV_KASSA;CSV;datum_tijd;Datum/tijd;boekdatum;Boekdatum;datum_dmy;hoog;Tijdgedeelte wordt genegeerd
+BV_KASSA;CSV;artikel;Artikel;artikel;Artikel;geen;hoog;Koppeling aan de artikelcatalogus
+BANK_CAMT053;CAMT;Amt;Bedrag;bedrag;Bedrag;bedrag_punt;hoog;Altijd CAMT — geen handmatige import
+BANK_CAMT053;CAMT;CdtDbtInd;Debiet/Credit;debit_credit;Debiet/Credit;geen;hoog;CRDT = credit
+BANK_CAMT053;CAMT;BookgDate;Boekingsdatum;boekdatum;Boekdatum;datum_dmy;hoog;
+BANK_CAMT053;CAMT;AcctSvcrRef;Kenmerk;referentie;Referentie;geen;hoog;Wordt gebruikt voor factuurkoppeling
+BANK_CAMT053;CAMT;AddtlNtryInf;Omschrijving;omschrijving;Omschrijving;trim;hoog;Bron voor AI-classificatie
+BANK_MT940;MT940;Statement;Afschrift;entiteit;Rekening;geen;hoog;Fallback wanneer CAMT niet beschikbaar is

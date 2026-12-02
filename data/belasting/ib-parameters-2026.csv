@@ -1,0 +1,77 @@
+﻿parameter;waarde;eenheid;geldig_van;geldig_tot;bron;status
+box1_schijf1_tot;38883;euro;2026-01-01;2026-12-31;Belastingdienst - Box 1 2026;geverifieerd
+box1_tarief1;0.3575;percentage;2026-01-01;2026-12-31;Belastingdienst - Box 1 2026;geverifieerd
+box1_schijf2_tot;78426;euro;2026-01-01;2026-12-31;Belastingdienst - Box 1 2026;geverifieerd
+box1_tarief2;0.3756;percentage;2026-01-01;2026-12-31;Belastingdienst - Box 1 2026;geverifieerd
+box1_tarief3;0.495;percentage;2026-01-01;2026-12-31;Belastingdienst - Box 1 2026;geverifieerd
+box1_aow_schijf1_tot;41123;euro;2026-01-01;2026-12-31;Belastingdienst - Box 1 2026;geverifieerd
+box1_aow_tarief1;0.1785;percentage;2026-01-01;2026-12-31;Belastingdienst - Box 1 2026;geverifieerd
+ahk_max;3115;euro;2026-01-01;2026-12-31;Belastingdienst - algemene heffingskorting 2026;geverifieerd
+ahk_start;29736;euro;2026-01-01;2026-12-31;Belastingdienst - algemene heffingskorting 2026;geverifieerd
+ahk_afbouw;0.06398;percentage;2026-01-01;2026-12-31;Belastingdienst - algemene heffingskorting 2026;geverifieerd
+ahk_nul;78426;euro;2026-01-01;2026-12-31;Belastingdienst - algemene heffingskorting 2026;geverifieerd
+ahk_aow_max;1556;euro;2026-01-01;2026-12-31;Belastingdienst - algemene heffingskorting 2026;geverifieerd
+ahk_aow_afbouw;0.03195;percentage;2026-01-01;2026-12-31;Belastingdienst - algemene heffingskorting 2026;geverifieerd
+ouderen_max;2067;euro;2026-01-01;2026-12-31;Belastingdienst - ouderenkorting 2026;geverifieerd
+ouderen_start;46002;euro;2026-01-01;2026-12-31;Belastingdienst - ouderenkorting 2026;geverifieerd
+ouderen_afbouw;0.15;percentage;2026-01-01;2026-12-31;Belastingdienst - ouderenkorting 2026;geverifieerd
+arbeidskorting_grens1;11965;euro;2026-01-01;2026-12-31;Belastingdienst - arbeidskorting 2026;geverifieerd
+arbeidskorting_grens2;25845;euro;2026-01-01;2026-12-31;Belastingdienst - arbeidskorting 2026;geverifieerd
+arbeidskorting_grens3;45592;euro;2026-01-01;2026-12-31;Belastingdienst - arbeidskorting 2026;geverifieerd
+arbeidskorting_grens4;132920;euro;2026-01-01;2026-12-31;Belastingdienst - arbeidskorting 2026;geverifieerd
+arbeidskorting_perc1;0.08324;percentage;2026-01-01;2026-12-31;Belastingdienst - arbeidskorting 2026;geverifieerd
+arbeidskorting_perc2;0.31009;percentage;2026-01-01;2026-12-31;Belastingdienst - arbeidskorting 2026;geverifieerd
+arbeidskorting_perc3;0.01950;percentage;2026-01-01;2026-12-31;Belastingdienst - arbeidskorting 2026;geverifieerd
+arbeidskorting_perc4;0.06510;percentage;2026-01-01;2026-12-31;Belastingdienst - arbeidskorting 2026;geverifieerd
+iack_start;6239;euro;2026-01-01;2026-12-31;Belastingdienst - IACK 2026;geverifieerd
+iack_eind;32710;euro;2026-01-01;2026-12-31;Belastingdienst - IACK 2026;geverifieerd
+iack_perc;0.11450;percentage;2026-01-01;2026-12-31;Belastingdienst - IACK 2026;geverifieerd
+iack_max;3032;euro;2026-01-01;2026-12-31;Belastingdienst - IACK 2026;geverifieerd
+box2_schijf1_tot;68843;euro;2026-01-01;2026-12-31;Belastingdienst - Box 2 2026;geverifieerd
+box2_tarief1;0.245;percentage;2026-01-01;2026-12-31;Belastingdienst - Box 2 2026;geverifieerd
+box2_tarief2;0.31;percentage;2026-01-01;2026-12-31;Belastingdienst - Box 2 2026;geverifieerd
+box3_heffingsvrij;59357;euro;2026-01-01;2026-12-31;Belastingdienst - box 3 2026;geverifieerd
+box3_heffingsvrij_partner;118714;euro;2026-01-01;2026-12-31;Belastingdienst - box 3 2026;geverifieerd
+box3_tarief;0.36;percentage;2026-01-01;2026-12-31;Belastingdienst - box 3 2026;geverifieerd
+box3_bank;0.0128;percentage;2026-01-01;2026-12-31;Belastingdienst - box 3 2026;te-valideren
+box3_overig;0.06;percentage;2026-01-01;2026-12-31;Belastingdienst - box 3 2026;geverifieerd
+box3_schuld;0.027;percentage;2026-01-01;2026-12-31;Belastingdienst - box 3 2026;te-valideren
+box3_schuldendrempel;3800;euro;2026-01-01;2026-12-31;Belastingdienst - box 3 2026;geverifieerd
+giften_drempel_perc;0.01;percentage;2026-01-01;2026-12-31;Belastingdienst - giften;geverifieerd
+giften_drempel_min;60;euro;2026-01-01;2026-12-31;Belastingdienst - giften;geverifieerd
+giften_max_perc;0.10;percentage;2026-01-01;2026-12-31;Belastingdienst - giften;geverifieerd
+giften_periodiek_max;1500000;euro;2026-01-01;2026-12-31;Belastingdienst - giften;geverifieerd
+giften_cultureel_perc;0.25;percentage;2026-01-01;2026-12-31;Belastingdienst - giften;geverifieerd
+giften_cultureel_max;1250;euro;2026-01-01;2026-12-31;Belastingdienst - giften;geverifieerd
+zorg_drempel_laag;166;euro;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+zorg_drempel_laag_partner;332;euro;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+zorg_drempel_inkomen_laag;9680;euro;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+zorg_drempel_inkomen_laag_partner;19360;euro;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+zorg_drempel_perc;0.0165;percentage;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+zorg_drempel_hoog_inkomen;51411;euro;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+zorg_drempel_hoog;848;euro;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+zorg_drempel_hoog_perc;0.0575;percentage;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+zorg_verhoging_perc;0.40;percentage;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+zorg_verhoging_aow;1.13;percentage;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+zorg_verhoging_grens;41123;euro;2026-01-01;2026-12-31;Belastingdienst - zorgkosten 2026;geverifieerd
+studie_drempel;250;euro;2026-01-01;2026-12-31;Belastingdienst - studiekosten 2026;geverifieerd
+alimentatie_tarief_grens;78426;euro;2026-01-01;2026-12-31;Belastingdienst - alimentatie 2026;geverifieerd
+alimentatie_tarief;0.3756;percentage;2026-01-01;2026-12-31;Belastingdienst - alimentatie 2026;geverifieerd
+eigenwoning_forfait_perc;0.0035;percentage;2026-01-01;2026-12-31;Belastingdienst - eigenwoningforfait 2026;geverifieerd
+eigenwoning_forfait_grens;1350000;euro;2026-01-01;2026-12-31;Belastingdienst - eigenwoningforfait 2026;geverifieerd
+eigenwoning_forfait_top_perc;0.0235;percentage;2026-01-01;2026-12-31;Belastingdienst - eigenwoningforfait 2026;geverifieerd
+eigenwoning_aftrekjaren;30;jaren;2026-01-01;2026-12-31;Belastingdienst - hypotheekrente;geverifieerd
+bijleenregeling_reserve_jaren;3;jaren;2026-01-01;2026-12-31;Belastingdienst - bijleenregeling;geverifieerd
+ib_deadline_dag;1;dag;2026-01-01;2026-12-31;Belastingdienst - aangifte IB;geverifieerd
+ib_deadline_maand;5;maand;2026-01-01;2026-12-31;Belastingdienst - aangifte IB;geverifieerd
+ib_deadline_zonder_brief_dag;14;dag;2026-01-01;2026-12-31;belastingdienst.nl prive/inkomstenbelasting/hoe_werkt_inkomstenbelasting/aangifte_doen (aangifte 2025 voor 14 juli 2026) en belastingaangifte/content/moet_ik_aangifte_doen (aangifte 2025) - gelezen 30-11-2026 (ZES-B12);geverifieerd
+ib_deadline_zonder_brief_maand;7;maand;2026-01-01;2026-12-31;belastingdienst.nl prive/inkomstenbelasting/hoe_werkt_inkomstenbelasting/aangifte_doen (aangifte 2025 voor 14 juli 2026) en belastingaangifte/content/moet_ik_aangifte_doen (aangifte 2025) - gelezen 30-11-2026 (ZES-B12);geverifieerd
+ib_uitstel_dag;1;dag;2026-01-01;2026-12-31;Belastingdienst - uitstel;geverifieerd
+ib_uitstel_maand;9;maand;2026-01-01;2026-12-31;Belastingdienst - uitstel;geverifieerd
+jaarruimte_percentage;0.30;percentage;2026-01-01;2026-12-31;Belangrijkste wijzigingen belastingen 2026 (PDF tabel 38);geverifieerd
+jaarruimte_franchise;19172;euro;2026-01-01;2026-12-31;Belangrijkste wijzigingen belastingen 2026 (PDF tabel 38);geverifieerd
+jaarruimte_max_inkomen;137800;euro;2026-01-01;2026-12-31;Belangrijkste wijzigingen belastingen 2026 (PDF tabel 38);geverifieerd
+jaarruimte_max;35589;euro;2026-01-01;2026-12-31;Belangrijkste wijzigingen belastingen 2026 (PDF tabel 38);geverifieerd
+reserveringsruimte_max;42753;euro;2026-01-01;2026-12-31;Belastingdienst FISIN 2026 paragraaf 15.2.2;geverifieerd
+pensioenaangroei_factor;6.27;factor;2026-01-01;2026-12-31;Kennisgroep Belastingdienst KG:070:2024:3;geverifieerd
+nettopensioenfactor;0.505;factor;2026-01-01;2026-12-31;Kennisgroep Belastingdienst KG:070:2024:3;geverifieerd

@@ -1,0 +1,269 @@
+{
+  "versie": 1,
+  "onderzocht": "2026-11-02",
+  "toelichting": "Bekende programma's voor lokale AI op Windows: standaardpoorten, uitgever voor de handtekeningcontrole, installatiepaden en uitleg om de server aan te zetten. Ontwerp: docs/AI-LOKAAL-GEVONDEN-FO.md §3. De herkenningsregels zelf staan in crates/boekhoud-ai/src/detectie.rs (de volgorde is belangrijk). Elke rij blijft status te-valideren tot de runtimetest T-W op een echte Windows-pc.",
+  "runtimes": [
+    {
+      "code": "ollama",
+      "naam": "Ollama",
+      "poorten": [
+        11434
+      ],
+      "volledig": true,
+      "uitgevers": [
+        "Ollama Inc."
+      ],
+      "processen": [
+        "ollama.exe",
+        "ollama app.exe"
+      ],
+      "installatiepaden": [
+        "%LOCALAPPDATA%\\Programs\\Ollama"
+      ],
+      "starten": {
+        "pad": "%LOCALAPPDATA%\\Programs\\Ollama\\ollama.exe",
+        "argumenten": [
+          "serve"
+        ]
+      },
+      "serverAanzetten": "Start Ollama vanuit het Startmenu. Het programma draait daarna in het systeemvak.",
+      "bron": "https://docs.ollama.com/faq ; https://github.com/ollama/ollama/blob/main/docs/windows.mdx ; uitgever: opnieuw gelezen op 03-11-2026 van https://ollama.com/download/OllamaSetup.exe (CN Ollama Inc., DigiCert G5 CS ECC SHA384 2021 CA1)",
+      "status": "te-valideren"
+    },
+    {
+      "code": "lmstudio",
+      "naam": "LM Studio",
+      "poorten": [
+        1234
+      ],
+      "volledig": true,
+      "uitgevers": [
+        "Element Labs Inc."
+      ],
+      "processen": [
+        "LM Studio.exe",
+        "lms.exe",
+        "llmster.exe"
+      ],
+      "installatiepaden": [
+        "%USERPROFILE%\\.lmstudio",
+        "%USERPROFILE%\\.cache\\lm-studio"
+      ],
+      "starten": {
+        "pad": "%USERPROFILE%\\.lmstudio\\bin\\lms.exe",
+        "argumenten": [
+          "server",
+          "start"
+        ]
+      },
+      "serverAanzetten": "Open LM Studio, ga naar Developer en klik op Start server.",
+      "bron": "https://lmstudio.ai/docs/developer/rest/endpoints ; https://github.com/lmstudio-ai/lms/blob/main/src/createClient.ts ; https://lmstudio.ai/docs/cli (lms in ~/.lmstudio/bin) ; uitgever: Authenticode-handtekening van https://installers.lmstudio.ai/win32/x64/0.4.28-2/LM-Studio-0.4.28-2-x64.exe gelezen op 03-11-2026 (CN Element Labs Inc., DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1)",
+      "status": "te-valideren"
+    },
+    {
+      "code": "msty",
+      "naam": "Msty",
+      "poorten": [],
+      "volledig": true,
+      "uitgevers": [
+        "Ashok Gelal"
+      ],
+      "processen": [
+        "Msty.exe",
+        "MstyStudio.exe"
+      ],
+      "installatiepaden": [],
+      "starten": null,
+      "serverAanzetten": "Open Msty. De lokale AI van Msty start dan vanzelf.",
+      "bron": "https://docs.msty.ai/studio/managing-models/local-models (poort niet gevonden: onbekend) ; uitgever: Authenticode van https://next-assets.msty.studio/app/latest/win/MstyStudio_x64.exe gelezen op 03-11-2026 (CN Ashok Gelal, Microsoft ID Verified CS EOC CA 04; certificaten van enkele dagen, tijdstempel niet gecontroleerd); of de door Msty beheerde Ollama dezelfde ondertekenaar heeft is onbekend",
+      "status": "te-valideren"
+    },
+    {
+      "code": "jan",
+      "naam": "Jan",
+      "poorten": [
+        1337
+      ],
+      "volledig": true,
+      "uitgevers": [
+        "Jan AI Pte. Ltd."
+      ],
+      "processen": [
+        "Jan.exe"
+      ],
+      "installatiepaden": [
+        "%APPDATA%\\Jan"
+      ],
+      "starten": null,
+      "serverAanzetten": "Open Jan, ga naar Instellingen, Local API Server, en klik op Start Server.",
+      "bron": "https://docs.jan.ai/desktop/api-server ; uitgever: Authenticode van https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_x64-setup.exe gelezen op 03-11-2026 (CN Jan AI Pte. Ltd., GlobalSign GCC R45 EV CodeSigning CA 2020); of het luisterende proces dezelfde ondertekenaar heeft is te valideren",
+      "status": "te-valideren"
+    },
+    {
+      "code": "koboldcpp",
+      "naam": "KoboldCpp",
+      "poorten": [
+        5001
+      ],
+      "volledig": false,
+      "uitgevers": [],
+      "processen": [],
+      "installatiepaden": [],
+      "starten": null,
+      "serverAanzetten": "Start KoboldCpp met een model.",
+      "bron": "https://github.com/LostRuins/koboldcpp/blob/concedo/koboldcpp.py ; Authenticode: https://github.com/LostRuins/koboldcpp/releases/download/v1.124.2/koboldcpp.exe is niet ondertekend (gelezen op 03-11-2026), dus nooit gecontroleerd",
+      "status": "te-valideren"
+    },
+    {
+      "code": "llamacpp",
+      "naam": "llama.cpp",
+      "poorten": [
+        9931,
+        8080
+      ],
+      "volledig": false,
+      "uitgevers": [],
+      "processen": [
+        "llama-server.exe"
+      ],
+      "installatiepaden": [],
+      "starten": null,
+      "serverAanzetten": "Start llama-server met een model.",
+      "bron": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md (9931 sinds 09-10-2026, eerder 8080)",
+      "status": "te-valideren"
+    },
+    {
+      "code": "localai",
+      "naam": "LocalAI",
+      "poorten": [
+        8080
+      ],
+      "volledig": false,
+      "uitgevers": [],
+      "processen": [],
+      "installatiepaden": [],
+      "starten": null,
+      "serverAanzetten": "Start LocalAI.",
+      "bron": "https://github.com/mudler/LocalAI",
+      "status": "te-valideren"
+    },
+    {
+      "code": "textgen",
+      "naam": "text-generation-webui",
+      "poorten": [
+        5000
+      ],
+      "volledig": false,
+      "uitgevers": [],
+      "processen": [],
+      "installatiepaden": [],
+      "starten": null,
+      "serverAanzetten": "Start text-generation-webui met de optie --api.",
+      "bron": "https://github.com/oobabooga/text-generation-webui",
+      "status": "te-valideren"
+    },
+    {
+      "code": "foundry",
+      "naam": "Foundry Local",
+      "poorten": [],
+      "volledig": false,
+      "uitgevers": [
+        "Microsoft Corporation"
+      ],
+      "processen": [
+        "Inference.Service.Agent.exe"
+      ],
+      "installatiepaden": [],
+      "starten": null,
+      "serverAanzetten": "Start Foundry Local met de opdracht foundry service start in een opdrachtvenster.",
+      "bron": "https://learn.microsoft.com/en-us/azure/ai-foundry/foundry-local/reference/reference-rest (wisselende poort)",
+      "status": "te-valideren"
+    },
+    {
+      "code": "lemonade",
+      "naam": "Lemonade",
+      "poorten": [
+        13305
+      ],
+      "volledig": false,
+      "uitgevers": [],
+      "processen": [
+        "lemond.exe"
+      ],
+      "installatiepaden": [
+        "%USERPROFILE%\\.config\\lemonade"
+      ],
+      "starten": null,
+      "serverAanzetten": "Start Lemonade Server.",
+      "bron": "https://github.com/lemonade-sdk/lemonade/blob/main/docs/api/lemonade.md",
+      "status": "te-valideren"
+    },
+    {
+      "code": "gpt4all",
+      "naam": "GPT4All",
+      "poorten": [
+        4891
+      ],
+      "volledig": false,
+      "uitgevers": [
+        "Nomic, Inc"
+      ],
+      "processen": [
+        "chat.exe"
+      ],
+      "installatiepaden": [],
+      "starten": null,
+      "serverAanzetten": "Open GPT4All, ga naar Instellingen, Toepassing, Geavanceerd, en zet Enable Local API Server aan.",
+      "bron": "https://docs.gpt4all.io/gpt4all_api_server/home.html ; uitgever: Authenticode van https://gpt4all.io/installers/gpt4all-installer-win64.exe gelezen op 03-11-2026 (CN Nomic, Inc, DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1)",
+      "status": "te-valideren"
+    },
+    {
+      "code": "vllm",
+      "naam": "vLLM",
+      "poorten": [
+        8000
+      ],
+      "volledig": false,
+      "uitgevers": [],
+      "processen": [],
+      "installatiepaden": [],
+      "starten": null,
+      "serverAanzetten": "Start vLLM met vllm serve.",
+      "bron": "https://docs.vllm.ai/en/latest/cli/serve/",
+      "status": "te-valideren"
+    },
+    {
+      "code": "dockermodelrunner",
+      "naam": "Docker Model Runner",
+      "poorten": [
+        12434
+      ],
+      "volledig": false,
+      "uitgevers": [
+        "Docker Inc"
+      ],
+      "processen": [],
+      "installatiepaden": [],
+      "starten": null,
+      "serverAanzetten": "Zet in Docker Desktop de Model Runner met TCP-toegang aan.",
+      "bron": "https://docs.docker.com/ai/model-runner/api-reference/",
+      "status": "te-valideren"
+    },
+    {
+      "code": "openwebui",
+      "naam": "Open WebUI",
+      "poorten": [
+        8080,
+        3000
+      ],
+      "volledig": false,
+      "uitgevers": [],
+      "processen": [],
+      "installatiepaden": [],
+      "starten": null,
+      "serverAanzetten": "Open WebUI is een schil rond een ander programma; kies dat programma.",
+      "bron": "https://github.com/open-webui/open-webui",
+      "status": "te-valideren"
+    }
+  ]
+}

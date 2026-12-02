@@ -1,0 +1,8 @@
+﻿groep;naam;activarekening;cumulatief;kosten;winst;verlies;herziening;afschrijven;kia;toelichting;status
+gebouwen;Gebouwen;1500;1510;7400;4902;8400;onroerend;ja;ja;Rekening 1500 heet Gebouwen en terreinen - grond wordt niet afgeschreven en hoort als apart activum zonder afschrijving;te-valideren
+grond;Grond;1500;1510;7400;4902;8400;onroerend;nee;uitgesloten;Grond wordt niet afgeschreven (Belastingdienst Afschrijving bedrijfspand) en is uitgesloten van KIA (art. 3.45 lid 1 onderdeel b Wet IB 2001: gronden met inbegrip van de ondergrond van gebouwen) - rekening 1500 heet Gebouwen en terreinen - rekeningen per activum te wijzigen;te-valideren
+machines;Machines en installaties;1600;1610;7400;4902;8400;roerend;ja;ja;MKB-uitbreiding kent ook 1520 als cum. afschrijving machines (dubbel - zie VOORTGANG F89);te-valideren
+inventaris;Inventaris;1620;1630;7400;4902;8400;roerend;ja;ja;MKB-uitbreiding kent ook 1640 als cum. afschrijving inventaris (dubbel - zie VOORTGANG F89);te-valideren
+vervoermiddelen;Vervoermiddelen;1650;1660;7400;4902;8400;roerend;ja;ja;Personenauto zonder beroepsvervoer is uitgesloten van KIA (art. 3.45 lid 1 onderdeel d Wet IB 2001) - per activum aan te geven;te-valideren
+it;Computers en IT-hardware;1670;1680;7400;4902;8400;roerend;ja;ja;;te-valideren
+software;Softwarelicenties;1701;1702;7401;4902;8400;ONBEKEND;ja;ja;Of een softwarelicentie een roerende zaak is voor de btw-herziening (art. 13 lid 1 Uitvoeringsbeschikking OB 1968) is niet vastgesteld;te-valideren

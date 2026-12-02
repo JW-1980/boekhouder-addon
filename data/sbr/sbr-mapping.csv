@@ -1,0 +1,52 @@
+﻿rubriek;volgnummer;naam;standaard;aanvullende_toelichting;in_jaarrekening;berekening;conceptsuggestie_sbr;status
+TA;A;Vaste bedrijfsmiddelen;NL;Omschrijving grondslag, aanschafwaarde en cumulatieve afschrijvingen per groep;ja;cumulatief;AankoopwaardeVasteBedrijfsmiddelen;te-valideren
+TA;B;Vastgoedbeleggingen;NL;Waardeverandering;ja;n.v.t.;Vastgoedbelegging;te-valideren
+TA;C;Financiele vaste activa;NL;Deelnemingen, leningen en effecten;ja;n.v.t.;FinancieelVastActiva;te-valideren
+TA;D;Immateriele vaste activa;NL;Goodwill, software, vergunningen;ja;n.v.t.;ImmaterieelVastActiva;te-valideren
+VL;A;Voorraden;NL;Grondstoffen, gereed product, handelsgoederen, WIP;ja;n.v.t.;Voorraden;te-valideren
+VL;B;Vorderingen;NL;Debiteuren, vooruitbetalingen, overige vorderingen;ja;n.v.t.;Vorderingen;te-valideren
+VL;C;Vloeende effecten;NL;Effecten ter inzet;ja;n.v.t.;VloeendeEffecten;te-valideren
+VL;D;Liquide middelen;NL;Kassa en bank, inclusief banksaldi;ja;n.v.t.;LiquideMiddelen;te-valideren
+VL;E;Overlopende activa;NL;Vooruitbetaalde BTW, kosten;ja;n.v.t.;OverlopendeActiva;te-valideren
+PA;A;Eigen vermogen;NL;Gestort kapitaal, reserves, onverdeelde winst;ja;n.v.t.;EigenVermogen;te-valideren
+PA;B;Aandelenkapitaal;NL;Nominale waarde, volgestort;ja;n.v.t.;Aandelenkapitaal;te-valideren
+PA;C;Agio;NL;Betaling op aandelen;ja;n.v.t.;Agio;te-valideren
+PA;D;Herwaarderingsreserve;NL;Overschrijdingsreserve bij herwaardering;ja;n.v.t.;Herwaarderingsreserve;te-valideren
+PA;E;Overige reserves;NL;Winstreserve, andere reserves;ja;n.v.t.;OverigeReserves;te-valideren
+PA;F;Onverdeelde winst;NL;Resultaat na winstbestemming;ja;n.v.t.;OnverdeeldeWinst;te-valideren
+VO;A;Voorzieningen - belastingverplichtingen;NL;Uitgestelde belastingverplichtingen;ja;n.v.t.;UitgesteldeBelastingverplichtingen;te-valideren
+VO;B;Voorzieningen - opruimingsverplichtingen;NL;Grootschalige opruiming;ja;n.v.t.;Opruimingsverplichtingen;te-valideren
+VO;C;Voorzieningen - duurzameheidsinvesteringen;NL;Art. 2:248a BW;ja;n.v.t.;Duurzaamheidsinvesteringen;te-valideren
+VO;D;Voorzieningen - pensioenverplichtingen;NL;Toezeggingen;ja;n.v.t.;Pensioenverplichtingen;te-valideren
+VO;E;Voorzieningen - andere;NL;Claims, herstructurering, onzekerheden;ja;n.v.t.;OverigeVoorzieningen;te-valideren
+LS;A;Langlopende schulden;NL;Obligaties, leningen, lease;ja;n.v.t.;LanglopendeSchulden;te-valideren
+LS;B;Langlopende schuld leaseverplichtingen;NL;Leasetermijnen > 1 jaar;ja;n.v.t.;Leaseverplichtingen;te-valideren
+KS;A;Kortlopende schulden;NL;Crediteuren, aflossingen, belastingen;ja;n.v.t.;KortlopendeSchulden;te-valideren
+KS;B;Schulden belastingen;NL;BTW, loonbelasting, Vpb;ja;n.v.t.;BelastingSchulden;te-valideren
+KS;C;Vooruitontvangen bedragen;NL;Vooruitfacturen, abonnementen;ja;n.v.t.;VooruitontvangenBedragen;te-valideren
+KS;D;Overlopende verplichtingen;NL;Nog te betalen kosten;ja;n.v.t.;OverlopendeVerplichtingen;te-valideren
+BO;A;Omzet uit leveringen;NL;Netto-omzet goederen/diensten;ja;totalen;OmzetUitLeveringen;te-valideren
+BO;B;Omzet - intracommunautair;NL;Rubriek 3b;ja;totalen;OmzetIntracommunautair;te-valideren
+BO;C;Omzet - vrijgesteld;NL;Zorg, onderwijs, financien;ja;totalen;VrijgesteldeOmzet;te-valideren
+BO;D;Overige bedrijfsopbrengsten;NL;Subsidies, schadevergoeding;ja;totalen;OverigeBedrijfsopbrengsten;te-valideren
+LA;A;Personeelskosten;NL;Lonen, sociale lasten, inhuur;ja;totalen;Personeelskosten;te-valideren
+LA;B;Afschrijvingen;NL;Vaste bedrijfsmiddelen en immateriele activa;ja;totalen;AfschrijvingenVastActiva;te-valideren
+LA;C;Bijkosten van exploitatie;NL;Huur, energie, onderhoud;ja;totalen;BijkostenExploitatie;te-valideren
+LA;D;Verkoopkosten;NL;Verkoop- en marketingkosten;ja;totalen;Verkoopkosten;te-valideren
+LA;E;Overige bedrijfskosten;NL;Diverse en niet-verdeelbare kosten;ja;totalen;OverigeBedrijfskosten;te-valideren
+LA;F;Waardeveranderingen;NL;Goodwill- en andere impairment;ja;totalen;WaardeveranderingenVastActiva;te-valideren
+FL;A;Financieel resultaat;NL;Rente, koerswinst/verlies;ja;totalen;FinancieelResultaat;te-valideren
+OP;A;Resultaat voor belasting;NL;;ja;totaal V&W;ResultaatVoorBelasting;te-valideren
+OP;B;Belasting op resultaat;NL;Vennootschapsbelasting, actieve belastinglatentie;ja;verschil;BelastingOpResultaat;te-valideren
+OP;C;Resultaat na belasting;NL;Winst van het boekjaar;ja;totaal V&W;ResultaatNaBelasting;te-valideren
+OP;D;Resultaat totaal;NL;Groepsresultaat incl. deelnemingen;ja;totalen;ResultaatTotaal;te-valideren
+KS0;F;Kasstroom - operationele activiteiten;NL;Opbouw vanuit resultaat;ja;n.v.t.;KasstroomOperatieveActiviteiten;te-valideren
+KS0;G;Kasstroom - investeringsactiviteiten;NL;Investeringen en desinvesteringen;ja;n.v.t.;KasstroomInvesteringsactiviteiten;te-valideren
+KS0;H;Kasstroom - financieringsactiviteiten;NL;Opname en aflossing leningen;ja;n.v.t.;KasstroomFinancieringsactiviteiten;te-valideren
+KS0;I;Mutatie liquide middelen;NL;Netto mutatie;ja;saldo;MutatieLiquideMiddelen;te-valideren
+VR;C;Winstverdeling / bestemming;NL;Toelichting bij winstbestemming;ja;n.v.t.;Winstbestemming;te-valideren
+GE;A;Gegevens over de onderneming;NL;Naam, vestiging, KvK-nummer, activiteiten;ja;n.v.t.;GegevensOnderneming;te-valideren
+GE;B;Bestuursverslag;NL;Verplicht afhankelijk van regime;voorwaarde;n.v.t.;Bestuursverslag;te-valideren
+GE;C;Toelichting op grondslagen;NL;Waarderingsgrondslagen en -keuzes;ja;n.v.t.;ToelichtingGrondslagen;te-valideren
+GE;D;Toelichting op posten;NL;Per post een toelichting indien vereist;ja;n.v.t.;ToelichtingOpPosten;te-valideren
+GE;E;Bijlage overzicht;NL;Overzicht van bezoldigingen;ja;n.v.t.;BijlageBezoldigingen;te-valideren

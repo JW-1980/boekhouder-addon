@@ -1,0 +1,1576 @@
+{
+  "toelichting": "Gedeelde testgevallen voor de blokken van de factuurindeling (SJ-11, SJ-12; docs/SJABLONEN-HUISSTIJL-FO.md §6e). Gelezen door packages/contracts/src/sjabloon-blokken.test.ts en crates/boekhoud-infra/src/huisstijl.rs. Alleen vorm, geen fiscale gegevens.",
+  "gevallen": [
+    {
+      "naam": "standaardindeling",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": true
+    },
+    {
+      "naam": "betaalinstructie naar totalen",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": true
+    },
+    {
+      "naam": "logo verborgen",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": false
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": true
+    },
+    {
+      "naam": "logo naar voet",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": true
+    },
+    {
+      "naam": "volgorde binnen kop omgedraaid",
+      "blokken": [
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": true
+    },
+    {
+      "naam": "verplicht blok verborgen",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": false
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "verplicht blok naar andere zone",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "logo in de regels",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "blok ontbreekt",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "blok dubbel",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "onbekend blok",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrag",
+          "zone": "totalen",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "onbekende zone",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "zijkant",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "extra veld met een bedrag",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true,
+          "bedrag": "100.00"
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "zichtbaar is geen ja/nee",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": "ja"
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "geen lijst",
+      "blokken": {
+        "logo": "kop"
+      },
+      "geldig": false
+    },
+    {
+      "naam": "te veel blokken",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "creditverwijzing verborgen",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": false
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "blok met de naam van een objecteigenschap",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "toString",
+          "zone": "kop",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    },
+    {
+      "naam": "zone met de naam van een objecteigenschap",
+      "blokken": [
+        {
+          "id": "logo",
+          "zone": "constructor",
+          "zichtbaar": true
+        },
+        {
+          "id": "bedrijfsgegevens",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "titel",
+          "zone": "kop",
+          "zichtbaar": true
+        },
+        {
+          "id": "klantadres",
+          "zone": "adres",
+          "zichtbaar": true
+        },
+        {
+          "id": "factuurgegevens",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "creditverwijzing",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "vervaldatum",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "kenmerk",
+          "zone": "documentgegevens",
+          "zichtbaar": true
+        },
+        {
+          "id": "regels",
+          "zone": "regels",
+          "zichtbaar": true
+        },
+        {
+          "id": "totalen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "vermeldingen",
+          "zone": "totalen",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalinstructie",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "betaalcode",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "wettelijkegegevens",
+          "zone": "voet",
+          "zichtbaar": true
+        },
+        {
+          "id": "voettekst",
+          "zone": "voet",
+          "zichtbaar": true
+        }
+      ],
+      "geldig": false
+    }
+  ]
+}

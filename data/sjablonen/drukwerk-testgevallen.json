@@ -1,0 +1,1431 @@
+{
+  "toelichting": "Gedeelde testgevallen voor de vrije indeling van drukwerk (SJ-12, SJ-17; docs/SJABLONEN-HUISSTIJL-FO.md §6f). Maten in tienden van mm. Gelezen door packages/contracts/src/sjabloon-drukwerk.test.ts en crates/boekhoud-infra/src/huisstijl.rs.",
+  "gevallen": [
+    {
+      "naam": "standaard briefpapier",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": true
+    },
+    {
+      "naam": "standaard envelop",
+      "soort": "envelop",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 150,
+            "y": 150,
+            "b": 300,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 150,
+            "y": 320,
+            "b": 700,
+            "h": 60,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 150,
+            "y": 390,
+            "b": 700,
+            "h": 100,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 500,
+            "b": 900,
+            "h": 450,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": true
+    },
+    {
+      "naam": "standaard visitekaartje",
+      "soort": "visitekaartje",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 50,
+            "y": 230,
+            "b": 750,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 50,
+            "y": 320,
+            "b": 750,
+            "h": 180,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": true
+    },
+    {
+      "naam": "logo verplaatst",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 1400,
+            "y": 2400,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": true
+    },
+    {
+      "naam": "logo verborgen",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": false
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": true
+    },
+    {
+      "naam": "verborgen logo mag in het venster",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 500,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": false
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": true
+    },
+    {
+      "naam": "logo in het adresvenster",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 500,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "bedrijfsnaam verborgen",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": false
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "adresvenster verborgen",
+      "soort": "envelop",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 150,
+            "y": 150,
+            "b": 300,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 150,
+            "y": 320,
+            "b": 700,
+            "h": 60,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 150,
+            "y": 390,
+            "b": 700,
+            "h": 100,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 500,
+            "b": 900,
+            "h": 450,
+            "zichtbaar": false
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "buiten het papier",
+      "soort": "visitekaartje",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 50,
+            "y": 230,
+            "b": 750,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 200,
+            "y": 320,
+            "b": 750,
+            "h": 180,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "te klein",
+      "soort": "visitekaartje",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 40,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 50,
+            "y": 230,
+            "b": 750,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 50,
+            "y": 320,
+            "b": 750,
+            "h": 180,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "geen gehele tienden",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200.5,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "negatieve maat",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": -10,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "element ontbreekt",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "element dubbel",
+      "soort": "envelop",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 150,
+            "y": 150,
+            "b": 300,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 150,
+            "y": 320,
+            "b": 700,
+            "h": 60,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 150,
+            "y": 390,
+            "b": 700,
+            "h": 100,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 500,
+            "b": 900,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 150,
+            "y": 150,
+            "b": 300,
+            "h": 150,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "element hoort niet bij deze soort",
+      "soort": "visitekaartje",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 50,
+            "y": 230,
+            "b": 750,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 50,
+            "y": 320,
+            "b": 750,
+            "h": 180,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 0,
+            "y": 0,
+            "b": 100,
+            "h": 100,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "objecteigenschap als id",
+      "soort": "visitekaartje",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 50,
+            "y": 230,
+            "b": 750,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 50,
+            "y": 320,
+            "b": 750,
+            "h": 180,
+            "zichtbaar": true
+          },
+          {
+            "id": "toString",
+            "x": 0,
+            "y": 0,
+            "b": 100,
+            "h": 100,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "extra veld met tekst",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true,
+            "tekst": "Bakker"
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "extra veld in de indeling",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ],
+        "extra": 1
+      },
+      "geldig": false
+    },
+    {
+      "naam": "geen lijst",
+      "soort": "envelop",
+      "indeling": {
+        "elementen": {
+          "logo": 1
+        }
+      },
+      "geldig": false
+    },
+    {
+      "naam": "geheel getal als 200.0",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200.0,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": true
+    },
+    {
+      "naam": "geheel getal als 2e2",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 2e2,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": true
+    },
+    {
+      "naam": "contactblok verborgen op visitekaartje",
+      "soort": "visitekaartje",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 50,
+            "y": 230,
+            "b": 750,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 50,
+            "y": 320,
+            "b": 750,
+            "h": 180,
+            "zichtbaar": false
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "element in het venster van de envelop",
+      "soort": "envelop",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 150,
+            "y": 150,
+            "b": 300,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 150,
+            "y": 320,
+            "b": 700,
+            "h": 60,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 150,
+            "y": 600,
+            "b": 700,
+            "h": 100,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 500,
+            "b": 900,
+            "h": 450,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "rand van het papier precies geraakt",
+      "soort": "visitekaartje",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 600,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 50,
+            "y": 230,
+            "b": 750,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 50,
+            "y": 320,
+            "b": 750,
+            "h": 180,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": true
+    },
+    {
+      "naam": "rand van het papier één tiende overschreden",
+      "soort": "visitekaartje",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 601,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 50,
+            "y": 230,
+            "b": 750,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 50,
+            "y": 320,
+            "b": 750,
+            "h": 180,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "adresvenster precies geraakt",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 380,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": true
+    },
+    {
+      "naam": "adresvenster één tiende overlapt",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 150,
+            "b": 400,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 381,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "zichtbaar is geen ja/nee",
+      "soort": "envelop",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 150,
+            "y": 150,
+            "b": 300,
+            "h": 150,
+            "zichtbaar": 1
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 150,
+            "y": 320,
+            "b": 700,
+            "h": 60,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 150,
+            "y": 390,
+            "b": 700,
+            "h": 100,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 500,
+            "b": 900,
+            "h": 450,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "maat boven 100000",
+      "soort": "briefpapier",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 200,
+            "y": 150,
+            "b": 100001,
+            "h": 200,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 200,
+            "y": 360,
+            "b": 800,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 1300,
+            "y": 150,
+            "b": 600,
+            "h": 280,
+            "zichtbaar": true
+          },
+          {
+            "id": "adresvenster",
+            "x": 200,
+            "y": 450,
+            "b": 850,
+            "h": 450,
+            "zichtbaar": true
+          },
+          {
+            "id": "wettelijkegegevens",
+            "x": 200,
+            "y": 2800,
+            "b": 1700,
+            "h": 80,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    },
+    {
+      "naam": "zeventien elementen",
+      "soort": "visitekaartje",
+      "indeling": {
+        "elementen": [
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "bedrijfsnaam",
+            "x": 50,
+            "y": 230,
+            "b": 750,
+            "h": 70,
+            "zichtbaar": true
+          },
+          {
+            "id": "contactblok",
+            "x": 50,
+            "y": 320,
+            "b": 750,
+            "h": 180,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          },
+          {
+            "id": "logo",
+            "x": 50,
+            "y": 50,
+            "b": 250,
+            "h": 150,
+            "zichtbaar": true
+          }
+        ]
+      },
+      "geldig": false
+    }
+  ]
+}

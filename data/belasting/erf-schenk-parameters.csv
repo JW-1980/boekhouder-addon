@@ -1,0 +1,27 @@
+﻿parameter;waarde;eenheid;geldig_van;geldig_tot;bron;status
+schijfgrens;158669;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/tarieven-erfbelasting en https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tarieven-schenkbelasting;geverifieerd
+tarief_1_laag;0.10;percentage;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/tarieven-erfbelasting;geverifieerd
+tarief_1_hoog;0.20;percentage;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/tarieven-erfbelasting;geverifieerd
+tarief_1a_laag;0.18;percentage;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/tarieven-erfbelasting;geverifieerd
+tarief_1a_hoog;0.36;percentage;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/tarieven-erfbelasting;geverifieerd
+tarief_2_laag;0.30;percentage;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/tarieven-erfbelasting;geverifieerd
+tarief_2_hoog;0.40;percentage;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/tarieven-erfbelasting;geverifieerd
+tariefgroep_ouders;2;groep;2026-01-01;2026-12-31;https://download.belastingdienst.nl/belastingdienst/docs/toe_aangifte_erf_2026_suc0611t63fd.pdf tabel B;geverifieerd
+erf_vrijstelling_partner;828035;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/vrijstelling-erfbelasting;geverifieerd
+erf_vrijstelling_kind;26230;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/vrijstelling-erfbelasting;geverifieerd
+erf_vrijstelling_kleinkind;26230;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/vrijstelling-erfbelasting;geverifieerd
+erf_vrijstelling_achterkleinkind;2769;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/vrijstelling-erfbelasting;geverifieerd
+erf_vrijstelling_kind_beperking;78671;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/vrijstelling-erfbelasting;geverifieerd
+erf_vrijstelling_ouders_samen;62110;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/vrijstelling-erfbelasting;geverifieerd
+erf_vrijstelling_overig;2769;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/erfbelasting/content/vrijstelling-erfbelasting;geverifieerd
+schenk_vrijstelling_kind_jaarlijks;6908;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tot-welk-bedrag-belastingvrij-schenken;geverifieerd
+schenk_vrijstelling_eenmalig_vrij;33129;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tot-welk-bedrag-belastingvrij-schenken;geverifieerd
+schenk_vrijstelling_eenmalig_studie;69009;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tot-welk-bedrag-belastingvrij-schenken;geverifieerd
+schenk_vrijstelling_overig;2769;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tot-welk-bedrag-belastingvrij-schenken;geverifieerd
+schenk_bedrijfsopvolging_max;1543500;euro;2026-01-01;2026-12-31;https://www.belastingdienst.nl/wps/wcm/connect/nl/schenken/content/tot-welk-bedrag-belastingvrij-schenken;geverifieerd
+schijfgrens;162795;euro;2027-01-01;2027-12-31;secundair (schenkenerven.nl en notarisvandaag.nl) - Belastingdienst 2027 nog niet gepubliceerd op 09-11-2026;te-valideren
+erf_vrijstelling_partner;849564;euro;2027-01-01;2027-12-31;secundair (schenkenerven.nl en notarisvandaag.nl) - Belastingdienst 2027 nog niet gepubliceerd op 09-11-2026;te-valideren
+erf_vrijstelling_kind;26912;euro;2027-01-01;2027-12-31;secundair (schenkenerven.nl en notarisvandaag.nl) - Belastingdienst 2027 nog niet gepubliceerd op 09-11-2026;te-valideren
+erf_vrijstelling_ouders_samen;63725;euro;2027-01-01;2027-12-31;secundair (schenkenerven.nl en notarisvandaag.nl) - Belastingdienst 2027 nog niet gepubliceerd op 09-11-2026;te-valideren
+schenk_vrijstelling_kind_jaarlijks;7088;euro;2027-01-01;2027-12-31;secundair (schenkenerven.nl en notarisvandaag.nl) - Belastingdienst 2027 nog niet gepubliceerd op 09-11-2026;te-valideren
+schenk_vrijstelling_eenmalig_vrij;33991;euro;2027-01-01;2027-12-31;secundair (schenkenerven.nl en notarisvandaag.nl) - Belastingdienst 2027 nog niet gepubliceerd op 09-11-2026;te-valideren

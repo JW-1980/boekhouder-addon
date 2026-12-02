@@ -1,0 +1,32 @@
+﻿sleutel;groep;taak;branches;soort;partnergids_categorie;doorverwijzing;bron;status
+ob_adm_opgaaf;administratie_salaris;Opgaaf gegevens voor de loonheffingen laten invullen en ondertekend terugontvangen (loonheffingsverklaring);alle;taak;;;Handboek Loonheffingen 2026 (belastingdienst.nl) par. 2.2 en 2.3;te-valideren
+ob_adm_identiteit;administratie_salaris;Identiteit vaststellen met een geldig identiteitsbewijs en een kopie in de loonadministratie bewaren;alle;taak;;;Handboek Loonheffingen 2026 (belastingdienst.nl) par. 2.2;te-valideren
+ob_adm_bsn;administratie_salaris;BSN van de medewerker vastleggen (zonder BSN geldt het anoniementarief);alle;taak;;;Handboek Loonheffingen 2026 (belastingdienst.nl) par. 2.6;te-valideren
+ob_adm_verblijf;administratie_salaris;Bij een vreemdeling het verblijfs- of tewerkstellingsdocument controleren en een afschrift bewaren;alle;taak;;;Handboek Loonheffingen 2026 (belastingdienst.nl) par. 2.6;te-valideren
+ob_adm_contract;administratie_salaris;Schriftelijke arbeidsovereenkomst en schriftelijke opgave van de arbeidsvoorwaarden opstellen en laten ondertekenen;alle;taak;;;BW 7:655 (wetten.overheid.nl);te-valideren
+ob_adm_pensioen;administratie_salaris;Nagaan of een pensioenregeling of verplicht bedrijfstakpensioenfonds geldt en de medewerker aanmelden;alle;taak;pensioen;;Wet Bpf 2000 (wetten.overheid.nl);te-valideren
+ob_adm_aanmelden;administratie_salaris;Medewerker in dienst nemen in de salarisadministratie;alle;doorverwijzing;;Personeelsregister: use-case neem_medewerker_in_dienst (geen scherm);redactie;te-valideren
+ob_adm_bank;administratie_salaris;Bankrekening (IBAN) en tenaamstelling van de medewerker vastleggen voor de uitbetaling;alle;doorverwijzing;;Personeelsregister: veld iban bij neem_medewerker_in_dienst (geen scherm);redactie;te-valideren
+ob_adm_loongegevens;administratie_salaris;Loon, uren, functie en soort dienstverband vastleggen voor de loonadministratie;alle;taak;;;redactie;te-valideren
+ob_wp_laptop;werkplek;Laptop of computer;alle;aanschaf;telecom_it;;redactie;te-valideren
+ob_wp_bureau;werkplek;Bureau en bureaustoel;consulting|ict|financieel|juridisch|notaris|vastgoed|creatief|onderwijs|e_commerce|freelance;aanschaf;kantoormeubilair;;redactie;te-valideren
+ob_wp_monitor;werkplek;Monitor;consulting|ict|financieel|juridisch|notaris|vastgoed|creatief|onderwijs|e_commerce|freelance;aanschaf;telecom_it;;redactie;te-valideren
+ob_wp_dock;werkplek;Dockingstation, toetsenbord en muis;consulting|ict|financieel|juridisch|notaris|vastgoed|creatief|onderwijs|e_commerce|freelance;aanschaf;telecom_it;;redactie;te-valideren
+ob_wp_telefoon;werkplek;Telefoon van de zaak met abonnement;alle;aanschaf;telecom_it;;redactie;te-valideren
+ob_wp_software;werkplek;Software en licenties voor de functie;alle;aanschaf;software;;redactie;te-valideren
+ob_wp_toegang;werkplek;E-mailaccount, wachtwoordbeheer en toegang tot systemen en gebouw regelen;alle;taak;;;redactie;te-valideren
+ob_gk_gereedschap;gereedschap_kleding;Gereedschapsset voor de functie;bouw|installatie|automotive|industrie|energie|schoonmaak;aanschaf;gereedschap_werkkleding;;redactie;te-valideren
+ob_gk_werkkleding;gereedschap_kleding;Werkkleding;bouw|installatie|automotive|industrie|horeca|catering|schoonmaak|zorg|detailhandel|landbouw|recycling|transport|energie;aanschaf;gereedschap_werkkleding;;redactie;te-valideren
+ob_gk_veiligheid;gereedschap_kleding;Veiligheidsschoenen en veiligheidshelm;bouw|installatie|industrie|recycling|landbouw|energie|automotive|transport;aanschaf;gereedschap_werkkleding;;redactie;te-valideren
+ob_gk_bedrijfskleding;gereedschap_kleding;Bedrijfskleding met logo;alle;aanschaf;gereedschap_werkkleding;;redactie;te-valideren
+ob_mo_leaseauto;mobiliteit;Leaseauto of auto van de zaak;alle;aanschaf;mobiliteit;;redactie;te-valideren
+ob_mo_bus;mobiliteit;Bedrijfsbus;bouw|installatie|transport|catering|schoonmaak|e_commerce|automotive;aanschaf;mobiliteit;;redactie;te-valideren
+ob_mo_inrichting;mobiliteit;Inrichting van de bedrijfsbus of bedrijfsauto;bouw|installatie|automotive|schoonmaak;aanschaf;bedrijfsauto_inrichting;;redactie;te-valideren
+ob_mo_ov;mobiliteit;Ov-kaart;alle;aanschaf;mobiliteit;;redactie;te-valideren
+ob_mo_laadpas;mobiliteit;Laadpas voor een elektrische auto;alle;aanschaf;mobiliteit;;redactie;te-valideren
+ob_vv_verzekering;verzekering_veiligheid;Aansprakelijkheids- en arbeidsongeschiktheidsverzekering laten aanpassen;alle;taak;verzekeringen;;redactie;te-valideren
+ob_vv_arbo;verzekering_veiligheid;Arbo-voorlichting en inwerken op veiligheid geven;alle;taak;;;ONBEKEND;te-valideren
+ob_vv_bhv;verzekering_veiligheid;EHBO en BHV regelen of aanvullen;alle;taak;opleiding;;ONBEKEND;te-valideren
+ob_dg_koffie;dagelijks;Koffie en thee;alle;aanschaf;horeca;;redactie;te-valideren
+ob_dg_schoonmaak;dagelijks;Schoonmaakmiddelen en schoonmaak;alle;aanschaf;;;redactie;te-valideren
+ob_dg_kantoor;dagelijks;Kantoorbenodigdheden;consulting|ict|financieel|juridisch|notaris|vastgoed|creatief|onderwijs|e_commerce|freelance;aanschaf;;;redactie;te-valideren

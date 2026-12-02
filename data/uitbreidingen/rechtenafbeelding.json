@@ -1,0 +1,227 @@
+{
+  "formaat": "boekhouder-rechtenafbeelding/1",
+  "status": "besloten",
+  "toelichting": "Besloten door de operator op 23-11-2026 (BESL-RECHT-1 t/m BESL-RECHT-12 in docs/BESLUITEN.md; voorstel docs/UITBREIDINGEN-RECHTENAFBEELDING-VOORSTEL.md). De paren van een regel gelden samen (doorsnede). Verkoopkanaal en betalingen: Koppelingen S (BESL-RECHT-4). Facturen gesplitst in verkoopfacturen en inkoopfacturen (BESL-RECHT-5). Voorstellen = S op dezelfde module als schrijven (BESL-RECHT-6). Rapportage L (BESL-RECHT-7). Documenten: Inkoop — Kosten/bonnen S (BESL-RECHT-8). Meldingen: Meldingscentrum S (BESL-RECHT-9). Gebeurtenisnamen: mechanische omzetting van API-ONTWERP §5 (BESL-RECHT-10). Geen regels voor scherm:<plaats> tot de plaatsen met Stitch zijn ontworpen (BESL-RECHT-11). Verboden rechten, veldrechten en netwerkrechten hebben bewust geen regel. Deze tabel staat ook in docs/RECHTEN-MATRIX.md §13; een test in boekhoud-app houdt beide gelijk (BESL-RECHT-3).",
+  "regels": [
+    {
+      "recht": "relaties:lezen",
+      "paren": [
+        {
+          "module": "Relatiebeheer",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "relaties:voorstellen",
+      "paren": [
+        {
+          "module": "Relatiebeheer",
+          "handeling": "S"
+        }
+      ]
+    },
+    {
+      "recht": "relaties:schrijven",
+      "paren": [
+        {
+          "module": "Relatiebeheer",
+          "handeling": "S"
+        }
+      ]
+    },
+    {
+      "recht": "verkoopkanaal:aanleveren",
+      "paren": [
+        {
+          "module": "Koppelingen",
+          "handeling": "S"
+        }
+      ]
+    },
+    {
+      "recht": "betalingen:aanleveren",
+      "paren": [
+        {
+          "module": "Koppelingen",
+          "handeling": "S"
+        }
+      ]
+    },
+    {
+      "recht": "verkoopfacturen:lezen",
+      "paren": [
+        {
+          "module": "Verkoop — Facturen",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "inkoopfacturen:lezen",
+      "paren": [
+        {
+          "module": "Inkoop — Facturen",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "verkoopfacturen:voorstellen",
+      "paren": [
+        {
+          "module": "Verkoop — Facturen",
+          "handeling": "S"
+        }
+      ]
+    },
+    {
+      "recht": "inkoopfacturen:voorstellen",
+      "paren": [
+        {
+          "module": "Inkoop — Facturen",
+          "handeling": "S"
+        }
+      ]
+    },
+    {
+      "recht": "boekingen:lezen",
+      "paren": [
+        {
+          "module": "Boekhouding — Boeken",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "boekingen:voorstellen",
+      "paren": [
+        {
+          "module": "Boekhouding — Boeken",
+          "handeling": "S"
+        }
+      ]
+    },
+    {
+      "recht": "rapportage:lezen",
+      "paren": [
+        {
+          "module": "Rapportage",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "documenten:aanleveren",
+      "paren": [
+        {
+          "module": "Inkoop — Kosten/bonnen",
+          "handeling": "S"
+        }
+      ]
+    },
+    {
+      "recht": "meldingen:plaatsen",
+      "paren": [
+        {
+          "module": "Meldingscentrum",
+          "handeling": "S"
+        }
+      ]
+    },
+    {
+      "recht": "gebeurtenissen:boeking-aangemaakt",
+      "paren": [
+        {
+          "module": "Boekhouding — Boeken",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "gebeurtenissen:boeking-gewijzigd",
+      "paren": [
+        {
+          "module": "Boekhouding — Boeken",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "gebeurtenissen:factuur-verstuurd",
+      "paren": [
+        {
+          "module": "Verkoop — Facturen",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "gebeurtenissen:factuur-betaald",
+      "paren": [
+        {
+          "module": "Verkoop — Facturen",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "gebeurtenissen:debiteur-te-laat",
+      "paren": [
+        {
+          "module": "Debiteurenbeheer",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "gebeurtenissen:btw-tijdvak-gesloten",
+      "paren": [
+        {
+          "module": "BTW — Overzicht",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "gebeurtenissen:btw-aangifte-ingediend",
+      "paren": [
+        {
+          "module": "BTW — Overzicht",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "gebeurtenissen:jaarrekening-gereed",
+      "paren": [
+        {
+          "module": "Jaarrekening",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "gebeurtenissen:scan-herkend",
+      "paren": [
+        {
+          "module": "Inkoop — Facturen",
+          "handeling": "L"
+        },
+        {
+          "module": "Inkoop — Kosten/bonnen",
+          "handeling": "L"
+        }
+      ]
+    },
+    {
+      "recht": "gebeurtenissen:import-voltooid",
+      "paren": [
+        {
+          "module": "Import & Migratie",
+          "handeling": "L"
+        }
+      ]
+    }
+  ]
+}
